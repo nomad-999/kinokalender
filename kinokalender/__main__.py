@@ -9,8 +9,7 @@ from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-import yaml
-
+from . import config as configmod
 from .ics import build_calendar
 from .store import load_json, looks_broken, merge, save_json
 from .textify import html_to_text
@@ -21,7 +20,7 @@ log = logging.getLogger("kinokalender")
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="Scrape event sources into a calendar.")
-    ap.add_argument("--config", type=Path, default=ROOT / "sources.yaml")
+    ap.add_argument("--root", type=Path, default=ROOT, help="folder with config.yaml and sources/")
     ap.add_argument("--data", type=Path, default=ROOT / "data", help="state folder")
     ap.add_argument("--site", type=Path, default=ROOT / "site", help="output folder")
     ap.add_argument("--only", nargs="*", help="only these source ids")
@@ -36,11 +35,12 @@ def main(argv=None) -> int:
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(levelname)s %(message)s")
 
-    config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
+    config, all_sources = configmod.load(args.root)
+    log.info("%d sources: %s", len(all_sources), ", ".join(s["id"] for s in all_sources))
     tz = ZoneInfo(config.get("timezone", "Europe/Berlin"))
     default_minutes = int(config.get("default_duration_minutes", 120))
-    sources = [s for s in config["sources"] if not args.only or s["id"] in args.only]
-    sources_by_id = {s["id"]: s for s in config["sources"]}
+    sources = [s for s in all_sources if not args.only or s["id"] in args.only]
+    sources_by_id = {s["id"]: s for s in all_sources}
 
     now = datetime.now(tz)
     if args.today:
@@ -75,7 +75,8 @@ def main(argv=None) -> int:
                                 context_cm = browser_session(str(tz))
                                 context = context_cm.__enter__()
                             from .fetch import fetch_html
-                            html = fetch_html(context, url, src.get("load_more"), src.get("max_clicks", 20))
+                            html = fetch_html(context, url, src.get("load_more"), src.get("max_clicks", 20),
+                                              expand=src.get("expand"))
                             if args.save_html:
                                 args.save_html.mkdir(parents=True, exist_ok=True)
                                 (args.save_html / f"{src['id']}{suffix}.html").write_text(html, encoding="utf-8")
@@ -118,6 +119,12 @@ def main(argv=None) -> int:
 def write_outputs(events, config, sources_by_id, site: Path, now) -> None:
     site.mkdir(parents=True, exist_ok=True)
     (site / "ics").mkdir(exist_ok=True)
+    # Sources whose file was removed (or is broken) drop out of the page and feeds;
+    # their history stays in data/ in case the file comes back.
+    events = [e for e in events if e["source"] in sources_by_id]
+    for old in (site / "ics").glob("*.ics"):
+        if old.stem not in sources_by_id:
+            old.unlink()
     title = config.get("title", "Kinokalender Berlin")
     (site / "calendar.ics").write_bytes(build_calendar(events, sources_by_id, title))
     for sid, src in sources_by_id.items():
