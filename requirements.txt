@@ -1,0 +1,6 @@
+anthropic>=0.40
+playwright>=1.45
+beautifulsoup4>=4.12
+markdownify>=0.13
+icalendar>=5.0
+PyYAML>=6.0
