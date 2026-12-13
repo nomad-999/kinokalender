@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinokalender//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KM28 (Kinokalender Berlin)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:LOM (Bennardo & Asher) | Emery\, Packard & Rasten · KM28
+DTSTART:20261201T193000Z
+DTEND:20261201T213000Z
+DTSTAMP:20261213T182202Z
+UID:4f737028c4963966820e@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Maya Bennardo (violin) & Leah Asher (violin) present their pro
+ gram drifting/ambling\, featuring solo and duo works for violin by Luigi N
+ ono\, Maya Bennardo\, and Leah Asher. Jacques Emery (double bass)\, Ryan P
+ ackard (drums) & Fredrik Rasten (guitars\, shruti boxes) present individua
+ l and collective compositions focusing on an intermingling of just-intonat
+ ion harmony\, texture\, and rhythm.\nDoors 20:00 · entry by donation\nInf
+ o: https://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stefan Maier | Max Eilbacher · KM28
+DTSTART:20261203T193000Z
+DTEND:20261203T213000Z
+DTSTAMP:20261213T182202Z
+UID:e5e4c1fe605cb1b3ba27@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Stefan Maier\, Imaginary Magnitude: digital synthesis work exp
+ loring sound as world-building technology. Max Eilbacher\, Relaxation in P
+ ermanent Networks: a commissioned work for digital synthesis.\nDoors 20:00
+  · entry by donation\nInfo: https://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bhob Rhainey | Capece–Carvalho–Mukarji–Rhainey · KM28
+DTSTART:20261204T193000Z
+DTEND:20261204T213000Z
+DTSTAMP:20261213T182202Z
+UID:466e1d26827262b2c4a5@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Bhob Rainey (soprano saxophone)\, Lucio Capece (bass clarinet)
+ \, Tisha Mukarji (piano) & Mariana Carvalho (electronics). Bhob Rainey is 
+ a saxophonist\, composer\, and improviser known for a distinctive\, halluc
+ inatory saxophone vocabulary.\nDoors 20:00 · entry by donation\nInfo: htt
+ ps://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jae A Shin & Jared Redmond · KM28
+DTSTART:20261208T193000Z
+DTEND:20261208T213000Z
+DTSTAMP:20261213T182202Z
+UID:e98488f805faf6bcac40@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Korean Voices: New Music for Violin and Piano. Jae A Shin (vio
+ lin) & Jared Redmond (piano) perform duos and solos by Korean and Korean d
+ iaspora composers\, including two world premieres and European premieres.
+ \nDoors 20:00 · entry by donation\nInfo: https://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Harkeerat Mangat\, Balázs Virágh & Matyas Wolter · KM28
+DTSTART:20261210T193000Z
+DTEND:20261210T213000Z
+DTSTAMP:20261213T182202Z
+UID:8d4989bc12c6f7137b78@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Harkeerat Mangat (voice)\, Balázs Virágh (pakhawaj) & Matyas
+  Wolter (surbahar\, sitar). Dhrupad singing with percussion and an instrum
+ ental set on surbahar and sitar.\nDoors 20:00 · entry by donation\nInfo: 
+ https://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Hochstapler · KM28
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+DTSTAMP:20261213T182202Z
+UID:cc6d6844416e6aa1c956@kinokalender
+CATEGORIES:KM28
+DESCRIPTION:Louis Laurain (trumpet)\, Pierre Borel (alto saxophone)\, Anto
+ nio Borghini (double bass) & Hannes Lingens (drums). French-Italian-German
+  quartet developing collective compositions and improvisation.\nDoors 20:0
+ 0 · entry by donation\nInfo: https://www.km28.de/
+LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
+URL:https://www.km28.de/
+END:VEVENT
+END:VCALENDAR

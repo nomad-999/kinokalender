@@ -8,10 +8,22 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+SUMMARY:Unbekannter Titel · Zeughauskino
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+DTSTAMP:20261213T182202Z
+UID:16e8e96aa61ab73f6995@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1951\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Unknown · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T175127Z
+DTSTAMP:20261213T182202Z
 UID:3d49e05f90e0badab028@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nFormat: 35mm\nInfo: https://www.dhm.de/zeughauskino/
