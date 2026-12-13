@@ -172,6 +172,8 @@ def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
         u = urljoin(page_url, u)
         return u if u.startswith(("http://", "https://")) else None
 
+    if start.date() < today:  # past events are kept from earlier runs; don't re-add them
+        return None
     days_ahead = source.get("days_ahead")
     if days_ahead and start.date() > today + timedelta(days=int(days_ahead)):
         return None
@@ -238,7 +240,7 @@ class Extractor:
 
     def _prompt(self, chunk: str, source: dict, page_url: str, today: date, partial: bool) -> str:
         return (
-            f"TODAY: {today.isoformat()} ({today.strftime('%A')})\n"
+            f"TODAY: {today.isoformat()} ({today.strftime('%A')}). Skip events before today.\n"
             f"Venue: {source['name']}\nPage: {page_url}\n"
             + ("This page lists events at MANY different venues: fill venue and address for each.\n"
                if source.get("multi_venue") else "")

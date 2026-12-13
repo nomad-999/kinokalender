@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import logging
 import re
+from datetime import date
 from pathlib import Path
 
 import yaml
@@ -72,3 +73,21 @@ def load(root: Path) -> tuple[dict, list[dict]]:
     for i, src in enumerate(result):
         src.setdefault("color", PALETTE[i % len(PALETTE)])
     return settings, result
+
+
+def source_urls(src: dict, today: date) -> list[str]:
+    """The page(s) to read for a source. A URL containing date codes like
+    %d.%m.%Y is filled in for the 1st of this month and, with `months: N`,
+    the following months too (for calendars that show one month per page)."""
+    urls = src["url"] if isinstance(src["url"], list) else [src["url"]]
+    months = int(src.get("months", 1))
+    out = []
+    for url in urls:
+        if "%" not in url:
+            out.append(url)
+            continue
+        y, m = today.year, today.month
+        for _ in range(max(months, 1)):
+            out.append(date(y, m, 1).strftime(url))
+            y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return out

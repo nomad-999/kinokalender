@@ -10,6 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config as configmod
+from .dedupe import merge_duplicates
 from .ics import build_calendar
 from .store import load_json, looks_broken, merge, save_json
 from .textify import html_to_text
@@ -62,7 +63,7 @@ def main(argv=None) -> int:
         try:
             for src in sources:
                 log.info("%s", src["name"])
-                urls = src["url"] if isinstance(src["url"], list) else [src["url"]]
+                urls = configmod.source_urls(src, today)
                 try:
                     texts = []
                     for i, url in enumerate(urls):
@@ -134,20 +135,21 @@ def write_outputs(events, config, sources_by_id, site: Path, now) -> None:
     # Sources whose file was removed (or is broken) drop out of the page and feeds;
     # their history stays in data/ in case the file comes back.
     events = [e for e in events if e["source"] in sources_by_id]
+    events = merge_duplicates(events, sources_by_id)
     for old in (site / "ics").glob("*.ics"):
         if old.stem not in sources_by_id:
             old.unlink()
     title = config.get("title", "Kinokalender Berlin")
     (site / "calendar.ics").write_bytes(build_calendar(events, sources_by_id, title))
     for sid, src in sources_by_id.items():
-        own = [e for e in events if e["source"] == sid]
+        own = [e for e in events if e["source"] == sid or sid in e.get("also_listed_by", [])]
         (site / "ics" / f"{sid}.ics").write_bytes(
             build_calendar(own, sources_by_id, f"{src['name']} ({title})"))
     save_json(site / "events.json", {
         "title": title,
         "generated": now.isoformat(timespec="minutes"),
         "sources": [{k: s.get(k) for k in ("id", "name", "address", "color")}
-                    | {"page": s["url"] if isinstance(s["url"], str) else s["url"][0]}
+                    | {"page": configmod.source_urls(s, now.date())[0]}
                     for s in sources_by_id.values()],
         "events": events,
     })
