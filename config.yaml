@@ -1,0 +1,5 @@
+# Global settings. Venues/programmes live in the sources/ folder, one file each.
+
+title: Kinokalender Berlin
+timezone: Europe/Berlin
+default_duration_minutes: 120   # used when a listing gives no runtime or end time

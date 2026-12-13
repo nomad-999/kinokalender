@@ -4,14 +4,14 @@ Collects the programmes of a few Berlin cinemas and concert listings into one
 calendar webpage and subscribable `.ics` feeds. Each listing page is read by Claude
 (an AI model), so it doesn't matter that every site formats its programme differently.
 
-Current sources (edit `sources.yaml` to add more): Kino Arsenal, Zeughauskino,
+Current sources (one file each in `sources/`): Kino Arsenal, Zeughauskino,
 Kino Krokodil, fsk Kino, Lichtblick-Kino, and the echtzeitmusik concert calendar
 (many venues; the next 4 weeks).
 
 ## How it works
 
 ```
-sources.yaml ─► headless browser ─► page text ─► Claude ─► checks in code ─► data/events.json
+sources/*.yaml ► headless browser ─► page text ─► Claude ─► checks in code ─► data/events.json
                 (clicks "load more")   (changed?)  (JSON)    (year, weekday,    │
                                                               24:00, links)     ▼
                                                     site/index.html + events.json
@@ -65,26 +65,42 @@ python -m http.server -d site 8000        # view at http://localhost:8000
 
 ## Adding a source
 
-Add a block to `sources.yaml`:
+Each venue or programme is **one file** in the `sources/` folder. To add one, copy
+`sources/_template.yaml` to a new file such as `sources/babylon.yaml`, fill it in,
+and add it to the repository. On GitHub: open the `sources` folder → **Add file →
+Create new file** (or **Upload files**). The file name becomes the source's id, so
+use lowercase letters, digits and `-`.
+
+A minimal source:
 
 ```yaml
-  - id: babylon
-    name: Babylon
-    url: https://babylonberlin.eu/programm
-    address: Rosa-Luxemburg-Str. 30, 10178 Berlin
-    color: "#0f766e"
-    load_more: Mehr laden          # only if the page has such a button
-    hints: >                       # optional: anything odd about the page
-      Screenings are grouped under date headings.
+name: Babylon
+url: https://babylonberlin.eu/programm
+address: Rosa-Luxemburg-Str. 30, 10178 Berlin
+hints: >
+  Screenings are grouped under date headings.
 ```
 
-For a calendar that lists events at many venues (like echtzeitmusik), add
-`multi_venue: true` so each event keeps its own venue and address. For pages that
-list months ahead, `days_ahead: 28` keeps the AI work (and cost) small.
+Optional settings, for pages that need them (all explained in `_template.yaml`):
 
-Then run `python -m kinokalender --only babylon -v` and check the events on the page.
+| Setting | For pages that… |
+|---|---|
+| `load_more: <button text>` | only show everything after clicking a "load more" button |
+| `expand: <CSS selector>` | hide details in fold-out sections (see `km28.yaml`) |
+| `days_ahead: 28` | list months ahead (keeps the AI work and cost small) |
+| `multi_venue: true` | list events at many venues (see `echtzeitmusik.yaml`) |
+| `exclude_venues: [...]` | (multi-venue) include a venue that has its own source |
+| `hints: >` | have anything odd; describe it in plain words |
+
 If something comes out wrong (a missing year, a series name in the title, closure
-notices showing up as events), explain it in `hints`. That's usually enough to fix it.
+notices showing up as events), describe it in `hints`. That's usually enough.
+
+**Removing or pausing a source:** delete its file, or rename it to start with `_`
+(e.g. `_babylon.yaml`). Its events disappear from the page and feeds on the next run.
+A file with a mistake in it is skipped (the run log says which and why) and doesn't
+stop the other sources.
+
+Locally you can test a new source on its own: `python -m kinokalender --only babylon -v`.
 
 ## Settings
 
@@ -92,14 +108,16 @@ notices showing up as events), explain it in `hints`. That's usually enough to f
 |---|---|
 | How often it runs | `cron` in `.github/workflows/update.yml` |
 | AI model | env var `KINOKALENDER_MODEL` (default `claude-haiku-5-5`; try `claude-sonnet-5-5` if extraction is sloppy) |
-| Default length when no runtime is listed | `default_duration_minutes` in `sources.yaml` |
-| Page title | add `title: ...` at the top of `sources.yaml` |
+| Default length when no runtime is listed | `default_duration_minutes` in `config.yaml` |
+| Page title | `title` in `config.yaml` |
 | How long past events stay | `keep_days` in `kinokalender/store.py` |
 
 ## Files
 
 ```
-sources.yaml              the list of sources
+config.yaml               global settings (title, timezone)
+sources/                  one file per venue/programme (+ _template.yaml)
+kinokalender/config.py    reads config.yaml and sources/
 kinokalender/fetch.py     headless browser, "load more" clicking
 kinokalender/textify.py   HTML → compact text
 kinokalender/extract.py   Claude call + date/time/link validation
