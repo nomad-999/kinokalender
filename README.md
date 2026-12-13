@@ -30,6 +30,31 @@ sources/*.yaml ► headless browser ─► page text ─► Claude ─► checks
 * **A broken source doesn't wipe its events.** If a site is down or redesigned and
   returns nothing, the old events are kept and the run log shows `FAILED`.
 
+## Checking the results
+
+After every run, a short **check report** appears on the run's page in GitHub
+(Actions → the run → **Summary**) and is saved as `data/report.md`. It shows, per
+source, what happened this run, how many upcoming events there are and when the
+source was last confirmed, and it flags things worth a look:
+
+- sources that failed, found nothing, or haven't been confirmed for 3 days
+- suspicious titles ("Unknown", "??")
+- several events of one source at the same time and place (fine for cinemas with
+  two screens, otherwise maybe a duplicate)
+- events merged because several sources list them
+
+The exact text the AI read for each source is in `data/pages/<id>.md`, which is the
+first place to look when a source gives wrong results.
+
+How stale data is avoided:
+
+- each successful read of a source **replaces all its events from today on**
+- past events are kept as history; if a past slot has events from different runs,
+  only the most recent reading is kept
+- placeholder titles like "Unknown" are rejected
+- the same event read twice (long pages are read in overlapping parts) is kept once
+- the same event listed by several sources is shown once ("Listed by: …")
+
 ## Setup (GitHub, free hosting)
 
 1. Create a new GitHub repository and push this folder to it (branch `main`).
