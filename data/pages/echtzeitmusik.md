@@ -7,11 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 13. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Sunday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Hard to Talk! December Edition updated line up Exhibition / music / performances and more joy lee seko Rowan Farabi Toshiyuki Suzuki Werner Levant mirettte pani smuta Entrance in the courtyard, Aufgang II, 1OG Doors 19:00, start 20:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 13. | 12. | 26 | | | Richardstraße 31, 12043 Berlin Neukölln | | |
 | | | | | | --- | --- | | Sunday | 20.00 | | | | | | |
 | Alter Roter Löwe | | | | | | Hannes Buder & The Italian Brotherhood Hannes Buder - cello Giuseppe Bottiglieri - doublebass Silvio Annese - drums Record Release Tour // Birds (2026, Not Two Records) https://hannesbuder.de/index.php/project/brotherhood/ https://nottworecords.org/mw2001.html Doors 19:30, Concert 20:00 | | |
