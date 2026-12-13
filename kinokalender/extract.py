@@ -19,6 +19,8 @@ from .textify import chunk_text
 log = logging.getLogger(__name__)
 
 DEFAULT_MODEL = os.environ.get("KINOKALENDER_MODEL", "claude-haiku-5-5")
+CHUNK_CHARS = 20_000   # page text per AI call
+MAX_SPLITS = 4         # how often a piece may be halved when the answer is too long
 
 TOOL = {
     "name": "save_events",
@@ -72,7 +74,8 @@ Rules:
 - Events marked as cancelled: still include them, with cancelled = true.
 - Copy times exactly as printed, converted to HH:MM ("18.30 Uhr" -> "18:30"; keep "24:00").
 - Keep titles in their original language; don't translate or embellish anything.
-- Leave a field null when the page doesn't state it. Never invent links.
+- Leave out fields the page doesn't state (don't write them as null): answers must stay short.
+  Never invent links.
 """
 
 WEEKDAYS = {  # first two letters -> Python weekday()
@@ -214,6 +217,8 @@ class Extractor:
         self._client = None
 
     def call_model(self, user_prompt: str) -> list[dict]:
+        """Ask Claude for the events in one piece of page text. Sets
+        self.truncated when the answer hit the output limit."""
         if self._client is None:
             import anthropic
             self._client = anthropic.Anthropic(max_retries=4)
@@ -225,30 +230,48 @@ class Extractor:
             tool_choice={"type": "tool", "name": TOOL["name"]},
             messages=[{"role": "user", "content": user_prompt}],
         )
-        if msg.stop_reason == "max_tokens":
-            log.warning("  model output was cut off; some events may be missing")
+        self.truncated = msg.stop_reason == "max_tokens"
         for block in msg.content:
-            if block.type == "tool_use":
+            if block.type == "tool_use" and isinstance(block.input, dict):
                 return list(block.input.get("events") or [])
         return []
+
+    def _prompt(self, chunk: str, source: dict, page_url: str, today: date, partial: bool) -> str:
+        return (
+            f"TODAY: {today.isoformat()} ({today.strftime('%A')})\n"
+            f"Venue: {source['name']}\nPage: {page_url}\n"
+            + ("This page lists events at MANY different venues: fill venue and address for each.\n"
+               if source.get("multi_venue") else "")
+            + (f"Only include events up to {(today + timedelta(days=int(source['days_ahead']))).isoformat()}; "
+               "skip everything later.\n" if source.get("days_ahead") else "")
+            + (f"Notes about this page: {source['hints'].strip()}\n" if source.get("hints") else "")
+            + ("(This is one part of a longer page; parts overlap slightly. An event cut off at the "
+               "very start or end may be skipped: it is in the neighbouring part.)\n" if partial else "")
+            + f"\n<page>\n{chunk}\n</page>"
+        )
+
+    def _extract_piece(self, chunk: str, source: dict, page_url: str, today: date,
+                       partial: bool, depth: int = 0) -> list[dict]:
+        self.truncated = False
+        raws = self.call_model(self._prompt(chunk, source, page_url, today, partial))
+        if getattr(self, "truncated", False):
+            if depth < MAX_SPLITS and len(chunk) > 500:
+                # Too many events for one answer: split this piece in half and ask again.
+                halves = chunk_text(chunk, max_chars=len(chunk) // 2 + 1, overlap_lines=15)
+                log.info("  answer too long; splitting %d characters into %d parts", len(chunk), len(halves))
+                out = []
+                for half in halves:
+                    out += self._extract_piece(half, source, page_url, today, True, depth + 1)
+                return out
+            log.warning("  model output was cut off; some events may be missing")
+        return raws
 
     def extract(self, text: str, source: dict, page_url: str, today: date,
                 tz: ZoneInfo, default_minutes: int) -> list[dict]:
         events: dict[str, dict] = {}
-        chunks = chunk_text(text)
-        for i, chunk in enumerate(chunks, 1):
-            prompt = (
-                f"TODAY: {today.isoformat()} ({today.strftime('%A')})\n"
-                f"Venue: {source['name']}\nPage: {page_url}\n"
-                + ("This page lists events at MANY different venues: fill venue and address for each.\n"
-                   if source.get("multi_venue") else "")
-                + (f"Only include events up to {(today + timedelta(days=int(source['days_ahead']))).isoformat()}; "
-                   "skip everything later.\n" if source.get("days_ahead") else "")
-                + (f"Notes about this page: {source['hints'].strip()}\n" if source.get("hints") else "")
-                + (f"(Part {i} of {len(chunks)} of the page; parts overlap slightly.)\n" if len(chunks) > 1 else "")
-                + f"\n<page>\n{chunk}\n</page>"
-            )
-            for raw in self.call_model(prompt):
+        chunks = chunk_text(text, max_chars=CHUNK_CHARS)
+        for chunk in chunks:
+            for raw in self._extract_piece(chunk, source, page_url, today, len(chunks) > 1):
                 ev = normalize(raw, source, page_url, today, tz, default_minutes)
                 if ev:
                     events.setdefault(ev["uid"], ev)
