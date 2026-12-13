@@ -30,7 +30,7 @@ def build(events: list[dict], sources: dict[str, dict], run_status: dict[str, st
         last = max((e.get("seen", "") for e in events if e["source"] == sid), default="")
         status = run_status.get(sid, "not run")
         flag = ""
-        if status.startswith(("FAILED", "no events")):
+        if status.startswith(("FAILED", "no events")) or "DROPPED" in status:
             flag = "⚠️ "
             problems.append(f"**{src['name']}**: {status}. What the AI read is in `data/pages/{sid}.md`.")
         last_dt = datetime.fromisoformat(last) if last else None

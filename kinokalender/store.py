@@ -35,20 +35,21 @@ def merge(stored: list[dict], fresh_by_source: dict[str, list[dict]], now: datet
           keep_days: int = 60) -> list[dict]:
     """Combine saved events with this run's results.
 
-    For every source read successfully this run, its fresh results replace ALL of
-    its saved events from today on, including screenings earlier today. (Before,
-    only events that hadn't ended yet were replaced, so leftovers from a broken
-    run earlier the same day survived.) Earlier days are kept as history.
+    The page is the truth for every day it shows: for each source read
+    successfully this run, its fresh results replace all of its saved events from
+    today on, and on every earlier day that the fresh results include. Days the
+    page no longer shows are kept as history.
     """
     cutoff = now - timedelta(days=keep_days)
     today = now.replace(hour=0, minute=0, second=0, microsecond=0)
     seen = now.isoformat(timespec="minutes")
+    fresh_days = {sid: {e["start"][:10] for e in evs} for sid, evs in fresh_by_source.items()}
     out: dict[str, dict] = {}
     for ev in stored:
         start = datetime.fromisoformat(ev["start"])
         if start < cutoff:
             continue
-        if ev["source"] in fresh_by_source and start >= today:
+        if ev["source"] in fresh_by_source and (start >= today or ev["start"][:10] in fresh_days[ev["source"]]):
             continue  # replaced by this run's results
         out[ev["uid"]] = ev
     for events in fresh_by_source.values():

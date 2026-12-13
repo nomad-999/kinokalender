@@ -18,7 +18,7 @@ from .textify import html_to_text
 
 ROOT = Path(__file__).resolve().parent.parent
 # Bump when the way pages are read changes: every page is then read fresh once.
-EXTRACT_VERSION = "3"
+EXTRACT_VERSION = "4"
 log = logging.getLogger("kinokalender")
 
 
@@ -94,7 +94,9 @@ def main(argv=None) -> int:
                         "\n\n".join(f"<!-- {u} -->\n{t}" for u, t in texts), encoding="utf-8")
 
                     digest = hashlib.sha256(
-                        (EXTRACT_VERSION + repr(src) + "".join(t for _, t in texts)).encode()).hexdigest()
+                        (EXTRACT_VERSION + repr(src) + "".join(t for _, t in texts)
+                         # a date window ("days_ahead") moves daily, so such sources are read fresh each day
+                         + (today.isoformat() if src.get("days_ahead") else "")).encode()).hexdigest()
                     cached = cache.get(src["id"])
                     if cached and cached.get("events") and cached.get("hash") == digest and not args.force:
                         log.info("  page unchanged, reusing %d events", len(cached["events"]))
@@ -116,6 +118,13 @@ def main(argv=None) -> int:
                         log.warning("  NO EVENTS found for %s - see data/pages/%s.md for what the AI read",
                                     src["name"], src["id"])
 
+                    before = sum(1 for e in stored if e["source"] == src["id"]
+                                 and datetime.fromisoformat(e["start"]) >= now)
+                    after = sum(1 for e in events if datetime.fromisoformat(e["start"]) >= now)
+                    if before >= 4 and after < before / 2:
+                        run_status[src["id"]] += f", DROPPED from {before} to {after} upcoming"
+                        log.warning("  upcoming events dropped from %d to %d - check data/pages/%s.md",
+                                    before, after, src["id"])
                     if looks_broken(src["id"], events, stored, now):
                         raise RuntimeError("no events found, but upcoming ones were known; keeping old data")
                     fresh_by_source[src["id"]] = events

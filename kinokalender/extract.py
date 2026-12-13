@@ -19,6 +19,7 @@ from .textify import chunk_text
 log = logging.getLogger(__name__)
 
 DEFAULT_MODEL = os.environ.get("KINOKALENDER_MODEL", "claude-haiku-5-5")
+PAST_DAYS = 45          # past events on a page are still read, back to this many days
 CHUNK_CHARS = 20_000   # page text per AI call
 MAX_SPLITS = 4         # how often a piece may be halved when the answer is too long
 
@@ -95,24 +96,28 @@ def make_uid(source_id: str, start_iso: str, title: str) -> str:
     return f"{h[:20]}@kinokalender"
 
 
-def _fix_year(d: date, today: date, weekday_text: str | None) -> date:
+def _fix_date(d: date, today: date, weekday_text: str | None, after_midnight: bool) -> date | None:
+    """Check the model's date. The year is often missing on pages, so the year may
+    be corrected; the printed weekday must match the date. Returns None when the
+    weekday contradicts the date in every plausible year: then the model has put
+    the event on the wrong day and it is better left out than shown wrongly."""
     candidates = [d]
     for delta in (1, -1):
         try:
             candidates.append(d.replace(year=d.year + delta))
         except ValueError:  # 29 Feb
             pass
-    # 1) the printed weekday must match; 2) the date must be plausible (from a month
-    #    ago to ~13 months ahead). The model's own answer wins if it passes both.
-    lo, hi = today - timedelta(days=30), today + timedelta(days=400)
+    lo, hi = today - timedelta(days=PAST_DAYS), today + timedelta(days=400)
     plausible = [c for c in candidates if lo <= c <= hi]
     wd = WEEKDAYS.get((weekday_text or "").strip().lower()[:2])
     if wd is not None:
-        matching = [c for c in plausible if c.weekday() == wd]
+        def fits(c):  # "Sa 24:00" is Sunday 00:00: the printed weekday is the day before
+            return c.weekday() == wd or (after_midnight and (c - timedelta(days=1)).weekday() == wd)
+        matching = [c for c in plausible if fits(c)]
         if matching:
             return matching[0]
-    # Weekday didn't help (or the model already moved "24:00" to the next day):
-    # plausibility decides.
+        if plausible:
+            return None
     if plausible:
         return plausible[0]
     return min(candidates, key=lambda c: abs((c - today).days))
@@ -150,9 +155,14 @@ def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
     except ValueError:
         log.warning("  skipping %r: bad date %r", title, raw.get("date"))
         return None
-    d = _fix_year(d, today, raw.get("weekday_on_page"))
-
     hm = _parse_hm(raw.get("time"))
+    after_midnight = bool(hm) and hm[0] in (0, 24) and hm[1] == 0
+    fixed = _fix_date(d, today, raw.get("weekday_on_page"), after_midnight)
+    if fixed is None:
+        log.warning("  skipping %r: %s is not a %s", title, d.isoformat(), raw.get("weekday_on_page"))
+        return None
+    d = fixed
+
     all_day = hm is None
     if all_day:
         start = datetime(d.year, d.month, d.day, tzinfo=tz)
@@ -178,7 +188,7 @@ def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
         u = urljoin(page_url, u)
         return u if u.startswith(("http://", "https://")) else None
 
-    if start.date() < today:  # past events are kept from earlier runs; don't re-add them
+    if start.date() < today - timedelta(days=PAST_DAYS):
         return None
     days_ahead = source.get("days_ahead")
     if days_ahead and start.date() > today + timedelta(days=int(days_ahead)):
@@ -246,7 +256,7 @@ class Extractor:
 
     def _prompt(self, chunk: str, source: dict, page_url: str, today: date, partial: bool) -> str:
         return (
-            f"TODAY: {today.isoformat()} ({today.strftime('%A')}). Skip events before today.\n"
+            f"TODAY: {today.isoformat()} ({today.strftime('%A')})\n"
             f"Venue: {source['name']}\nPage: {page_url}\n"
             + ("This page lists events at MANY different venues: fill venue and address for each.\n"
                if source.get("multi_venue") else "")
