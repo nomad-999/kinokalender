@@ -1,0 +1,683 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinokalender//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:field notes (Kinokalender Berlin)
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+SUMMARY:reading music - repeat! · FAHRBEREITSCHAFT – teilelager
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+DTSTAMP:20261213T195118Z
+UID:bd4d747f25dac7e0d48a@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Screening reading music #1-#13\nInfo: https://www.field-notes.
+ berlin/index%2ephp/kalender/reading-music-repeat-0\nvia field notes
+LOCATION:FAHRBEREITSCHAFT – teilelager
+URL:https://www.field-notes.berlin/index%2ephp/kalender/reading-music-repe
+ at-0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MONSTERAMA · FELD Theater für junges Publikum
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+DTSTAMP:20261213T195118Z
+UID:62e56e9b28491c56436a@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jah
+ re\nInfo: https://www.field-notes.berlin/index%2ephp/kalender/monsterama-4
+ \nvia field notes
+LOCATION:FELD Theater für junges Publikum
+URL:https://www.field-notes.berlin/index%2ephp/kalender/monsterama-4
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+DTSTAMP:20261213T195118Z
+UID:71e38440deb006284468@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-39\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-39
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EMPTY · Acker Stadt Palast
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+DTSTAMP:20261213T195118Z
+UID:c3de3e265f3a43c3bc50@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Composition\, Video & Light by Matthias Erian.\nDoors open 17:
+ 30 / Start 18:00\nInfo: https://ackerstadtpalast.de/empty-matthias-erian\n
+ via echtzeitmusik
+LOCATION:Acker Stadt Palast\, Ackerstraße 169/170 10115 Berlin Mitte
+URL:https://ackerstadtpalast.de/empty-matthias-erian
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jazz & Lyrics: Special mit Tom Hickox · Tischlerei der Deutschen 
+ Oper Berlin
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+DTSTAMP:20261213T195118Z
+UID:6ee31c19b4f0986c90ac@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Die Fusion von Jazz mit Lyrik in der Tischlerei\nInfo: https:/
+ /www.field-notes.berlin/index%2ephp/kalender/jazz-lyrics-special-mit-tom-h
+ ickox\nvia field notes
+LOCATION:Tischlerei der Deutschen Oper Berlin
+URL:https://www.field-notes.berlin/index%2ephp/kalender/jazz-lyrics-specia
+ l-mit-tom-hickox
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CANCELLED: Sonic Tracers and Lucy Zhao: Sonic Borderlines 2026 –
+  Listening Series · Lettrétage
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+DTSTAMP:20261213T195118Z
+UID:f81dba15c19167028c5b@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:CANCELLED\nClaudia van Hasselt (mezzo-soprano)\, Bakr Khleifi 
+ (oud)\, Mathis Mayr (cello)\, Jeremy Woodruff (baritone sax\, bansuri\, ne
+ y)\, Lucy Zhao (pipa).\nCancelled. Doors 19:30\, Concert 20:00. Tickets 10
+  / red. 7 €.\nInfo: http://www.sonicborderlines.org\nvia echtzeitmusik
+LOCATION:Lettrétage\, Veteranenstraße 21\, 10119 Berlin Mitte
+STATUS:CANCELLED
+URL:http://www.sonicborderlines.org
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261214T160000Z
+DTEND:20261214T180000Z
+DTSTAMP:20261213T195118Z
+UID:82d6bfdc4751539575ee@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-40\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-40
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261215T160000Z
+DTEND:20261215T180000Z
+DTSTAMP:20261213T195118Z
+UID:c0893da7d01ccddd46b1@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-41\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-41
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mink pres. Return To Sender · silent green
+DTSTART:20261215T190000Z
+DTEND:20261215T210000Z
+DTSTAMP:20261213T195118Z
+UID:fdceebb7d5875f87c1db@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Info: https://www.field-notes.berlin/index%2ephp/kalender/mink
+ -pres-return-sender\nvia field notes
+LOCATION:silent green
+URL:https://www.field-notes.berlin/index%2ephp/kalender/mink-pres-return-s
+ ender
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261216T160000Z
+DTEND:20261216T180000Z
+DTSTAMP:20261213T195118Z
+UID:30d13d798d26a43628c3@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-42\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-42
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sonic Art Bar #21 · Errant Sound / Miss Read
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+DTSTAMP:20261213T195118Z
+UID:540a9ad87bb455029897@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)\nI
+ nfo: https://www.field-notes.berlin/index%2ephp/kalender/sonic-art-bar-21
+ \nvia field notes
+LOCATION:Errant Sound / Miss Read
+URL:https://www.field-notes.berlin/index%2ephp/kalender/sonic-art-bar-21
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Widmann Kammerkonzert · Theater im Delphi
+DTSTART:20261216T183000Z
+DTEND:20261216T203000Z
+DTSTAMP:20261213T195118Z
+UID:673661e1ad6072b308b7@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Info: https://www.field-notes.berlin/index%2ephp/kalender/widm
+ ann-kammerkonzert\nvia field notes
+LOCATION:Theater im Delphi
+URL:https://www.field-notes.berlin/index%2ephp/kalender/widmann-kammerkonz
+ ert
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GAMUT INC listening session · after berlin
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+DTSTAMP:20261213T195118Z
+UID:8d33aaa42374d0ac0ee8@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Listening session of gamut inc's new album 'music for air' pla
+ yed by KARLRECORDS.\nDoors 19.00\, start 20.00\, free entrance\nInfo: http
+ s://www.field-notes.berlin/index%2ephp/kalender/listening-session-gamut-in
+ cs-new-album-music-air\nvia echtzeitmusik
+LOCATION:after berlin\, Köpenicker Straße 187-188\, 10997 Berlin (backya
+ rd left side)
+URL:https://www.field-notes.berlin/index%2ephp/kalender/listening-session-
+ gamut-incs-new-album-music-air
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Weihnachtskonzert mit den Blechbläsern der Berliner Philharmonike
+ r · Philharmonie\, Kammermusiksaal
+DTSTART:20261216T190000Z
+DTEND:20261216T210000Z
+DTSTAMP:20261213T195118Z
+UID:c6f72e1155d386016b0d@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Info: https://www.field-notes.berlin/index%2ephp/kalender/weih
+ nachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker\nvia field 
+ notes
+LOCATION:Philharmonie\, Kammermusiksaal
+URL:https://www.field-notes.berlin/index%2ephp/kalender/weihnachtskonzert-
+ mit-den-blechblasern-der-berliner-philharmoniker
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SCHLIPPENBACH / WALSDORFF QUARTETT · PANDA platforma
+DTSTART:20261216T193000Z
+DTEND:20261216T213000Z
+DTSTAMP:20261213T195118Z
+UID:30d1971dc8e80ba1e86b@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Alexander von Schlippenbach (piano)\, Henrik Walsdorff (alto s
+ axophone)\, Antonio Borghini (double bass)\, Jan Leipnitz (drums).\nDoors 
+ 20h\, admission 10€\nInfo: https://panda-platforma.berlin\nvia echtzeitm
+ usik
+LOCATION:PANDA platforma\, Knaackstraße 97 (i.d. Kulturbrauerei\, Gebäud
+ e 8) 10435 Berlin
+URL:https://panda-platforma.berlin
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Experimentik #99 · TIK-Theater im Kino (Nord)
+DTSTART:20261216T193000Z
+DTEND:20261216T213000Z
+DTSTAMP:20261213T195118Z
+UID:4ae55eae4c6e590ef189@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Judith Hamann / Fyodor Stepanov\nInfo: https://www.field-notes
+ .berlin/index%2ephp/kalender/experimentik-99\nvia field notes
+LOCATION:TIK-Theater im Kino (Nord)
+URL:https://www.field-notes.berlin/index%2ephp/kalender/experimentik-99
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261217T160000Z
+DTEND:20261217T180000Z
+DTSTAMP:20261213T195118Z
+UID:c39e8d0e3e9dc20be102@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-43\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-43
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261218T160000Z
+DTEND:20261218T180000Z
+DTSTAMP:20261213T195118Z
+UID:4d9f6d74b8dfa54a8ce1@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-44\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-44
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cantadoras II: Derya Yıldırım · Haus der Kulturen der Welt
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
+DTSTAMP:20261213T195118Z
+UID:9abb5b386be3fa9600b3@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Eine translokale Reihe in Kooperation mit Berliner Partner*inn
+ en\nInfo: https://www.field-notes.berlin/index%2ephp/kalender/cantadoras-i
+ i-derya-yildirim\nvia field notes
+LOCATION:Haus der Kulturen der Welt
+URL:https://www.field-notes.berlin/index%2ephp/kalender/cantadoras-ii-dery
+ a-yildirim
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Tobias Euler – live performance with robotic instruments (SONIC 
+ SHIFT) · Kapelle99
+DTSTART:20261219T110000Z
+DTEND:20261219T130000Z
+DTSTAMP:20261213T195118Z
+UID:7533b7da9315158d52c5@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition Sat a
+ nd Sun 19–20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/son
+ icshift\nvia echtzeitmusik
+LOCATION:Kapelle99\, Boxhagener Straße 99\, 10245 Berlin
+URL:https://studioeuler.com/sonicshift
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+DTSTAMP:20261213T195118Z
+UID:728b9a0465df4914ae31@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-45\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-45
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+DTSTAMP:20261213T195118Z
+UID:16c6b8306c356ae2ac1c@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-46\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-46
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261221T160000Z
+DTEND:20261221T180000Z
+DTSTAMP:20261213T195118Z
+UID:97cdc8458c355171fc6e@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-47\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-47
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261222T160000Z
+DTEND:20261222T180000Z
+DTSTAMP:20261213T195118Z
+UID:a133e190aa3a83c2befd@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-48\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-48
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261223T160000Z
+DTEND:20261223T180000Z
+DTSTAMP:20261213T195118Z
+UID:8c3064ef85b726403fd4@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-49\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-49
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261224T160000Z
+DTEND:20261224T180000Z
+DTSTAMP:20261213T195118Z
+UID:d4cba2a38500fe921aac@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-50\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-50
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+DTSTAMP:20261213T195118Z
+UID:e9efe44a990487e59dbd@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-51\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-51
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Olivier Messiaen: La Nativité du Seigneur · Kaiser- Friedrich-Ge
+ dächtniskirche
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+DTSTAMP:20261213T195118Z
+UID:514ad59ec05b074b35a2@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Neuf méditations pour orgue (1936)\nInfo: https://www.field-n
+ otes.berlin/index%2ephp/kalender/olivier-messiaen-la-nativite-du-seigneur
+ \nvia field notes
+LOCATION:Kaiser- Friedrich-Gedächtniskirche
+URL:https://www.field-notes.berlin/index%2ephp/kalender/olivier-messiaen-l
+ a-nativite-du-seigneur
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+DTSTAMP:20261213T195118Z
+UID:3a8480877fd33512a82c@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-52\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-52
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+DTSTAMP:20261213T195118Z
+UID:ecde742c590474e5a4de@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-53\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-53
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261228T160000Z
+DTEND:20261228T180000Z
+DTSTAMP:20261213T195118Z
+UID:1db461fa0280cff5b7e4@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-54\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-54
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Improvisation and the Reimagining of Classical Traditions · Kühl
+ spot Social Club
+DTSTART:20261228T193000Z
+DTEND:20261228T213000Z
+DTSTAMP:20261213T195118Z
+UID:da3a803438e9f63b867d@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Set 1: Isabel Anders - piano\, „24 IMPROVISED PRÉLUDES“ (
+ after Scriabin). Set 2: Julia Biłat - cello\, „Absolutely disgraceful X
+ XX“\nInfo: https://www.field-notes.berlin/index%2ephp/kalender/improvisa
+ tion-and-reimagining-classical-traditions\nvia echtzeitmusik
+LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
+ Berlin Weißensee
+URL:https://www.field-notes.berlin/index%2ephp/kalender/improvisation-and-
+ reimagining-classical-traditions
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261229T160000Z
+DTEND:20261229T180000Z
+DTSTAMP:20261213T195118Z
+UID:08e2d435be559c1103e0@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-55\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-55
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261230T160000Z
+DTEND:20261230T180000Z
+DTSTAMP:20261213T195118Z
+UID:ec0bc094859e74355542@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-56\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-56
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+DTSTAMP:20261213T195118Z
+UID:0fd0749b380a07dd00cb@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-port
+ rait-57\nvia field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-son
+ ic-portrait-57
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+DTSTAMP:20261213T195118Z
+UID:03be031f85091fa7b47f@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-29\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 29
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+DTSTAMP:20261213T195118Z
+UID:2043dc46c32191f0aa97@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-59\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 59
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270103T160000Z
+DTEND:20270103T180000Z
+DTSTAMP:20261213T195118Z
+UID:5fe11c540093777e7dc4@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-60\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 60
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270104T160000Z
+DTEND:20270104T180000Z
+DTSTAMP:20261213T195118Z
+UID:4f72f3ce90f24d8e33b2@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-61\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 61
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270105T160000Z
+DTEND:20270105T180000Z
+DTSTAMP:20261213T195118Z
+UID:6f7a772c62509363c897@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-62\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 62
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meeting · Berliner Kabarett Anstalt (BKA-Theater)
+DTSTART:20270105T190000Z
+DTEND:20270105T210000Z
+DTSTAMP:20261213T195118Z
+UID:3f87347d5e4e772a173a@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Unerhörte Musik\nInfo: https://www.field-notes.berlin/kalende
+ r/meeting\nvia field notes
+LOCATION:Berliner Kabarett Anstalt (BKA-Theater)
+URL:https://www.field-notes.berlin/kalender/meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270106T160000Z
+DTEND:20270106T180000Z
+DTSTAMP:20261213T195118Z
+UID:070f5e10db22d5ca2a4a@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-63\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 63
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270107T160000Z
+DTEND:20270107T180000Z
+DTSTAMP:20261213T195118Z
+UID:cf3aa08d77e72583558f@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-64\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 64
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LAUREN NEWTON / JOËLLE LÉANDRE · exploratorium berlin
+DTSTART:20270107T190000Z
+DTEND:20270107T210000Z
+DTSTAMP:20261213T195118Z
+UID:461b3daedb4eb6016769@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Lauren Newton (US/DE): voice\; Joëlle Léandre (FR): double b
+ ass\nConcert Series "Improvisation International". 19:00–19:45 soundwalk
+  with Thomas Gerwin. Admission 15/12/6 €. Box office opens 19:30\nInfo: 
+ https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joel
+ le-leandre/\nvia echtzeitmusik
+LOCATION:exploratorium berlin\, Zossener Straße 24 10961 Berlin Kreuzberg
+URL:https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-
+ joelle-leandre/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270108T160000Z
+DTEND:20270108T180000Z
+DTSTAMP:20261213T195118Z
+UID:10a8259234578fb09d48@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-65\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 65
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+DTSTAMP:20261213T195118Z
+UID:8d386deb6e2247721438@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-66\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 66
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nixon in China · Deutsche Oper Berlin
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+DTSTAMP:20261213T195118Z
+UID:de9889b20c7824b5cacf@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Oper in drei Akten von John Adams\nInfo: https://www.field-not
+ es.berlin/kalender/nixon-china-2\nvia field notes
+LOCATION:Deutsche Oper Berlin
+URL:https://www.field-notes.berlin/kalender/nixon-china-2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Neukölln. Oliwa. Sonic Portrait. · Galerie im Saalbau
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+DTSTAMP:20261213T195118Z
+UID:c90c460569b5c4313ab9@kinokalender
+CATEGORIES:field notes
+DESCRIPTION:Soundinstallation by Bea Targosz and Marcin Dymiter\nInfo: htt
+ ps://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-67\nvia
+  field notes
+LOCATION:Galerie im Saalbau
+URL:https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-
+ 67
+END:VEVENT
+END:VCALENDAR
