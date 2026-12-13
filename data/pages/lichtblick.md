@@ -11,6 +11,8 @@ Kastanienallee 77, Tel. 030 - 44 05 81 79
 
 [Instagram](https://instagram.com/kinolichtblickberlin/)
 
+[Newsletter](https://lichtblick-kino.org/programm/newsletter/)
+
 [Gutscheine](https://www.kinoheld.de/kino/berlin/lichtblick-kino-berlin/gutscheine?mode=widget%23panel-seats)
 
 ---
@@ -725,6 +727,8 @@ Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konk
 [Lichtblick-12-2026.pdf](https://lichtblick-kino.org/programm/Downloads/Programm/Lichtblick-12-2026.pdf) (147 kB)
 
 ---
+
+[**Newsletter abonnieren / abbestellen**](https://lichtblick-kino.org/programm/newsletter/)
 
 [**Gutscheine online kaufen**](https://www.kinoheld.de/kino/berlin/lichtblick-kino-berlin/gutscheine?mode=widget%23panel-seats)
 

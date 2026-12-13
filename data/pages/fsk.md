@@ -3,7 +3,6 @@
 
 ### So., 13. 12.
 
-* [Down And Out In Paris](https://fsk-kino.peripherfilm.de/down-and-out-in-paris/ "Zur Filmseite: Down And Out In Paris") 18:15
 * [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 19:45
 * [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:15
 
