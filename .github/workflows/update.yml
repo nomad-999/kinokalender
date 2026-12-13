@@ -11,7 +11,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["site/index.html", "sources.yaml", "kinokalender/**"]
+    paths: ["site/index.html", "config.yaml", "sources/**", "kinokalender/**"]
  
 permissions:
   contents: write
