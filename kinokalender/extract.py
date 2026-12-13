@@ -1,0 +1,248 @@
+"""Use Claude to turn a page's text into structured events, then validate them in code.
+
+The model only reads the page; dates, years, times and links are checked
+and fixed afterwards in plain Python, so one odd answer can't break the calendar.
+"""
+from __future__ import annotations
+
+import hashlib
+import logging
+import os
+import re
+import unicodedata
+from datetime import date, datetime, timedelta
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
+
+from .textify import chunk_text
+
+log = logging.getLogger(__name__)
+
+DEFAULT_MODEL = os.environ.get("KINOKALENDER_MODEL", "claude-haiku-5-5")
+
+TOOL = {
+    "name": "save_events",
+    "description": "Save every dated event/screening found on the page.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "events": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "title": {"type": "string", "description": "Film or event title only, without the series name or language tag."},
+                        "date": {"type": "string", "description": "YYYY-MM-DD"},
+                        "weekday_on_page": {"type": ["string", "null"], "description": "Weekday exactly as printed for this date (e.g. 'So', 'Sun', 'Sonntag'), or null."},
+                        "time": {"type": ["string", "null"], "description": "Start time HH:MM, 24h, exactly as printed (keep '24:00'). Null if no time."},
+                        "end_time": {"type": ["string", "null"], "description": "End time HH:MM if printed, else null."},
+                        "duration_minutes": {"type": ["integer", "null"], "description": "Runtime in minutes if printed, else null."},
+                        "series": {"type": ["string", "null"], "description": "Film series / programme strand, if any."},
+                        "director": {"type": ["string", "null"]},
+                        "country_year": {"type": ["string", "null"], "description": "e.g. 'France 1964'"},
+                        "language_version": {"type": ["string", "null"], "description": "e.g. 'OmU', 'OV', 'Original version with English subtitles'"},
+                        "note": {"type": ["string", "null"], "description": "Guests, Q&A, introductions, doors/start times, price. Short."},
+                        "description": {"type": ["string", "null"], "description": "For concerts/performances: the line-up or a 1-2 sentence summary, max ~300 characters. Null for films."},
+                        "venue": {"type": ["string", "null"], "description": "Venue name, only if the page lists events at many different venues."},
+                        "address": {"type": ["string", "null"], "description": "Venue street address, only if printed with the event."},
+                        "cancelled": {"type": "boolean", "description": "True if the page says this event is cancelled/abgesagt/entfällt."},
+                        "url": {"type": ["string", "null"], "description": "Link to the event/film detail page."},
+                        "ticket_url": {"type": ["string", "null"]},
+                    },
+                    "required": ["title", "date", "time"],
+                },
+            }
+        },
+        "required": ["events"],
+    },
+}
+
+SYSTEM = """You extract screenings/events from the text of an event-listing web page.
+
+Rules:
+- Return one entry per individual screening/occurrence (a film shown 3 times = 3 entries).
+- Only include entries that have a concrete date on the page. Skip undated overviews,
+  navigation, "coming soon" teasers without dates, and closure notices
+  ("Betriebsferien", "keine Vorstellung", "geschlossen").
+- Dates on the page often have no year. Pick the year so the date is the nearest one
+  on or after roughly a week before TODAY (lists that run past December continue into
+  the next year).
+- When a date appears only once above several times, it applies to all following
+  times until the next date.
+- Events marked as cancelled: still include them, with cancelled = true.
+- Copy times exactly as printed, converted to HH:MM ("18.30 Uhr" -> "18:30"; keep "24:00").
+- Keep titles in their original language; don't translate or embellish anything.
+- Leave a field null when the page doesn't state it. Never invent links.
+"""
+
+WEEKDAYS = {  # first two letters -> Python weekday()
+    "mo": 0, "di": 1, "tu": 1, "mi": 2, "we": 2, "do": 3, "th": 3,
+    "fr": 4, "sa": 5, "so": 6, "su": 6,
+}
+
+
+def _norm_title(title: str) -> str:
+    t = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
+
+
+def make_uid(source_id: str, start_iso: str, title: str) -> str:
+    h = hashlib.sha1(f"{source_id}|{start_iso}|{_norm_title(title)}".encode()).hexdigest()
+    return f"{h[:20]}@kinokalender"
+
+
+def _fix_year(d: date, today: date, weekday_text: str | None) -> date:
+    candidates = [d]
+    for delta in (1, -1):
+        try:
+            candidates.append(d.replace(year=d.year + delta))
+        except ValueError:  # 29 Feb
+            pass
+    # 1) the printed weekday must match; 2) the date must be plausible (from a month
+    #    ago to ~13 months ahead). The model's own answer wins if it passes both.
+    wd = WEEKDAYS.get((weekday_text or "").strip().lower()[:2])
+    if wd is not None and d.weekday() != wd:
+        matching = [c for c in candidates if c.weekday() == wd]
+        if matching:
+            candidates = matching
+    lo, hi = today - timedelta(days=30), today + timedelta(days=400)
+    plausible = [c for c in candidates if lo <= c <= hi]
+    if plausible:
+        return plausible[0]
+    return min(candidates, key=lambda c: abs((c - today).days))
+
+
+def _parse_hm(s: str | None) -> tuple[int, int] | None:
+    if not s:
+        return None
+    m = re.match(r"^\s*(\d{1,2})[:.](\d{2})", s)
+    if not m:
+        return None
+    h, mi = int(m.group(1)), int(m.group(2))
+    return (h, mi) if 0 <= h <= 24 and 0 <= mi < 60 else None
+
+
+def _clean(s) -> str | None:
+    if s is None:
+        return None
+    s = re.sub(r"\s+", " ", str(s)).strip()
+    return s or None
+
+
+def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
+              default_minutes: int) -> dict | None:
+    title = _clean(raw.get("title"))
+    if not title:
+        return None
+    try:
+        d = date.fromisoformat(str(raw.get("date"))[:10])
+    except ValueError:
+        log.warning("  skipping %r: bad date %r", title, raw.get("date"))
+        return None
+    d = _fix_year(d, today, raw.get("weekday_on_page"))
+
+    hm = _parse_hm(raw.get("time"))
+    all_day = hm is None
+    if all_day:
+        start = datetime(d.year, d.month, d.day, tzinfo=tz)
+        end = start + timedelta(days=1)
+    else:
+        h, mi = hm
+        start = datetime(d.year, d.month, d.day, tzinfo=tz) + timedelta(hours=h, minutes=mi)
+        end = None
+        ehm = _parse_hm(raw.get("end_time"))
+        if ehm:
+            end = datetime(start.year, start.month, start.day, tzinfo=tz) + timedelta(hours=ehm[0], minutes=ehm[1])
+            if end <= start:
+                end += timedelta(days=1)
+        if end is None:
+            dur = raw.get("duration_minutes")
+            dur = dur if isinstance(dur, int) and 5 <= dur <= 900 else default_minutes
+            end = start + timedelta(minutes=dur)
+
+    def link(u):
+        u = _clean(u)
+        if not u:
+            return None
+        u = urljoin(page_url, u)
+        return u if u.startswith(("http://", "https://")) else None
+
+    days_ahead = source.get("days_ahead")
+    if days_ahead and start.date() > today + timedelta(days=int(days_ahead)):
+        return None
+
+    multi = bool(source.get("multi_venue"))
+    venue = _clean(raw.get("venue")) if multi else None
+    description = _clean(raw.get("description"))
+    if description and len(description) > 400:
+        description = description[:397].rsplit(" ", 1)[0] + "…"
+
+    start_iso = start.isoformat()
+    # For multi-venue calendars the venue is part of the identity of an event.
+    uid_title = f"{title}|{_norm_title(venue)}" if venue else title
+    return {
+        "uid": make_uid(source["id"], start_iso, uid_title),
+        "source": source["id"],
+        "title": title,
+        "start": start_iso,
+        "end": end.isoformat(),
+        "all_day": all_day,
+        "series": _clean(raw.get("series")),
+        "director": _clean(raw.get("director")),
+        "country_year": _clean(raw.get("country_year")),
+        "language_version": _clean(raw.get("language_version")),
+        "note": _clean(raw.get("note")),
+        "description": description,
+        "venue": venue,
+        "address": _clean(raw.get("address")) if multi else None,
+        "cancelled": raw.get("cancelled") is True,
+        "url": link(raw.get("url")) or page_url,
+        "ticket_url": link(raw.get("ticket_url")),
+    }
+
+
+class Extractor:
+    def __init__(self, model: str = DEFAULT_MODEL):
+        self.model = model
+        self._client = None
+
+    def call_model(self, user_prompt: str) -> list[dict]:
+        if self._client is None:
+            import anthropic
+            self._client = anthropic.Anthropic(max_retries=4)
+        msg = self._client.messages.create(
+            model=self.model,
+            max_tokens=16_000,
+            system=SYSTEM,
+            tools=[TOOL],
+            tool_choice={"type": "tool", "name": TOOL["name"]},
+            messages=[{"role": "user", "content": user_prompt}],
+        )
+        if msg.stop_reason == "max_tokens":
+            log.warning("  model output was cut off; some events may be missing")
+        for block in msg.content:
+            if block.type == "tool_use":
+                return list(block.input.get("events") or [])
+        return []
+
+    def extract(self, text: str, source: dict, page_url: str, today: date,
+                tz: ZoneInfo, default_minutes: int) -> list[dict]:
+        events: dict[str, dict] = {}
+        chunks = chunk_text(text)
+        for i, chunk in enumerate(chunks, 1):
+            prompt = (
+                f"TODAY: {today.isoformat()} ({today.strftime('%A')})\n"
+                f"Venue: {source['name']}\nPage: {page_url}\n"
+                + ("This page lists events at MANY different venues: fill venue and address for each.\n"
+                   if source.get("multi_venue") else "")
+                + (f"Only include events up to {(today + timedelta(days=int(source['days_ahead']))).isoformat()}; "
+                   "skip everything later.\n" if source.get("days_ahead") else "")
+                + (f"Notes about this page: {source['hints'].strip()}\n" if source.get("hints") else "")
+                + (f"(Part {i} of {len(chunks)} of the page; parts overlap slightly.)\n" if len(chunks) > 1 else "")
+                + f"\n<page>\n{chunk}\n</page>"
+            )
+            for raw in self.call_model(prompt):
+                ev = normalize(raw, source, page_url, today, tz, default_minutes)
+                if ev:
+                    events.setdefault(ev["uid"], ev)
+        return sorted(events.values(), key=lambda e: e["start"])

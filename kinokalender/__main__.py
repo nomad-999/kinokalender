@@ -1,0 +1,138 @@
+"""Run the whole pipeline:  python -m kinokalender [options]"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import logging
+import sys
+from datetime import date, datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+from .ics import build_calendar
+from .store import load_json, looks_broken, merge, save_json
+from .textify import html_to_text
+
+ROOT = Path(__file__).resolve().parent.parent
+log = logging.getLogger("kinokalender")
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description="Scrape event sources into a calendar.")
+    ap.add_argument("--config", type=Path, default=ROOT / "sources.yaml")
+    ap.add_argument("--data", type=Path, default=ROOT / "data", help="state folder")
+    ap.add_argument("--site", type=Path, default=ROOT / "site", help="output folder")
+    ap.add_argument("--only", nargs="*", help="only these source ids")
+    ap.add_argument("--force", action="store_true", help="re-run the AI even if a page is unchanged")
+    ap.add_argument("--html-dir", type=Path, help="read <id>.html from here instead of downloading")
+    ap.add_argument("--save-html", type=Path, help="also save downloaded HTML here (for debugging)")
+    ap.add_argument("--today", type=date.fromisoformat, help="pretend today is this date (testing)")
+    ap.add_argument("--build-only", action="store_true", help="skip scraping; rebuild outputs from stored events")
+    ap.add_argument("-v", "--verbose", action="store_true")
+    args = ap.parse_args(argv)
+
+    logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
+                        format="%(levelname)s %(message)s")
+
+    config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
+    tz = ZoneInfo(config.get("timezone", "Europe/Berlin"))
+    default_minutes = int(config.get("default_duration_minutes", 120))
+    sources = [s for s in config["sources"] if not args.only or s["id"] in args.only]
+    sources_by_id = {s["id"]: s for s in config["sources"]}
+
+    now = datetime.now(tz)
+    if args.today:
+        now = datetime(args.today.year, args.today.month, args.today.day, 12, tzinfo=tz)
+    today = now.date()
+
+    events_path = args.data / "events.json"
+    cache_path = args.data / "cache.json"
+    stored = load_json(events_path, [])
+    cache = load_json(cache_path, {})
+    fresh_by_source: dict[str, list[dict]] = {}
+    failures = []
+
+    if not args.build_only:
+        from .extract import Extractor
+        extractor = Extractor()
+        context_cm = None
+        context = None
+        try:
+            for src in sources:
+                log.info("%s", src["name"])
+                urls = src["url"] if isinstance(src["url"], list) else [src["url"]]
+                try:
+                    texts = []
+                    for i, url in enumerate(urls):
+                        suffix = f"-{i}" if len(urls) > 1 else ""
+                        if args.html_dir:
+                            html = (args.html_dir / f"{src['id']}{suffix}.html").read_text(encoding="utf-8")
+                        else:
+                            if context is None:
+                                from .fetch import browser_session
+                                context_cm = browser_session(str(tz))
+                                context = context_cm.__enter__()
+                            from .fetch import fetch_html
+                            html = fetch_html(context, url, src.get("load_more"), src.get("max_clicks", 20))
+                            if args.save_html:
+                                args.save_html.mkdir(parents=True, exist_ok=True)
+                                (args.save_html / f"{src['id']}{suffix}.html").write_text(html, encoding="utf-8")
+                        texts.append((url, html_to_text(html, url)))
+
+                    digest = hashlib.sha256(
+                        (repr(src) + "".join(t for _, t in texts)).encode()).hexdigest()
+                    cached = cache.get(src["id"])
+                    if cached and cached.get("hash") == digest and not args.force:
+                        log.info("  page unchanged, reusing %d events", len(cached["events"]))
+                        events = cached["events"]
+                    else:
+                        events = []
+                        for url, text in texts:
+                            log.info("  %d characters of text -> AI", len(text))
+                            events += extractor.extract(text, src, url, today, tz, default_minutes)
+                        cache[src["id"]] = {"hash": digest, "updated": now.isoformat(), "events": events}
+                    log.info("  %d events", len(events))
+
+                    if looks_broken(src["id"], events, stored, now):
+                        raise RuntimeError("no events found, but upcoming ones were known; keeping old data")
+                    fresh_by_source[src["id"]] = events
+                except Exception as exc:  # one broken source must not stop the others
+                    log.error("  FAILED: %s", exc)
+                    failures.append(src["id"])
+        finally:
+            if context_cm is not None:
+                context_cm.__exit__(None, None, None)
+
+        stored = merge(stored, fresh_by_source, now)
+        save_json(events_path, stored)
+        save_json(cache_path, cache)
+
+    write_outputs(stored, config, sources_by_id, args.site, now)
+    log.info("done: %d events in total%s", len(stored),
+             f"; failed: {', '.join(failures)}" if failures else "")
+    return 1 if failures and len(failures) == len(sources) else 0
+
+
+def write_outputs(events, config, sources_by_id, site: Path, now) -> None:
+    site.mkdir(parents=True, exist_ok=True)
+    (site / "ics").mkdir(exist_ok=True)
+    title = config.get("title", "Kinokalender Berlin")
+    (site / "calendar.ics").write_bytes(build_calendar(events, sources_by_id, title))
+    for sid, src in sources_by_id.items():
+        own = [e for e in events if e["source"] == sid]
+        (site / "ics" / f"{sid}.ics").write_bytes(
+            build_calendar(own, sources_by_id, f"{src['name']} ({title})"))
+    save_json(site / "events.json", {
+        "title": title,
+        "generated": now.isoformat(timespec="minutes"),
+        "sources": [{k: s.get(k) for k in ("id", "name", "address", "color")}
+                    | {"page": s["url"] if isinstance(s["url"], str) else s["url"][0]}
+                    for s in sources_by_id.values()],
+        "events": events,
+    })
+
+
+if __name__ == "__main__":
+    sys.exit(main())
