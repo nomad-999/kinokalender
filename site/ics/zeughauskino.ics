@@ -8,10 +8,22 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261213T150000Z
+DTEND:20261213T170000Z
+DTSTAMP:20261213T183846Z
+UID:925dcd7e183c21701f19@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1951\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Unbekannter Titel · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T183351Z
+DTSTAMP:20261213T183846Z
 UID:16e8e96aa61ab73f6995@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nInfo: https://www.dhm.de/zeughauskino/spielplan/
@@ -23,11 +35,1200 @@ BEGIN:VEVENT
 SUMMARY:Unknown · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T183351Z
+DTSTAMP:20261213T183846Z
 UID:3d49e05f90e0badab028@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nFormat: 35mm\nInfo: https://www.dhm.de/zeughauskino/
  spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+DTSTAMP:20261213T183846Z
+UID:ec9b0089112a3bcb411e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1976\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carl Peters / Majubs Reise · Zeughauskino
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+DTSTAMP:20261213T183846Z
+UID:f22f5e89d7b0a5773a55@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1941\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zärtlich kreist die Faust · Zeughauskino
+DTSTART:20261215T180000Z
+DTEND:20261215T200000Z
+DTSTAMP:20261213T183846Z
+UID:0abb157811bde6983f74@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Filmtagebuch mit Lutz Rathenow\, Schriftsteller\, Ostberlin\nD
+  1990\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261218T163000Z
+DTEND:20261218T183000Z
+DTSTAMP:20261213T183846Z
+UID:f419047287a834adf622@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1933\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
+DTSTAMP:20261213T183846Z
+UID:b4403029637e9d55c824@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1988\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+DTSTAMP:20261213T183846Z
+UID:a200e98c6265586d0572@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261219T193000Z
+DTEND:20261219T213000Z
+DTSTAMP:20261213T183846Z
+UID:50b23f38f7f0ec05379d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1972\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zärtlich kreist die Faust · Zeughauskino
+DTSTART:20261220T143000Z
+DTEND:20261220T163000Z
+DTSTAMP:20261213T183846Z
+UID:55f96c9fd89deda45b7e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Filmtagebuch mit Lutz Rathenow\, Schriftsteller\, Ostberlin\nD
+  1990\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+DTSTAMP:20261213T183846Z
+UID:088bc36c45ac2bb174b3@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm (Trailershow)\nInfo: https://www.dhm.de/zeugha
+ uskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270108T180000Z
+DTEND:20270108T200000Z
+DTSTAMP:20261213T183846Z
+UID:07253ca38df9be64feab@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1983\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270109T180000Z
+DTEND:20270109T200000Z
+DTSTAMP:20261213T183846Z
+UID:fc174be962c2b6f336a0@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+DTSTAMP:20261213T183846Z
+UID:a06a17082c9c1d222dfd@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270110T173000Z
+DTEND:20270110T193000Z
+DTSTAMP:20261213T183846Z
+UID:4e3cf6fe1f86d55c755f@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270111T180000Z
+DTEND:20270111T200000Z
+DTSTAMP:20261213T183846Z
+UID:f45f17cbcd42dd184e6e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1983\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270112T180000Z
+DTEND:20270112T200000Z
+DTSTAMP:20261213T183846Z
+UID:c5c8c31ff126cedc13b8@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2000\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270115T180000Z
+DTEND:20270115T200000Z
+DTSTAMP:20261213T183846Z
+UID:d29015f2b8a8b9260c53@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:AR/ES 1984\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielp
+ lan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270116T160000Z
+DTEND:20270116T180000Z
+DTSTAMP:20261213T183846Z
+UID:7fd425432b4c0a9cc0b5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+DTSTAMP:20261213T183846Z
+UID:5b0c15f614e5e1b54b9f@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270117T143000Z
+DTEND:20270117T163000Z
+DTSTAMP:20261213T183846Z
+UID:4f81d6efc283bdc6b8f5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+DTSTAMP:20261213T183846Z
+UID:a775fd13efa5aa462620@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:AR 1986\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270118T180000Z
+DTEND:20270118T200000Z
+DTSTAMP:20261213T183846Z
+UID:4c3fcc1695501c29020d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270119T180000Z
+DTEND:20270119T200000Z
+DTSTAMP:20261213T183846Z
+UID:d1ba3df0c261e335cd22@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:USA 2016\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270122T180000Z
+DTEND:20270122T200000Z
+DTSTAMP:20261213T183846Z
+UID:65623afd1d8bd40c7b0a@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:USA 1915\nStummfilm (englische ZT)\nInfo: https://www.dhm.de/z
+ eughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270123T163000Z
+DTEND:20270123T183000Z
+DTSTAMP:20261213T183846Z
+UID:d8a98c697a99cb782230@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+DTSTAMP:20261213T183846Z
+UID:54166cd629d6357d6c9f@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+DTSTAMP:20261213T183846Z
+UID:5c4a228626bf66f4465b@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:DZ/FR/BRD 1969\nOmeU\nInfo: https://www.dhm.de/zeughauskino/sp
+ ielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+DTSTAMP:20261213T183846Z
+UID:e0942ac2075eb5344a5d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270125T180000Z
+DTEND:20270125T200000Z
+DTSTAMP:20261213T183846Z
+UID:d8087936e3d600cb3f6e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:AR/IT 1993\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielp
+ lan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+DTSTAMP:20261213T183846Z
+UID:627ec755eb31d6e43b74@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:GB/USA 2023\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielp
+ lan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270129T163000Z
+DTEND:20270129T183000Z
+DTSTAMP:20261213T183846Z
+UID:fb31df9dc458417dee8c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270129T193000Z
+DTEND:20270129T213000Z
+DTSTAMP:20261213T183846Z
+UID:0eb9846cc4ec5c95ee40@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270130T160000Z
+DTEND:20270130T180000Z
+DTSTAMP:20261213T183846Z
+UID:e19fdfe61d68eb6c6365@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Yo\, la peor de todas · Zeughauskino
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+DTSTAMP:20261213T183846Z
+UID:b7eda0e8573615fe993c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:AR 1990\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+DTSTAMP:20261213T183846Z
+UID:85f6fd6bab98dbfe7dbe@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Forever Film · Zeughauskino
+DTSTART:20270131T160000Z
+DTEND:20270131T180000Z
+DTSTAMP:20261213T183846Z
+UID:4fdde3f0f1104447d54e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:USA 2006\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270131T173000Z
+DTEND:20270131T193000Z
+DTSTAMP:20261213T183846Z
+UID:3d5e09047045cb735a06@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270201T180000Z
+DTEND:20270201T200000Z
+DTSTAMP:20261213T183846Z
+UID:8bb5d398da36fc87ed80@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+DTSTAMP:20261213T183846Z
+UID:9f32d11c9c6898ad1433@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:USA 2013\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270205T163000Z
+DTEND:20270205T183000Z
+DTSTAMP:20261213T183846Z
+UID:0e19ec77b46f22037e13@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1919\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270205T190000Z
+DTEND:20270205T210000Z
+DTSTAMP:20261213T183846Z
+UID:b68cd3e1403afcadcb43@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270206T170000Z
+DTEND:20270206T190000Z
+DTSTAMP:20261213T183846Z
+UID:0a1ca0e0cc8663064ce0@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+DTSTAMP:20261213T183846Z
+UID:71ec443ef0b1a695b232@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270207T143000Z
+DTEND:20270207T163000Z
+DTSTAMP:20261213T183846Z
+UID:d3d60846c208b4725eb5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Vorprogramm\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270207T170000Z
+DTEND:20270207T190000Z
+DTSTAMP:20261213T183846Z
+UID:29c64fd1d7a77bf4c90e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Mit Abschlussfilm\nInfo: https://www.dhm.de/zeughauskino/spiel
+ plan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270208T180000Z
+DTEND:20270208T200000Z
+DTSTAMP:20261213T183846Z
+UID:f8e2812bfe20024b2745@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:SU 1977\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270209T180000Z
+DTEND:20270209T200000Z
+DTSTAMP:20261213T183846Z
+UID:431c1de9aa81065518c5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/JP 2023\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielpla
+ n/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270212T180000Z
+DTEND:20270212T200000Z
+DTSTAMP:20261213T183846Z
+UID:e6fbf23c9a7bc8ec0244@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1990\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270213T180000Z
+DTEND:20270213T200000Z
+DTSTAMP:20261213T183846Z
+UID:57138f70d8994bd68841@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D (West) 1948\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270214T170000Z
+DTEND:20270214T190000Z
+DTSTAMP:20261213T183846Z
+UID:9722678b76eefbc4cf41@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1990\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270215T180000Z
+DTEND:20270215T200000Z
+DTSTAMP:20261213T183846Z
+UID:5283980ac3acba28a00c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:DZ 1952\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270216T180000Z
+DTEND:20270216T200000Z
+DTSTAMP:20261213T183846Z
+UID:3b1abd14d4040cbaf6cc@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:TW 2020\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kurzfilmprogramm · Zeughauskino
+DTSTART:20270219T180000Z
+DTEND:20270219T200000Z
+DTSTAMP:20261213T183846Z
+UID:a8901df9c2d66365eb4a@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Info: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270220T170000Z
+DTEND:20270220T190000Z
+DTSTAMP:20261213T183846Z
+UID:fb8c016acb6dfeb81089@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:DZ 1965\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270220T193000Z
+DTEND:20270220T213000Z
+DTSTAMP:20261213T183846Z
+UID:5721441ad74daecd18a1@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:FR/CH/DZ/QA 2017\nOmeU\nInfo: https://www.dhm.de/zeughauskino/
+ spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270221T150000Z
+DTEND:20270221T170000Z
+DTSTAMP:20261213T183846Z
+UID:9bdb71d93505b3070473@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:FR/USA 2021\nOF\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270222T180000Z
+DTEND:20270222T200000Z
+DTSTAMP:20261213T183846Z
+UID:913ca83691650ed8444d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:SU 1985\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270223T180000Z
+DTEND:20270223T200000Z
+DTSTAMP:20261213T183846Z
+UID:20718946db93d8e126d9@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1939\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Inmitten von Deutschland · Zeughauskino
+DTSTART:20270226T180000Z
+DTEND:20270226T200000Z
+DTSTAMP:20261213T183846Z
+UID:a1340d257001fd03c58c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1982\nEröffnung der Werkschau mit Gästen\; R/B: Christop
+ h Hübner\, Gabriele Voss\; K: Christoph Hübner\; T/S: Gabriele Voss\; M:
+  Willem Breuker\; 77'\; DCP\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270227T163000Z
+DTEND:20270227T183000Z
+DTSTAMP:20261213T183846Z
+UID:2696a5ec4d268aeb0c4c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1989\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+DTSTAMP:20261213T183846Z
+UID:f6377fbebb0ef1cfccd2@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2006\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270228T140000Z
+DTEND:20270228T160000Z
+DTSTAMP:20261213T183846Z
+UID:cb44bc9e3adb5e1d1798@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2007\nOmU\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brachenthron (EmscherSkizze Nr. 51) · Zeughauskino
+DTSTART:20270228T170000Z
+DTEND:20270228T190000Z
+DTSTAMP:20261213T183846Z
+UID:7badcdc2a0faf43501ca@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2003\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270301T180000Z
+DTEND:20270301T200000Z
+DTSTAMP:20261213T183846Z
+UID:cf9f35078d4d39cbeb5c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BG 1961\nOmeU\nInfo: https://www.dhm.de/zeughauskino/spielplan
+ /
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eckard Schulz – Dortmund – Steeldrums · Zeughauskino
+DTSTART:20270302T180000Z
+DTEND:20270302T200000Z
+DTSTAMP:20261213T183846Z
+UID:e9523266e51c672011a2@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2013\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270305T163000Z
+DTEND:20270305T183000Z
+DTSTAMP:20261213T183846Z
+UID:3f0afae85312789f60f3@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1994\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270305T190000Z
+DTEND:20270305T210000Z
+DTSTAMP:20261213T183846Z
+UID:7ef38f21f2a4da8de2be@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270306T170000Z
+DTEND:20270306T190000Z
+DTSTAMP:20261213T183846Z
+UID:9ba6513f9fd0bd268977@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:IT/PL/D/FR 2026\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halde Hoheward (EmscherSkizze Nr. 33) · Zeughauskino
+DTSTART:20270306T190000Z
+DTEND:20270306T210000Z
+DTSTAMP:20261213T183846Z
+UID:9348a5e252cd5a021f3c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1998\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dokumentarisch Arbeiten: Herz Frank – Am Anfang war das Chaos / 
+ Dokumentarisch Arbeiten: Johan van der Keuken – Wirklichkeit für einen 
+ Augenblick · Zeughauskino
+DTSTART:20270307T143000Z
+DTEND:20270307T163000Z
+DTSTAMP:20261213T183846Z
+UID:87b5752b07eb09a06ee5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1995\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270307T170000Z
+DTEND:20270307T190000Z
+DTSTAMP:20261213T183846Z
+UID:07c4d620ee43dbe1df2f@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/HU/FR 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270308T180000Z
+DTEND:20270308T200000Z
+DTSTAMP:20261213T183846Z
+UID:47eba828bf40cfd44353@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 1994\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270309T180000Z
+DTEND:20270309T200000Z
+DTSTAMP:20261213T183846Z
+UID:3ec9333959e29dc29688@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:EmscherSkizzen (Auswahl) · Zeughauskino
+DTSTART:20270312T180000Z
+DTEND:20270312T200000Z
+DTSTAMP:20261213T183846Z
+UID:92cc972e0024864369e5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2006-2015\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270313T170000Z
+DTEND:20270313T190000Z
+DTSTAMP:20261213T183846Z
+UID:ea79802b5436e4b52924@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/AT 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270313T190000Z
+DTEND:20270313T210000Z
+DTSTAMP:20261213T183846Z
+UID:92bdb38934073bb67659@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/AT 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270314T143000Z
+DTEND:20270314T163000Z
+DTSTAMP:20261213T183846Z
+UID:8e68e3b1ae33a99ba649@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2017\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270314T170000Z
+DTEND:20270314T190000Z
+DTSTAMP:20261213T183846Z
+UID:c8db89e4a32e9fb0990c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270315T180000Z
+DTEND:20270315T200000Z
+DTSTAMP:20261213T183846Z
+UID:7a20ffa060db6369518c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/CH/GB 2026\nOmU\nInfo: https://www.dhm.de/zeughauskino/spiel
+ plan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270316T180000Z
+DTEND:20270316T200000Z
+DTSTAMP:20261213T183846Z
+UID:10a60c8cd417762803f5@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1978\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270319T163000Z
+DTEND:20270319T183000Z
+DTSTAMP:20261213T183846Z
+UID:390b0bc0d10d27c23f1a@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/AT 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Schweinebucht (EmscherSkizze Nr. 38) · Zeughauskino
+DTSTART:20270319T190000Z
+DTEND:20270319T210000Z
+DTSTAMP:20261213T183846Z
+UID:358423fc0bf4a445c20d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2019\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270320T180000Z
+DTEND:20270320T200000Z
+DTSTAMP:20261213T183846Z
+UID:3227058e328c307d448f@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2023\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270321T150000Z
+DTEND:20270321T170000Z
+DTSTAMP:20261213T183846Z
+UID:5ff0d6ebd93a30e1001e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1996\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270321T170000Z
+DTEND:20270321T190000Z
+DTSTAMP:20261213T183846Z
+UID:c136af6510333dae8136@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270322T180000Z
+DTEND:20270322T200000Z
+DTSTAMP:20261213T183846Z
+UID:ca0b813c32234c61ea4a@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270323T180000Z
+DTEND:20270323T200000Z
+DTSTAMP:20261213T183846Z
+UID:9f88485b895244e6c770@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:BRD 1996\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270326T170000Z
+DTEND:20270326T190000Z
+DTSTAMP:20261213T183846Z
+UID:4c7ede76942e6c36d0ec@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:IT/PL/D/FR 2026\nInfo: https://www.dhm.de/zeughauskino/spielpl
+ an/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270326T190000Z
+DTEND:20270326T210000Z
+DTSTAMP:20261213T183846Z
+UID:52904c72ea33faea910d@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/F 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270327T163000Z
+DTEND:20270327T183000Z
+DTSTAMP:20261213T183846Z
+UID:3a154803c57b2ee1b4fe@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:2025 D\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+DTSTAMP:20261213T183846Z
+UID:96a287c22f98e7147949@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:2026 D\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270328T153000Z
+DTEND:20270328T173000Z
+DTSTAMP:20261213T183846Z
+UID:6e5818a58e6fecb8b0cb@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D 2025\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270328T180000Z
+DTEND:20270328T200000Z
+DTSTAMP:20261213T183846Z
+UID:53367ce5b9e05afc4b8c@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/AT 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270329T133000Z
+DTEND:20270329T153000Z
+DTSTAMP:20261213T183846Z
+UID:adb2b655751c6276304e@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/F 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270329T160000Z
+DTEND:20270329T180000Z
+DTSTAMP:20261213T183846Z
+UID:9c1897a920b32ebf7725@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:D/AT 2026\nInfo: https://www.dhm.de/zeughauskino/spielplan/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/spielplan/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unbekannter Film · Zeughauskino
+DTSTART:20270330T170000Z
+DTEND:20270330T190000Z
+DTSTAMP:20261213T183846Z
+UID:eb9da488cd5373689148@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:FR/MO/D/MX/USA/GB/LV/SER 2025\nInfo: https://www.dhm.de/zeugha
+ uskino/spielplan/
 LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
  \, 10117 Berlin
 URL:https://www.dhm.de/zeughauskino/spielplan/
