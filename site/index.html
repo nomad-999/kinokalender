@@ -132,7 +132,8 @@ let hidden = new Set(store.get("kk-hidden", []));
 let query = "";
 
 function matches(ev) {
-  if (hidden.has(ev.source)) return false;
+  const srcs = [ev.source, ...(ev.also_listed_by || [])];
+  if (srcs.every(id => hidden.has(id))) return false;
   if (!query) return true;
   const hay = [ev.title, ev.series, ev.director, ev.note, ev.language_version, ev.description, ev.venue]
     .join(" ").toLowerCase();
@@ -169,7 +170,8 @@ function showEvent(ev) {
   const where = ev.venue ? [ev.venue, ev.address] : [src.name, src.address];
   const rows = [["Series", ev.series], ["Director", ev.director], ["Country / year", ev.country_year],
     ["Version", ev.language_version], ["Note", ev.note], ["Where", where.filter(Boolean).join(", ")],
-    ["Listed by", ev.venue ? src.name : null]]
+    ["Listed by", [ev.venue ? src.name : null, ...(ev.also_listed_by || []).map(id => (sourceMap[id] || {}).name || id)]
+      .filter(Boolean).join(", ") || null]]
     .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
   document.getElementById("eventBody").innerHTML = `
     <div class="venue"><span class="dot" style="background:${esc(src.color)}"></span>${esc(ev.venue || src.name)}</div>
