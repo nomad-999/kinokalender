@@ -1,0 +1,18 @@
+name: Spore Initiative
+url: https://spore-initiative.org/en/programming/participate/?tab=calendar
+address: Hermannstraße 86, 12051 Berlin
+color: "#4f46e5"
+days_ahead: 28           # the page lists ~4 months ahead
+hints: >
+  Calendar of a single venue, grouped under date headings like
+  "Sunday, 13. December 2026". Each entry: title, subtitle, a line like
+  "Sun 13.12.26 16:00-19:00" (start-end time), then tags like "Spore hosts",
+  "For free", audience and language. Use the subtitle as description and the
+  language/audience tags as note; use the entry's link as url.
+  SKIP the ongoing exhibitions and open-hours offers that repeat on every opening
+  day with the house's opening hours: "Fractured Lifeworlds", "Times in Common",
+  "Loss Gives Rise to Longing", "The Surly Bonds of Earth", "BEWEGUNGSBAUSTELLE",
+  and any other entry whose times are simply the opening hours (12:00-19:00 or
+  15:00-19:00) and that appears on most days. Include only actual events
+  (talks, screenings, workshops, book launches, concerts, performances...).
+  "Winter break" or other closure notices are not events.
