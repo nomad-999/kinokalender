@@ -11,16 +11,15 @@ BEGIN:VEVENT
 SUMMARY:LOM (Bennardo & Asher) | Emery\, Packard & Rasten · KM28
 DTSTART:20261201T193000Z
 DTEND:20261201T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4f737028c4963966820e@kinokalender
 CATEGORIES:KM28
-DESCRIPTION:Maya Bennardo (violin) & Leah Asher (violin) present their pro
- gram drifting/ambling\, featuring solo and duo works for violin by Luigi N
- ono\, Maya Bennardo\, and Leah Asher. Jacques Emery (double bass)\, Ryan P
- ackard (drums) & Fredrik Rasten (guitars\, shruti boxes) present individua
- l and collective compositions focusing on an intermingling of just-intonat
- ion harmony\, texture\, and rhythm.\nDoors 20:00 · entry by donation\nInf
- o: https://www.km28.de/
+DESCRIPTION:Maya Bennardo & Leah Asher (violin) present drifting/ambling\,
+  solo and duo violin works by Luigi Nono\, Maya Bennardo\, and Leah Asher.
+  Emery\, Packard & Rasten: Jacques Emery (double bass)\, Ryan Packard (dru
+ ms) & Fredrik Rasten (guitars\, shruti boxes) play just-intonation harmony
+ \, texture and rhythm.\nDoors 20:00 · entry by donation\nInfo: https://ww
+ w.km28.de/
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
 URL:https://www.km28.de/
 END:VEVENT
@@ -28,13 +27,13 @@ BEGIN:VEVENT
 SUMMARY:Stefan Maier | Max Eilbacher · KM28
 DTSTART:20261203T193000Z
 DTEND:20261203T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e5e4c1fe605cb1b3ba27@kinokalender
 CATEGORIES:KM28
-DESCRIPTION:Stefan Maier\, Imaginary Magnitude: digital synthesis as a wor
- ld-building technology. Max Eilbacher\, Relaxation in Permanent Networks: 
- a recently commissioned work for digital synthesis.\nDoors 20:00 · entry 
- by donation\nInfo: https://www.km28.de/
+DESCRIPTION:Stefan Maier: Imaginary Magnitude\, a digital synthesis work. 
+ Max Eilbacher: Relaxation in Permanent Networks\, a recently commissioned 
+ digital synthesis work.\nDoors 20:00 · entry by donation\nInfo: https://w
+ ww.km28.de/
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
 URL:https://www.km28.de/
 END:VEVENT
@@ -42,14 +41,12 @@ BEGIN:VEVENT
 SUMMARY:Bhob Rhainey | Capece–Carvalho–Mukarji–Rhainey · KM28
 DTSTART:20261204T193000Z
 DTEND:20261204T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:466e1d26827262b2c4a5@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Bhob Rainey (soprano saxophone)\, Lucio Capece (bass clarinet)
- \, Tisha Mukarji (piano) & Mariana Carvalho (electronics). Bhob Rainey is 
- a saxophonist\, composer\, and improviser known for a distinctive\, halluc
- inatory solo saxophone style.\nDoors 20:00 · entry by donation\nInfo: htt
- ps://www.km28.de/
+ \, Tisha Mukarji (piano) & Mariana Carvalho (electronics).\nDoors 20:00 ·
+  entry by donation\nInfo: https://www.km28.de/
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
 URL:https://www.km28.de/
 END:VEVENT
@@ -57,7 +54,7 @@ BEGIN:VEVENT
 SUMMARY:Jae A Shin & Jared Redmond · KM28
 DTSTART:20261208T193000Z
 DTEND:20261208T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e98488f805faf6bcac40@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Korean Voices: New Music for Violin and Piano. Jae A Shin (vio
@@ -71,7 +68,7 @@ BEGIN:VEVENT
 SUMMARY:Korean Voices: New Music for Violin and Piano · KM28
 DTSTART:20261208T193000Z
 DTEND:20261208T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:1fb1c0413838329b1607@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Jae A Shin (violin) & Jared Redmond (piano) perform duos and s
@@ -86,14 +83,13 @@ BEGIN:VEVENT
 SUMMARY:Harkeerat Mangat\, Balázs Virágh & Matyas Wolter · KM28
 DTSTART:20261210T193000Z
 DTEND:20261210T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8d4989bc12c6f7137b78@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Harkeerat Mangat (voice)\, Balázs Virágh (pakhawaj) & Matyas
-  Wolter (surbahar\, sitar). Vienna-based dhrupad singer Harkeerat Mangat p
- erforms with percussionist Balázs Virágh\; Matyas Wolter joins for an in
- strumental set on surbahar and sitar.\nDoors 20:00 · entry by donation\nI
- nfo: https://www.km28.de/
+  Wolter (surbahar\, sitar). Dhrupad singing and an instrumental set on sur
+ bahar and sitar.\nDoors 20:00 · entry by donation\nInfo: https://www.km28
+ .de/
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
 URL:https://www.km28.de/
 END:VEVENT
@@ -101,7 +97,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261213T123000Z
 DTEND:20261213T143000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fc53433bcc110bef52b6@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -113,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Khyal · Industriesalon Schöneweide
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f9e2ed6f015eba590fa9@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Sophie Tassignol - vocal | Peter Meyer - guitar | Roland Fidez
@@ -127,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:repeat! · Fahrbereitschaft Teilelager
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c952f2e0f9e66479d2c9@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Ensemble KNM Berlin reading music – screening with live inte
@@ -143,7 +139,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fbf08ed7ce86aaf460fd@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -155,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:Die Martinsklause · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:054c61df1635c396f3b3@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1951\nInfo: https://www.dhm.de/zeughausk
@@ -168,7 +164,7 @@ BEGIN:VEVENT
 SUMMARY:Unbekannter Film · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:925dcd7e183c21701f19@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nInfo: https://www.dhm.de/zeughauskino/spielplan/
@@ -180,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Unbekannter Titel · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:16e8e96aa61ab73f6995@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nInfo: https://www.dhm.de/zeughauskino/spielplan/
@@ -192,7 +188,7 @@ BEGIN:VEVENT
 SUMMARY:Unknown · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3d49e05f90e0badab028@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:BRD 1951\nFormat: 35mm\nInfo: https://www.dhm.de/zeughauskino/
@@ -205,14 +201,13 @@ BEGIN:VEVENT
 SUMMARY:IMPROSITIONS · Meinblau Projektraum
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:bac3ddcafc806b13f671@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:A collective composting happening by Simon Berz. Finissage & a
  rtist talk with Simon Berz and invited guests Katrin Vogel\, Reinhold Gott
- wald\, Gabriel Obergfell and Markus Keibel.\nFinissage & artist talk 17:00
- \; guest confirmations pending\nInfo: https://www.echtzeitmusik.de/index.p
- hp?page=calendar\nvia echtzeitmusik
+ wald\, Gabriel Obergfell and Markus Keibel.\nInfo: https://www.echtzeitmus
+ ik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Meinblau Projektraum\, Christinenstraße 18–19 · Haus 5\, Auf 
  dem Pfefferberg · 10119 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -221,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:IMPROSITIONS (Finissage & artist talk) · Meinblau Projektraum
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a6161a27c53057b786da@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:A collective composting happening by Simon Berz\, transforming
@@ -238,7 +233,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261213T160000Z
 DTEND:20261213T175900Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c0c2a03afab8fe7064ad@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -253,7 +248,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261213T161500Z
 DTEND:20261213T181500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:05a7afe239dbc6579994@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -266,36 +261,20 @@ BEGIN:VEVENT
 SUMMARY:EMPTY · Acker Stadt Palast
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c3de3e265f3a43c3bc50@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Composition\, Video & Light by Matthias Erian\nDoors open 17:3
- 0 / Start 18:00\nInfo: https://ackerstadtpalast.de/empty-matthias-erian\nv
- ia echtzeitmusik
+DESCRIPTION:Composition\, Video & Light by Matthias Erian.\nDoors open 17:
+ 30 / Start 18:00\nInfo: https://ackerstadtpalast.de/empty-matthias-erian\n
+ via echtzeitmusik
 LOCATION:Acker Stadt Palast\, Ackerstraße 169/170 10115 Berlin Mitte
 URL:https://ackerstadtpalast.de/empty-matthias-erian
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CANCELLED: Juliana Venter: Release tour of Home Galactic · Melanc
- hthon Church
-DTSTART:20261213T173000Z
-DTEND:20261213T193000Z
-DTSTAMP:20261213T190501Z
-UID:7ae08a7ed136911556a6@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:CANCELLED\nSolo vocal\, accompanied by traditional South Afric
- an instruments. Released on Sonic transmissions.\nCANCELLED. Doors 18:30\,
-  concert 19:00. Tickets 15 euro at the door\nInfo: https://julianaventer.c
- om/\nvia echtzeitmusik
-LOCATION:Melanchthon Church\, Planufer 84\, 10967 Berlin Kreuzberg
-STATUS:CANCELLED
-URL:https://julianaventer.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Das Schweigen im Walde · Zeughauskino
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:faab67a4b80d3924ab93@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1976\nInfo: https://www.dhm.de/zeughausk
@@ -305,28 +284,30 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14899/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hard to Talk! December Edition · PAS
+SUMMARY:CANCELLED: Juliana Venter: Release tour of Home Galactic · Melanc
+ hthon Church
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
-DTSTAMP:20261213T190501Z
-UID:aa650d588a0a431955ff@kinokalender
+DTSTAMP:20261213T191215Z
+UID:a5a80416df1a445aa0e2@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Exhibition / music / performances with joy lee seko\, Rowan Fa
- rabi\, Toshiyuki Suzuki\, Werner Levant\, mirettte pani smuta.\nDoors 19:0
- 0\, start 20:00\; updated line up\nInfo: https://www.echtzeitmusik.de/inde
- x.php?page=calendar\nvia echtzeitmusik
-LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
+DESCRIPTION:CANCELLED\nSolo vocal\, accompanied by traditional South Afric
+ an instruments.\nCancelled. Tickets 15 euro at the door. Doors open 18:30
+ \, concert starts 19:00.\nInfo: https://julianaventer.com/\nvia echtzeitmu
+ sik
+LOCATION:Melanchthon Church\, Planufer 84\, 10967 Berlin Kreuzberg
+STATUS:CANCELLED
+URL:https://julianaventer.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d0df08b1a9b96b2b7e2e@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Ulrike Ottinger\nOmU\nin Anwesenheit der Filmemacherin Ulrike 
- Ottinger\nInfo: https://lichtblick-kino.org/die-blutgraefin/
+DESCRIPTION:OmU\nin Anwesenheit der Filmemacherin Ulrike Ottinger\nInfo: h
+ ttps://lichtblick-kino.org/die-blutgraefin/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/die-blutgraefin/
 END:VEVENT
@@ -334,7 +315,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261213T181000Z
 DTEND:20261213T193600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c6ca21562e72df5e7be1@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -345,42 +326,11 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Improvised & Experimental No. 306 (sound installation) · Hošek C
- ontemporary
-DTSTART:20261213T183000Z
-DTEND:20261213T203000Z
-DTSTAMP:20261213T190501Z
-UID:037a3a09079730c5f483@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Set 1: Heather Green Trio. Set 2: Teppei Higuchi (voice\, awkw
- ardness)\, Eric Guo (keyboard)\, Han Yu (dance)\nDoors 19:00\, start 19:30
- . Suggested donation 10 €\nInfo: https://www.echtzeitmusik.de/index.php?
- page=calendar\nvia echtzeitmusik
-LOCATION:Hošek Contemporary\, Märkisches Ufer 1z\, 10179 Berlin
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Improvised & Experimental No. 315 (sound installation) · Hošek C
- ontemporary
-DTSTART:20261213T183000Z
-DTEND:20261213T203000Z
-DTSTAMP:20261213T190501Z
-UID:50f9f3f14452042b68ca@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:-Set 1- Hada Benedito (electronics) Axel Dörner (trumpet) Lor
- ena Izquierdo (action poetry) -Set 2- Pedro Mileu (electronics) esil (elec
- tronics) Tom Varvill (visuals)\nDoors 19:00\, start 19:30. Suggested donat
- ion 10 € at the doors.\nInfo: https://www.facebook.com/events/1056165914
- 146855\nvia echtzeitmusik
-LOCATION:Hošek Contemporary\, Märkisches Ufer 1z\, 10179 Berlin
-URL:https://www.facebook.com/events/1056165914146855
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Improvised & Experimental No. 335 (sound installation) · Hošek C
  ontemporary
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:92bb4c8c719bf27e2624@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Set 1: Cyprien Busolini (viola)\, Olivia Gutherz (viola da gam
@@ -396,7 +346,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261213T184500Z
 DTEND:20261213T204500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3c9b46d277b95cbc3b2d@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -407,23 +357,24 @@ BEGIN:VEVENT
 SUMMARY:Mossane · Kino Arsenal
 DTSTART:20261213T190000Z
 DTEND:20261213T204600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:989035450e744873c752@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
- Travailler Ensemble\nSafi Faye\, Senegal\, Germany 1996\nOriginal version 
- with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-
- screening/mossane-6104/\nTickets: https://kinotickets.express/arsenal-berl
- in/booking/9826
+ Travailler Ensemble\nSafi Faye\, Senegal\, Germany 1996\n35 mm Original ve
+ rsion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema
+ /film-screening/mossane-6104/\nTickets: https://kinotickets.express/arsena
+ l-berlin/booking/9826
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/mossane-6104/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Andreas Voccia Quintet · studioboerne45
+SUMMARY:Andreas Voccia\, Alexander Frangangenheim\, Sascha Henkel\, Tobias
+  Delius\, Christian Lillinger · studioboerne45
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T190501Z
-UID:6bc0b387efaec611b5bb@kinokalender
+DTSTAMP:20261213T191215Z
+UID:48ee1e4351dda9cfe054@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Andreas Voccia (modular synthesizer)\, Alexander Frangangenhei
  m (double bass)\, Sascha Henkel (guitar)\, Tobias Delius (tenor sax\, clar
@@ -436,28 +387,43 @@ BEGIN:VEVENT
 SUMMARY:Hannes Buder & The Italian Brotherhood · Alter Roter Löwe
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:bb6365e0bdfcf76cf612@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Hannes Buder - cello\, Giuseppe Bottiglieri - doublebass\, Sil
- vio Annese - drums. Record Release Tour // Birds (2026\, Not Two Records)
- \nDoors 19:30\, concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
+ vio Annese - drums. Record Release Tour // Birds (2026\, Not Two Records).
+ \nDoors 19:30\, Concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
  ect/brotherhood/\nvia echtzeitmusik
 LOCATION:Alter Roter Löwe\, Richardstraße 31\, 12043 Berlin Neukölln
 URL:https://hannesbuder.de/index.php/project/brotherhood/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CANCELLED: Sonic Tracers and Lucy Zhao: Sonic Borderlines 2026 –
-  Listening Series · Lettrétage
+SUMMARY:Hard to Talk! December Edition · PAS
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T190501Z
-UID:f81dba15c19167028c5b@kinokalender
+DTSTAMP:20261213T191215Z
+UID:c36d8f01581827c45bed@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:CANCELLED\nClaudia van Hasselt (mezzo-soprano)\, Bakr Khleifi 
- (oud)\, Mathis Mayr (cello)\, Jeremy Woodruff (bari sax\, bansuri\, ney)\,
-  Lucy Zhao (pipa).\nCANCELLED. Doors 19:30\, concert 20:00. Tickets 10 / r
- ed. 7 €\nInfo: http://www.sonicborderlines.org\nvia echtzeitmusik
+DESCRIPTION:Exhibition / music / performances with joy lee seko\, Rowan Fa
+ rabi\, Toshiyuki Suzuki\, Werner Levant\, mirettte\, pani smuta.\nDoors 19
+ :00\, start 20:00. Entrance in the courtyard\, Aufgang II\, 1OG.\nInfo: ht
+ tps://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CANCELLED: Sonic Borderlines 2026 – Listening Series · Lettrét
+ age
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+DTSTAMP:20261213T191215Z
+UID:6d2c8143b16f98f290a1@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:CANCELLED\nSonic Tracers and Lucy Zhao. Claudia van Hasselt (m
+ ezzo-soprano)\, Bakr Khleifi (oud)\, Mathis Mayr (cello)\, Jeremy Woodruff
+  (baritone sax\, bansuri\, ney)\, Lucy Zhao (pipa).\nCancelled. Doors 19:3
+ 0\, Concert 20:00. Tickets 10 / red. 7 €.\nInfo: http://www.sonicborderl
+ ines.org\nvia echtzeitmusik
 LOCATION:Lettrétage\, Veteranenstraße 21\, 10119 Berlin Mitte
 STATUS:CANCELLED
 URL:http://www.sonicborderlines.org
@@ -466,7 +432,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261213T191500Z
 DTEND:20261213T211500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:78d233d6faaff43778a6@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -477,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261213T194500Z
 DTEND:20261213T211800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4dc3eca6523ab2421190@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -491,7 +457,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:306ce27c7c1647813176@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -503,7 +469,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261214T160000Z
 DTEND:20261214T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f6d4318ef2a883fd6b84@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -516,7 +482,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261214T161000Z
 DTEND:20261214T173600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:eb0fe31a7ac380059c8f@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -530,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Music Is A Frame · fsk Kino
 DTSTART:20261214T170000Z
 DTEND:20261214T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:985d082537db8ff5e34d@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:mit Gast\nInfo: https://fsk-kino.peripherfilm.de/music-is-a-fr
@@ -542,7 +508,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261214T171500Z
 DTEND:20261214T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9ec6ba8141d73a3a8ff9@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -554,7 +520,7 @@ SUMMARY:DEFA-Stiftung präsentiert | Wiederentdeckt: So viele Träume · K
  ino Krokodil
 DTSTART:20261214T180000Z
 DTEND:20261214T192600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:be37dc5fb5d6d9b14e98@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Heiner Carow\, DDR 1986\ndeutsche Originalfassung\nEinführung
@@ -570,12 +536,12 @@ BEGIN:VEVENT
 SUMMARY:Crass: The Sound of Free Speech · Lichtblick-Kino
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e8d25a9ca1b1a2f17a4f@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Soundwatch Bonus Tracks\nBrandon Spivey\nOV\nQ&A with 
- director Brandon Spivey\nInfo: https://lichtblick-kino.org/special/26-12-1
- 4-sw-bt-crass-the-sound-of-free-speech/
+DESCRIPTION:Series: Soundwatch Bonus Tracks\nOV\nQ&A with director Brandon
+  Spivey\nInfo: https://lichtblick-kino.org/special/26-12-14-sw-bt-crass-th
+ e-sound-of-free-speech/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/special/26-12-14-sw-bt-crass-the-sound-of-
  free-speech/
@@ -584,7 +550,7 @@ BEGIN:VEVENT
 SUMMARY:Carl Peters & Majubs Reise · Zeughauskino
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f22f5e89d7b0a5773a55@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nD 1941\nInfo: https://www.
@@ -594,16 +560,16 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/carl-peters-14845/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Monday concert: Composition from Seijiro Murayama · PAS
+SUMMARY:Seijiro Murayama composition · PAS
 DTSTART:20261214T183000Z
 DTEND:20261214T203000Z
-DTSTAMP:20261213T190501Z
-UID:295f0634e806ad1ebdba@kinokalender
+DTSTAMP:20261213T191215Z
+UID:4638e5cccabcdec784f5@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Seiji Morimoto\, Chris Pitsiokos\, Christian Kesten\, Seijiro 
- Murayama\, Alexander Markvart - voice and instruments.\nDoors 19:30\, musi
- c a bit later\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
- \nvia echtzeitmusik
+ Murayama\, Alexander Markvart (voice and instruments).\nDoors 19:30\, musi
+ c a bit later. Entrance in the courtyard\, Aufgang II\, 1OG.\nInfo: https:
+ //www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -611,29 +577,31 @@ BEGIN:VEVENT
 SUMMARY:Heaven-6-Box · Kino Arsenal
 DTSTART:20261214T190000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5567739899a2e7e2791e@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Condition Report #18: HEAVEN-6-BOX\nHiroyuki Oki\, Jap
- an 1996\nWithout dialogue\nIntroduced by Juan González\nInfo: https://www
- .arsenal-berlin.de/en/cinema/film-screening/heaven-6-box-6094/\nTickets: h
- ttps://kinotickets.express/arsenal-berlin/booking/9821
+ an 1996\nIntroduced by Juan González\; 16 mm\; without dialogue\nInfo: ht
+ tps://www.arsenal-berlin.de/en/cinema/film-screening/heaven-6-box-6094/\nT
+ ickets: https://kinotickets.express/arsenal-berlin/booking/9821
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/heaven-6-box-60
  94/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Experimontag · Madame Claude
+SUMMARY:Experimontag Hannes Buder & The Italian Brotherhood · Madame Clau
+ de
 DTSTART:20261214T190000Z
 DTEND:20261214T210000Z
-DTSTAMP:20261213T190501Z
-UID:99d29ab7d768321424cc@kinokalender
+DTSTAMP:20261213T191215Z
+UID:8a78636d19c99ecba4ae@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Hannes Buder & The Italian Brotherhood (cello\, guitar\, doubl
- e bass\, drums)\; Ombra (double bass\, electronics\; overhead projector\, 
- visuals)\; Kapno & Alexz Grieco (modular synthesizer\, no-input mixing)\; 
- Poko Cox (DJ-Set).\nDoors 19:00\, start 20:00. Donation based\nInfo: https
- ://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Hannes Buder (cello\, guitar)\, Giuseppe Bottiglieri (double b
+ ass)\, Silvio Annese (drums)\; Ombra (Giuseppe Bottiglieri\, Ismael Darszo
+ n-López\, electronics/visuals)\; Kapno & Alexz Grieco (modular synthesize
+ r\, no-input mixing)\; Poko Cox (DJ-set).\nDoors 19:00\, start 20:00. Dona
+ tion based.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nv
+ ia echtzeitmusik
 LOCATION:Madame Claude\, Lübbener Straße 19 10997 Berlin Kreuzberg
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -641,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261214T190000Z
 DTEND:20261214T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3cfeda84322e101014c4@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -652,7 +620,7 @@ BEGIN:VEVENT
 SUMMARY:I AM THREE · Kühlspot Social Club
 DTSTART:20261214T193000Z
 DTEND:20261214T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0d7a90e6094bd1d89113@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Christian Marien (drums\, cymbals)\, Silke Eberhard (alto saxo
@@ -666,7 +634,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261214T193000Z
 DTEND:20261214T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:22b5d708c2cffc75b5dc@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -677,7 +645,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261214T200000Z
 DTEND:20261214T213300Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9a66eea483a9a44bf72b@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -691,7 +659,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland · Lichtblick-Kino
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c53214bfb71459ef5743@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
@@ -702,7 +670,7 @@ BEGIN:VEVENT
 SUMMARY:Barrio Triste · Lichtblick-Kino
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:942090d6222982803686@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/barrio-triste/
@@ -713,7 +681,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261215T160000Z
 DTEND:20261215T172600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3dfba43cfae21db07aaa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -727,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
 DTSTART:20261215T161500Z
 DTEND:20261215T181500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2d9653756b464f0534d4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -738,7 +706,7 @@ BEGIN:VEVENT
 SUMMARY:Music Is A Frame · fsk Kino
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:73b9e85acecc264022a4@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/music-is-a-frame/
@@ -749,7 +717,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261215T171500Z
 DTEND:20261215T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2b0646b4a81613a6be44@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -757,23 +725,10 @@ LOCATION:fsk Kino\, Segitzdamm 2\, 10969 Berlin
 URL:https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maryjazzwoman feat. StarEyes · Heller Kaffees
-DTSTART:20261215T173000Z
-DTEND:20261215T193000Z
-DTSTAMP:20261213T190501Z
-UID:77e3f78d4efa5661eaa6@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Doors 18:30\, start 19:30. Free entry\, 10-20+ € donation we
- lcome\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia ech
- tzeitmusik
-LOCATION:Heller Kaffees\, Sybelstraße 19\, 10629 Berlin Charlottenburg
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261215T174500Z
 DTEND:20261215T191800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:405cdab670dbc648e491@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -787,11 +742,11 @@ BEGIN:VEVENT
 SUMMARY:Career Girls · Lichtblick-Kino
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ed0b3fad195c6679406f@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Mike Leigh\nMike Leigh\nOmU\nInfo: https://lichtblick-
- kino.org/career-girls/
+DESCRIPTION:Series: Mike Leigh\nOmU\nInfo: https://lichtblick-kino.org/car
+ eer-girls/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/career-girls/
 END:VEVENT
@@ -800,7 +755,7 @@ SUMMARY:„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow\,
   Schriftsteller\, Ostberlin · Zeughauskino
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3ab0d13c44a58de71011@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -810,10 +765,23 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14767/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Maryjazzwoman feat. StarEyes · Heller Kaffees
+DTSTART:20261215T183000Z
+DTEND:20261215T203000Z
+DTSTAMP:20261213T191215Z
+UID:8509cc80fb2550a25b28@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Entry 18:30\, start 19:30. Free entry\, 10 - 20+ € donation 
+ welcome.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia 
+ echtzeitmusik
+LOCATION:Heller Kaffees\, Sybelstraße 19\, 10629 Berlin Charlottenburg
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261215T184500Z
 DTEND:20261215T204500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ad5da46b52cc90999fb0@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -824,7 +792,7 @@ BEGIN:VEVENT
 SUMMARY:Kurzfilmprogramm · Kino Arsenal
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:38232e5571f22a3578b7@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Vinil Verde\; Eletrodoméstica\; Recife Frio\; A Copa do Mundo
@@ -840,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:AKI TAKASE & RUDI MAHALL feat. BEN LEHMANN · Alter Schwede
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a28794083c4637129dec@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Aki Takase (piano)\, Rudi Mahall (reeds)\, Ben Lehmann (bass\,
@@ -853,13 +821,13 @@ BEGIN:VEVENT
 SUMMARY:Murayama/Dörner · RCHTN25
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4551e123ea99a54ffd11@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Seijiro Murayama (voice\, percussion)\, Axel Dörner (trumpet
- \, electronics)\; solo Lucio Capece (bass clarinet\, mini speakers).\nDoor
- s 19:30\, music 20:00 sharp\nInfo: https://www.echtzeitmusik.de/index.php?
- page=calendar\nvia echtzeitmusik
+DESCRIPTION:Seijiro Murayama (voice\, percussion)\, Axel Dörner (trumpet/
+ electronics). Lucio Capece solo (bass clarinet\, mini speakers).\nDoors 19
+ :30\, music 20:00 sharp.\nInfo: https://www.echtzeitmusik.de/index.php?pag
+ e=calendar\nvia echtzeitmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -867,12 +835,13 @@ BEGIN:VEVENT
 SUMMARY:Pastiche Ambient Sessions · Pastiche
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ce1a8a4a246cbb92027e@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Bobbi (keyboard\, samples\, sound design)\, JaMichael Frazier 
- (flute)\, Patrick Lema (percussion). Free-form ambient jam.\nInfo: https:/
- /www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+ (flute)\, Patrick Lema (percussion). Free-form ambient/experimental jam.\n
+ Info: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmu
+ sik
 LOCATION:Pastiche\, Weserstraße 46\, 12045 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -880,7 +849,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261215T191500Z
 DTEND:20261215T211500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:394fbf351df859a87aaa@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -891,7 +860,7 @@ BEGIN:VEVENT
 SUMMARY:Eichmann/ Bauer/ Fischerlehner · Kühlspot Social Club
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9e05ac61957d9ac9d88c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Dietrich Eichmann (piano)\, Matthias Bauer (bass)\, Rudi Fisch
@@ -906,7 +875,7 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:b768b938227f5db5fc13@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Barbara Lubich\nzu Gast: Manos Tsangaris\nInfo: https://kino-k
@@ -918,7 +887,7 @@ BEGIN:VEVENT
 SUMMARY:Gestern Mitte Morgen · Lichtblick-Kino
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:971883def45cc0c2f6b1@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nOmeU\nin Anwesenheit des R
@@ -931,7 +900,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261215T211500Z
 DTEND:20261215T231500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:640637e5d0f4ceddccc0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/die-blutgraefin/
@@ -943,7 +912,7 @@ SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
  m 1. Juli 1990 · Lichtblick-Kino
 DTSTART:20261216T163000Z
 DTEND:20261216T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:131cd618cf4d0f89d23d@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nOmeU\nInfo: https://lichtb
@@ -957,7 +926,7 @@ BEGIN:VEVENT
 SUMMARY:I Am Martin Parr · fsk Kino
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4645f28aad8158ff520f@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/i-am-martin-parr/
@@ -968,7 +937,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261216T170000Z
 DTEND:20261216T183300Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:1a15456ef7886cd1c73b@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -982,7 +951,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261216T171500Z
 DTEND:20261216T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4332a4898f1891a0581a@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -993,7 +962,7 @@ BEGIN:VEVENT
 SUMMARY:Fad'jal · Kino Arsenal
 DTSTART:20261216T180000Z
 DTEND:20261216T195300Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4920b2bec2852f95425a@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -1008,7 +977,7 @@ BEGIN:VEVENT
 SUMMARY:Music is a Frame – Manos Tsangaris · Lichtblick-Kino
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:be4f31e14c95191fd6b1@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/music-is-a-frame/
@@ -1019,7 +988,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261216T184500Z
 DTEND:20261216T204500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:15b2f12b58323639c42f@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -1030,22 +999,22 @@ BEGIN:VEVENT
 SUMMARY:Listening session: music for air (gamut inc) · after berlin
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a47db030b263ae45f5d8@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:KARLRECORDS presents gamut inc's new album 'music for air'\, p
- layed at a listening session.\nDoors 19.00\, start 20.00. Free entrance\nI
- nfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmus
- ik
+DESCRIPTION:GAMUT INC KARLRECORDS presents a listening session of gamut in
+ c's new album 'music for air'.\nDoors 19:00\, start 20:00. Free entrance.
+ \nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeit
+ musik
 LOCATION:after berlin\, Köpenicker Straße 187-188\, 10997 Berlin (backya
  rd left side)
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lukas Traxel / Antoine Pierre / Théo Duboule · YSY Bar
+SUMMARY:Lukas Traxel\, Antoine Pierre\, Théo Duboule · YSY Bar
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:54d42f61624c637ca0b3@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Lukas Traxel (double bass)\, Antoine Pierre (drums)\, Théo Du
@@ -1058,28 +1027,28 @@ BEGIN:VEVENT
 SUMMARY:SHUFFLE TIME · Alter Schwede
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0e1503373135474cd69d@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Ida Eickhoff (vocal)\, Peppa Gocht (trumpet\, flugelhorn\, voc
- al)\, Luca Voigt (alto sax)\, Sebastian Groh (tenor sax)\, Joshua Lochas (
- piano)\, Lasse Walther (e-bass)\, Andrii Klochai (drums).\nInfo: https://a
- lterschwedewedding.de/\nvia echtzeitmusik
+DESCRIPTION:Ida Eickhoff (vocal)\, Peppa Gocht (trumpet/flugelhorn/vocal)
+ \, Luca Voigt (alto sax)\, Sebastian Groh (tenor sax)\, Joshua Lochas (pia
+ no)\, Lasse Walther (e-bass)\, Andrii Klochai (drums).\nInfo: https://alte
+ rschwedewedding.de/\nvia echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
 URL:https://alterschwedewedding.de/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sigrid Sand Angelsen / Beat Keller / Burkhard Beins / Chloë Sobek
+SUMMARY:Sigrid Sand Angelsen\, Beat Keller\, Burkhard Beins\, Chloë Sobek
   · RCHTN25
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:1dd770de4b431adf358f@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Sigrid Sand Angelsen (cello)\, Beat Keller (feedback electric 
  guitar)\, Burkhard Beins (percussion)\, Chloë Sobek (violone\, electronic
- s).\nDoors 19:30\, music 20:00 sharp\nInfo: https://www.echtzeitmusik.de/i
- ndex.php?page=calendar\nvia echtzeitmusik
+ s).\nDoors 19:30\, music 20:00 sharp.\nInfo: https://www.echtzeitmusik.de/
+ index.php?page=calendar\nvia echtzeitmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -1088,7 +1057,7 @@ SUMMARY:Ein weites Feld oder Wer einmal hat vom Zelluloid geleckt… · Ki
  no Krokodil
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5bd10c73c703be0c69d6@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Öffentliche Kinobetriebsfeier zur Thomasnacht - Wir feiern da
@@ -1104,7 +1073,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9bac58d1b4955b43e09c@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -1115,11 +1084,11 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:aae5698f87be5d4b12c7@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Luise Donschen\nin Anwesenheit der Regisseurin Luise Donschen
- \nInfo: https://lichtblick-kino.org/morgen-vor-langer-zeit/
+DESCRIPTION:in Anwesenheit der Regisseurin Luise Donschen\nInfo: https://l
+ ichtblick-kino.org/morgen-vor-langer-zeit/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/morgen-vor-langer-zeit/
 END:VEVENT
@@ -1127,27 +1096,28 @@ BEGIN:VEVENT
 SUMMARY:Experimentik #99 · Experimentik
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e46ed0436b6163a02804@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:2 x solo: Judith Hamann (cello\, electronics)\, Fyodor Stepano
- v (electronics).\nDoors 20:00\, concert 20:30. No entry during sets. Sugge
- sted donation 8-15 €\nInfo: https://www.experimentik.com/\nvia echtzeitm
- usik
-LOCATION:Experimentik\, Rigaerstraße 77\, 10247 Berlin
+DESCRIPTION:2 x solo: Judith Hamann (cello and electronics)\, Fyodor Stepa
+ nov (electronics).\nDoors 20:00\, concert 20:30. No entry during sets. Sug
+ gested donation 8-15 €.\nInfo: https://www.experimentik.com/\nvia echtze
+ itmusik
+LOCATION:Experimentik\, tik - Theater im Kino\, Rigaerstraße 77\, 10247 B
+ erlin
 URL:https://www.experimentik.com/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SCHLIPPENBACH / WALSDORFF QUARTETT · PANDA platforma
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:30d1971dc8e80ba1e86b@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Alexander von Schlippenbach (piano)\, Henrik Walsdorff (alto s
  ax)\, Antonio Borghini (double bass)\, Jan Leipnitz (drums).\nDoors 20h\, 
- starts 20:30h. Admission 10€\nInfo: https://panda-platforma.berlin\nvia 
- echtzeitmusik
+ starts 20:30h. Admission 10€.\nInfo: https://panda-platforma.berlin\nvia
+  echtzeitmusik
 LOCATION:PANDA platforma\, Knaackstraße 97 (i.d. Kulturbrauerei\, Gebäud
  e 8) 10435 Berlin
 URL:https://panda-platforma.berlin
@@ -1156,30 +1126,30 @@ BEGIN:VEVENT
 SUMMARY:TOPO presents… FALTUNG · West Germany
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fbb67c567fb9a269299d@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Ensemble of 12: Olivia Palmer Baker (bassoon)\, Yorgos Dimitri
- adis (snare)\, Chris Heenan (contrabass clarinet)\, Jung-Jae Kim (tenor sa
- x)\, Vincent Laju (cello)\, Adam Pultz Melbye (contrabass)\, Matthias Mül
- ler (trombone)\, Nils Ostendorf (trumpet)\, Andreas Voccia (modular synthe
- sizer)\, Céline Voccia (synthesizer)\, Antje Vowinckel (soprano sax).\nDo
- ors 20:00 / concert 21:00\, 2 sets\nInfo: http://www.westgermany.eu/\nvia 
- echtzeitmusik
+DESCRIPTION:Olivia Palmer Baker (bassoon)\, Yorgos Dimitriadis (snare)\, C
+ hris Heenan (contrabass clarinet)\, Jung-Jae Kim (tenor sax)\, Vincent Laj
+ u (cello)\, Adam Pultz Melbye (contrabass)\, Matthias Müller (trombone)\,
+  Nils Ostendorf (trumpet)\, Andreas Voccia (modular synthesizer)\, Céline
+  Voccia (synthesizer)\, Antje Vowinckel (soprano sax).\nDoors 20:00 / Conc
+ ert 21:00\, 2 sets.\nInfo: https://www.echtzeitmusik.de/index.php?page=cal
+ endar\nvia echtzeitmusik
 LOCATION:West Germany\, Skalitzer Straße 133 10999 Berlin Kreuzberg (top 
  floor\, above Fahimi Bar)
-URL:http://www.westgermany.eu/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin · Lichtblick-Kino
 DTSTART:20261216T211500Z
 DTEND:20261216T231500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:37d5a04db20dba1eccc5@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
- r Stadt\nWim Wenders\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-u
- eber-berlin-wa/
+ r Stadt\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-w
+ a/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 END:VEVENT
@@ -1188,13 +1158,13 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261217T160000Z
 DTEND:20261217T171200Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6d6f05225a31e6e832d5@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Barbara Lubich\, Deutschland 2025\nInfo: https://kino-krokodil
- .de/film/music-is-a-frame-ein-dokumentarfilm-ueber-den-komponisten-manos-t
- sangaris/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krokodil/vors
- tellung/3737029544?mode=widget
+DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
+ nfo: https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-ueb
+ er-den-komponisten-manos-tsangaris/\nTickets: https://www.kinoheld.de/kino
+ /berlin/kino-krokodil/vorstellung/3737029544?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-uebe
  r-den-komponisten-manos-tsangaris/
@@ -1203,7 +1173,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261217T163000Z
 DTEND:20261217T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:13f3f0647671a796145c@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -1215,7 +1185,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8dc4285709d00cc3fcc0@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -1226,7 +1196,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:284f33fa77e6d704d448@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
@@ -1237,20 +1207,34 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261217T173000Z
 DTEND:20261217T192900Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6ba6102c88638103b81e@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\nInfo: https://k
- ino-krokodil.de/film/uebergang/\nTickets: https://www.kinoheld.de/kino/ber
- lin/kino-krokodil/vorstellung/3737029566?mode=widget
+DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
+ alfassung\nInfo: https://kino-krokodil.de/film/uebergang/\nTickets: https:
+ //www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737029566?mode=wi
+ dget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/uebergang/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Truck Rurâl · RCHTN25
+DTSTART:20261217T183000Z
+DTEND:20261217T203000Z
+DTSTAMP:20261213T191215Z
+UID:63d4fa7e6fcdd74189da@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Håvard Skaset (acoustic guitar)\, Ståle Liavik Solberg (drum
+ s and percussion)\, Khabat Abas (cello solo)\nDoors 19:30\, music 20:00 sh
+ arp\nInfo: https://richten25.de\nvia echtzeitmusik
+LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
+URL:https://richten25.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261217T184500Z
 DTEND:20261217T204500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a46a0ec7af96f94d8490@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -1261,7 +1245,7 @@ BEGIN:VEVENT
 SUMMARY:Bacurau · Kino Arsenal
 DTSTART:20261217T190000Z
 DTEND:20261217T211200Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:de6b7dacae7d49939796@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
@@ -1276,7 +1260,7 @@ BEGIN:VEVENT
 SUMMARY:G-RAY & THE SHENANIGANS · Rotbart
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:445b451bcc2f0afa669c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Gemma Ray (voice\, guitar)\, Mike Majkowski (bass)\, Steve Hea
@@ -1289,12 +1273,12 @@ BEGIN:VEVENT
 SUMMARY:Hannes Buder & The Italian Brotherhood · Oblomov
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:84b3be59125fc291fa63@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Hannes Buder (cello)\, Giuseppe Bottiglieri (doublebass)\, Sil
- vio Annese (drums). Record Release Tour // Birds (2026\, Not Two Records)
- \nDoors 19:30\, concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
+ vio Annese (drums). Record Release Tour // Birds (2026\, Not Two Records).
+ \nDoors 19:30\, Concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
  ect/brotherhood/\nvia echtzeitmusik
 LOCATION:Oblomov\, Lenaustraße 7\, 12047 Berlin Neukölln
 URL:https://hannesbuder.de/index.php/project/brotherhood/
@@ -1303,7 +1287,7 @@ BEGIN:VEVENT
 SUMMARY:Mechanisches Licht · Kukumu
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:01dce1c713af1c9bb135@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:M. Richter (lap steel)\, M. Schmolling (synthesizer)\, J. Raff
@@ -1316,13 +1300,13 @@ BEGIN:VEVENT
 SUMMARY:Truck Rurâl · RCHTN25
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:05919d62eabc15f36886@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Håvard Skaset (acoustic guitar)\, Ståle Liavik Solberg (drum
  s\, percussion)\, Khabat Abas (cello solo).\nDoors 19:30\, music 20:00 sha
- rp\nInfo: https://conradsound.bandcamp.com/album/truck-rur-l\nvia echtzeit
- musik
+ rp.\nInfo: https://conradsound.bandcamp.com/album/truck-rur-l\nvia echtzei
+ tmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
 URL:https://conradsound.bandcamp.com/album/truck-rur-l
 END:VEVENT
@@ -1330,7 +1314,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e4de0e2fcdf22129f259@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -1341,34 +1325,49 @@ BEGIN:VEVENT
 SUMMARY:BLACKOUT hosted by Acoustic Neuroma · Neue Zukunft
 DTSTART:20261217T193000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8a45730db24a6de48cbe@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Verónica Mota (Espectra Negra)\, Orinoko\, Alienationist - so
- und art\, ambient\, electronics\, spoken word.\nDoors: 20:00 hs / Shows: 2
- 0:30 hs. Entrance upon your friendly consideration\nInfo: https://camember
- telectrique.bandcamp.com/album/nihil\nvia echtzeitmusik
+DESCRIPTION:Verónica Mota (Espectra Negra)\, Orinoko\, Alienationist.\nDo
+ ors 20:00 hs / Shows 20:30 hs. Entrance upon your friendly consideration.
+ \nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeit
+ musik
 LOCATION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin
-URL:https://camembertelectrique.bandcamp.com/album/nihil
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FINN LOXBO / RYAN PACKARD · Sowieso
 DTSTART:20261217T193000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ed40d9b7e236b774db7a@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Finn Loxbo (solo guitar\, record release of Lummernikt (Fönst
  ret 2026))\; Ryan Packard (solo percussion).\nDoors 20:00 / Start 20:30\nI
- nfo: https://www.sowiesoberlin.com/\nvia echtzeitmusik
+ nfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmus
+ ik
 LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
-URL:https://www.sowiesoberlin.com/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FINN LOXBO solo guitar / RYAN PACKARD solo percussion · Sowieso
+DTSTART:20261217T193000Z
+DTEND:20261217T213000Z
+DTSTAMP:20261213T191215Z
+UID:c7e72bd771a0d34189ec@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Finn Loxbo (solo guitar)\, record release of Lummernikt (Föns
+ tret 2026)\; Ryan Packard (solo percussion)\nDoors 20:00 / Start 20:30\nIn
+ fo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusi
+ k
+LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261217T194500Z
 DTEND:20261217T214500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4e5f5979afa2987abcc4@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -1379,7 +1378,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261217T194500Z
 DTEND:20261217T211800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:642f7ee983c4b17f329d@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -1394,13 +1393,13 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261218T160000Z
 DTEND:20261218T171200Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:19ff38dd28a0b7495168@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Barbara Lubich\, Deutschland 2025\nInfo: https://kino-krokodil
- .de/film/music-is-a-frame-ein-dokumentarfilm-ueber-den-komponisten-manos-t
- sangaris/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krokodil/vors
- tellung/3737029555?mode=widget
+DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
+ nfo: https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-ueb
+ er-den-komponisten-manos-tsangaris/\nTickets: https://www.kinoheld.de/kino
+ /berlin/kino-krokodil/vorstellung/3737029555?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-uebe
  r-den-komponisten-manos-tsangaris/
@@ -1409,14 +1408,14 @@ BEGIN:VEVENT
 SUMMARY:Die Klage der Kaiserin · Kino Arsenal
 DTSTART:20261218T163000Z
 DTEND:20261218T181300Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:bfcdd0a6c36161cdbf75@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nPina Bausch\, FRG\, France 1989\nOriginal vers
- ion\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/die-klag
- e-der-kaiserin-6102/\nTickets: https://kinotickets.express/arsenal-berlin/
- booking/9825
+ – Choreographies in Film\nPina Bausch\, FRG\, France 1989\n35 mm Origina
+ l version\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/di
+ e-klage-der-kaiserin-6102/\nTickets: https://kinotickets.express/arsenal-b
+ erlin/booking/9825
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/die-klage-der-k
  aiserin-6102/
@@ -1425,7 +1424,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261218T163000Z
 DTEND:20261218T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:56fbea6e93ffd67e10d8@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -1437,7 +1436,7 @@ BEGIN:VEVENT
 SUMMARY:Die Insel der Dämonen · Zeughauskino
 DTSTART:20261218T163000Z
 DTEND:20261218T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:bb9c5027656a2f82a7ca@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: FilmDokument\nD 1933\nInfo: https://www.dhm.de/zeughau
@@ -1450,7 +1449,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261218T170000Z
 DTEND:20261218T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5cfa4e6616e96b56f0bd@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -1460,21 +1459,22 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261218T173000Z
-DTEND:20261218T193000Z
-DTSTAMP:20261213T190501Z
+DTEND:20261218T192900Z
+DTSTAMP:20261213T191215Z
 UID:4dc105388a74b0c2a1e5@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\nInfo: https://k
- ino-krokodil.de/programm/\nTickets: https://www.kinoheld.de/kino/berlin/ki
- no-krokodil/vorstellung/3737029577?mode=widget
+DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
+ alfassung\nInfo: https://kino-krokodil.de/film/uebergang/\nTickets: https:
+ //www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737029577?mode=wi
+ dget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
-URL:https://kino-krokodil.de/programm/
+URL:https://kino-krokodil.de/film/uebergang/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orient Echo Ramal Ensemble · Konzerthaus Berlin Werner-Otto-Saal
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:268f08de9d457055e651@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Elias Aboud (perc)\, Saleh Katbeh (oud)\, Angela Boutros (pian
@@ -1489,14 +1489,14 @@ BEGIN:VEVENT
 SUMMARY:Mossane · Kino Arsenal
 DTSTART:20261218T190000Z
 DTEND:20261218T204600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3b3d07e44e64abc1c019@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
- Travailler Ensemble\nSafi Faye\, Senegal\, Germany 1996\nOriginal version 
- with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-
- screening/mossane-6104/\nTickets: https://kinotickets.express/arsenal-berl
- in/booking/9826
+ Travailler Ensemble\nSafi Faye\, Senegal\, Germany 1996\n35 mm Original ve
+ rsion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema
+ /film-screening/mossane-6104/\nTickets: https://kinotickets.express/arsena
+ l-berlin/booking/9826
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/mossane-6104/
 END:VEVENT
@@ -1504,7 +1504,7 @@ BEGIN:VEVENT
 SUMMARY:LUDWIG HORNUNG & GÄSTE · Alter Schwede
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:574fcffec9bcee8da3d3@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Ludwig Hornung (piano)\, Matthias Pichler (bass)\, Jan Leipnit
@@ -1518,7 +1518,7 @@ SUMMARY:Peppi Guggenheim Exil Musikprogramm: Big Shit Posse · Little Stag
  e Club
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:cb70450732422e9a793b@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Paul Engelmann (reeds)\, Peer Neumann (e.piano)\, Gerry Franke
@@ -1532,7 +1532,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3cafd19572d50a9128cd@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -1543,7 +1543,7 @@ BEGIN:VEVENT
 SUMMARY:Die Nacht des Marders · Zeughauskino
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:739eefe38bb26111db4f@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1988\nInfo: https://www.dhm.de/zeughausk
@@ -1556,13 +1556,13 @@ BEGIN:VEVENT
 SUMMARY:TOMA CHOCOLATE! #27 · Sowieso
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c75b52c5ebd33ac97182@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Alexandra Cárdenas\, MOSSWAVE (live coding improvisation)\; L
- ucio Capece (electric guitar\, tuned field recordings and pulses)\nDoors 2
- 0:00 / start 20:30\nInfo: https://www.echtzeitmusik.de/index.php?page=cale
- ndar\nvia echtzeitmusik
+ ucio Capece\, 7 DA (melodies for electric guitar\, tuned field recordings 
+ and pulses)\nDoors 20:00 / Start 20:30\nInfo: https://www.echtzeitmusik.de
+ /index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -1570,14 +1570,12 @@ BEGIN:VEVENT
 SUMMARY:Die Hochstapler · KM28
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:cc6d6844416e6aa1c956@kinokalender
 CATEGORIES:KM28
-DESCRIPTION:French-Italian-German quartet Die Hochstapler: Louis Laurain (
- trumpet)\, Pierre Borel (alto saxophone)\, Antonio Borghini (double bass) 
- & Hannes Lingens (drums). Collective composition and improvisation based o
- n poetry\, alphabets and game structures.\nDoors 20:00 · entry by donatio
- n\nInfo: https://www.km28.de/
+DESCRIPTION:Louis Laurain (trumpet)\, Pierre Borel (alto saxophone)\, Anto
+ nio Borghini (double bass) & Hannes Lingens (drums).\nDoors 20:00 · entry
+  by donation\nInfo: https://www.km28.de/
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
 URL:https://www.km28.de/
 END:VEVENT
@@ -1585,7 +1583,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261218T194500Z
 DTEND:20261218T214500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4d4ebceabfbf0dfe2eb5@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -1596,7 +1594,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261218T194500Z
 DTEND:20261218T211800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d8caedef9e7f50edd0c7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -1607,15 +1605,16 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tobias Euler – live performance with robotic instruments (SONIC 
- SHIFT) · Kapelle99
+SUMMARY:Tobias Euler – live performance with robotic instruments · Kape
+ lle99
 DTSTART:20261219T110000Z
 DTEND:20261219T130000Z
-DTSTAMP:20261213T190501Z
-UID:7533b7da9315158d52c5@kinokalender
+DTSTAMP:20261213T191215Z
+UID:00f454165d6f33a972ad@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition 12:00
- –20:00\nInfo: https://studioeuler.com/sonicshift\nvia echtzeitmusik
+DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition Sat a
+ nd Sun 19–20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/son
+ icshift\nvia echtzeitmusik
 LOCATION:Kapelle99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
@@ -1623,7 +1622,7 @@ BEGIN:VEVENT
 SUMMARY:Naza · fsk Kino
 DTSTART:20261219T130000Z
 DTEND:20261219T150000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e65a770190d6280a0094@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/naza/
@@ -1634,7 +1633,7 @@ BEGIN:VEVENT
 SUMMARY:I Am Martin Parr · fsk Kino
 DTSTART:20261219T133000Z
 DTEND:20261219T153000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3c1d12075273201a1c0d@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/i-am-martin-parr/
@@ -1645,7 +1644,7 @@ BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261219T133000Z
 DTEND:20261219T155100Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:977959af874ea83b6daa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Andrey Zvyagintsev\, Frankreich / Deutschland / Lettland 2026
@@ -1660,13 +1659,13 @@ BEGIN:VEVENT
 SUMMARY:Drei Haselnüsse für Aschenbrödel · Kino Arsenal
 DTSTART:20261219T143000Z
 DTEND:20261219T154500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5b42be4b437c20efd4d9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nVáclav Vorl
- íček\, ČSSR\, GDR 1973\nGerman version\nInfo: https://www.arsenal-berli
- n.de/en/cinema/film-screening/drei-haselnuesse-fuer-aschenbroedel-6106/\nT
- ickets: https://kinotickets.express/arsenal-berlin/booking/9827
+ íček\, ČSSR\, GDR 1973\n35 mm German version\nInfo: https://www.arsenal
+ -berlin.de/en/cinema/film-screening/drei-haselnuesse-fuer-aschenbroedel-61
+ 06/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9827
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/drei-haselnuess
  e-fuer-aschenbroedel-6106/
@@ -1675,7 +1674,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261219T144500Z
 DTEND:20261219T164500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a5820b7c459776f571e9@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -1686,7 +1685,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:39bede18e79ec91b28f3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -1698,7 +1697,7 @@ BEGIN:VEVENT
 SUMMARY:Music Is A Frame · fsk Kino
 DTSTART:20261219T151500Z
 DTEND:20261219T171500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2e257e470e71217e7a1f@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/music-is-a-frame/
@@ -1709,7 +1708,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261219T160000Z
 DTEND:20261219T175900Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a15bb534a8e22fa3b4db@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -1723,14 +1722,14 @@ BEGIN:VEVENT
 SUMMARY:Les parapluies de Cherbourg · Kino Arsenal
 DTSTART:20261219T163000Z
 DTEND:20261219T180200Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:7b499fdf65e612e6bac9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nJacques Demy\, France\, FRG 1964\nOriginal ver
- sion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/
- film-screening/les-parapluies-de-cherbourg-6108/\nTickets: https://kinotic
- kets.express/arsenal-berlin/booking/9828
+ – Choreographies in Film\nJacques Demy\, France\, FRG 1964\n35 mm Origin
+ al version with German subtitles\nInfo: https://www.arsenal-berlin.de/en/c
+ inema/film-screening/les-parapluies-de-cherbourg-6108/\nTickets: https://k
+ inotickets.express/arsenal-berlin/booking/9828
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/les-parapluies-
  de-cherbourg-6108/
@@ -1739,7 +1738,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a097a56a1836825cf6f4@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -1750,7 +1749,7 @@ BEGIN:VEVENT
 SUMMARY:Das Lustschloss im Spessart · Zeughauskino
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0e374e3f44d5346e4616@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nMit Vorprogramm\nInfo: https://www.dhm.de/ze
@@ -1763,7 +1762,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine · Lichtblick-Kino
 DTSTART:20261219T171500Z
 DTEND:20261219T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ab24c0ccffb403811a00@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Grandfilm Re:visited\nOmU\nInfo: https://lichtblick-ki
@@ -1776,7 +1775,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8fbe9a09091f8aea1744@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -1787,7 +1786,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261219T181000Z
 DTEND:20261219T193600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ccb04a31a4711810a1f9@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -1798,24 +1797,10 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hannes Buder & the Italian Brotherhood · dim things
-DTSTART:20261219T183000Z
-DTEND:20261219T203000Z
-DTSTAMP:20261213T190501Z
-UID:389acb8102b89242cd97@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Antje Vowinckel (soprano sax)\, Birgit Ulher (trumpet)\, Hanne
- s Buder (cello\, guitar)\, Giuseppe Bottiglieri (double bass)\, Silvio Ann
- ese (drums)\nDoors 19:30\, music 20:00\; entry donation based\nInfo: https
- ://dimthings.de\nvia echtzeitmusik
-LOCATION:dim things\, Mahlowerstraße 7\, 12049 Berlin Neukölln
-URL:https://dimthings.de
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Aquarius · Kino Arsenal
 DTSTART:20261219T190000Z
 DTEND:20261219T212600Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:45ac0bc3e673abdd9aa4@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
@@ -1827,30 +1812,45 @@ LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/aquarius-6110/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ensemble Fincan: Die verschiedenen Farben von Weiß · Fincan
+SUMMARY:Die verschiedenen Farben von Weiß · Fincan
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261213T190501Z
-UID:bead7e62c37ecb36bbdb@kinokalender
+DTSTAMP:20261213T191215Z
+UID:4f083a7e82f35b6fcfa3@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Petra Woisetschläger (piano\, vocals)\, Dina Hellwig (dance\,
-  vocals)\, Roman Stolyar (piano\, flutes)\, Udo Betz (double bass)\, Phili
- pp Caspari (vocals)\, Helmut Bieler-Wendt (violin)\; chamber opera for imp
- rovised music and performance by Inga Franke\nInfo: https://www.echtzeitmu
- sik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Ensemble Fincan: Petra Woisetschläger (piano\, vocals)\, Dina
+  Hellwig (dance\, vocals)\, Roman Stolyar (piano\, flutes)\, Udo Betz (dou
+ ble bass)\, Philipp Caspari (vocals)\, Helmut Bieler-Wendt (violin)\; cham
+ ber opera for improvised music and performance by Inga Franke\nInfo: https
+ ://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Fincan\, Altenbraker Straße 26\, 12051 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hannes Buder & the Italian Brotherhood · dim things
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+DTSTAMP:20261213T191215Z
+UID:02ae6ddafd9a59d78856@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Antje Vowinckel (soprano sax)\, Birgit Ulher (trumpet)\, Hanne
+ s Buder (cello\, guitar)\, Giuseppe Bottiglieri (double bass)\, Silvio Ann
+ ese (drums)\nDoors 19:30\, music 20:00\; entry donation based\nInfo: https
+ ://dimthings.de\nvia echtzeitmusik
+LOCATION:dim things\, Mahlowerstraße 7\, 12049 Berlin Neukölln
+URL:https://dimthings.de
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SONIC SHIFT · Kapelle 99
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:986e4c1ee44b122129ff@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Tobias Euler – live performance with robotic instruments\; e
- xhibition 12:00–20:00\nInfo: https://studioeuler.com/sonicshift\nvia ech
- tzeitmusik
+DESCRIPTION:Tobias Euler – live performance with robotic instruments\; n
+ ew compositions for the automated instruments\nExhibition Sat and Sun 19
+ –20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/sonicshift\n
+ via echtzeitmusik
 LOCATION:Kapelle 99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
@@ -1858,7 +1858,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:39269bef3265ccd47770@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -1870,12 +1870,12 @@ BEGIN:VEVENT
 SUMMARY:TAKASE–ERDMANN–KRUSE–OHLMEIER–WANKEL · Sowieso
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:97a8252540bff444e8f2@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Aki Takase (piano)\, Daniel Erdmann (tenor and soprano sax)\, 
  Yuma Kruse (cello)\, Mia Ohlmeier (drums)\, Marius Wankel (drums)\nDoors 2
- 0:00 / start 20:30\nInfo: https://www.echtzeitmusik.de/index.php?page=cale
+ 0:00 / Start 20:30\nInfo: https://www.echtzeitmusik.de/index.php?page=cale
  ndar\nvia echtzeitmusik
 LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -1884,13 +1884,13 @@ BEGIN:VEVENT
 SUMMARY:The Berlin Improvisers Orchestra · Kühlspot Social Club
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:85f72ad366d3d575e9a5@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Large improvising orchestra conducted with hand signals (Ber.I
- .O.\, founded by Anna Kaluza)\; numerous improvisers on strings\, winds\, 
- brass\, voice\, electronics\nInfo: https://www.echtzeitmusik.de/index.php?
- page=calendar\nvia echtzeitmusik
+DESCRIPTION:Berlin Improvisers Orchestra (Ber.I.O.)\, conducted improvisat
+ ion\; numerous improvising musicians on strings\, winds\, brass\, voice an
+ d electronics\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
+ \nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -1899,7 +1899,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:648038c7c472b13082c1@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -1910,7 +1910,7 @@ BEGIN:VEVENT
 SUMMARY:Grün ist die Heide · Zeughauskino
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:85397d1b91b61c12bbc6@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1972\nInfo: https://www.dhm.de/zeughausk
@@ -1923,13 +1923,13 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261219T194500Z
 DTEND:20261219T211800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fa61fa3b1cd0b0258acc@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
- hweden 2026\nFinnisch mit deutschen UT\nInfo: https://kino-krokodil.de/fil
- m/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoheld.de/
- kino/berlin/kino-krokodil/vorstellung/3737029621?mode=widget
+ hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
+ rava-the-squirrel/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krok
+ odil/vorstellung/3737029621?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
@@ -1937,7 +1937,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261219T201500Z
 DTEND:20261219T221500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f7e930b9c8993a298a46@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -1948,25 +1948,25 @@ BEGIN:VEVENT
 SUMMARY:Casablanca · Lichtblick-Kino
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:62dfd760cfee5b021e45@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nPrinted as Sa 19
- .12. 24:00 on page\; starts at midnight of 20 Dec\nInfo: https://lichtblic
- k-kino.org/casablanca/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nPrinted as 24:00
+  on Sa 19.12.\nInfo: https://lichtblick-kino.org/casablanca/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/casablanca/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tobias Euler – live performance with robotic instruments (SONIC 
- SHIFT) · Kapelle99
+SUMMARY:Tobias Euler – live performance with robotic instruments · Kape
+ lle99
 DTSTART:20261220T110000Z
 DTEND:20261220T130000Z
-DTSTAMP:20261213T190501Z
-UID:756d8fa17cf786cebcc0@kinokalender
+DTSTAMP:20261213T191215Z
+UID:2d052eab83eee9a479a5@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition 12:00
- –20:00\nInfo: https://studioeuler.com/sonicshift\nvia echtzeitmusik
+DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition Sat a
+ nd Sun 19–20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/son
+ icshift\nvia echtzeitmusik
 LOCATION:Kapelle99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
@@ -1974,7 +1974,7 @@ BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:045486e4d9823008c844@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -1986,7 +1986,7 @@ BEGIN:VEVENT
 SUMMARY:I Am Martin Parr · fsk Kino
 DTSTART:20261220T120000Z
 DTEND:20261220T140000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3c9d4fa8586c5137fef9@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/i-am-martin-parr/
@@ -1997,7 +1997,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261220T123000Z
 DTEND:20261220T143000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c623dd3a01b43161703e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -2009,7 +2009,7 @@ BEGIN:VEVENT
 SUMMARY:Naza · fsk Kino
 DTSTART:20261220T130000Z
 DTEND:20261220T150000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:93ef8ad8ff00db936635@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/naza/
@@ -2020,7 +2020,7 @@ BEGIN:VEVENT
 SUMMARY:Eselshaut · Kino Arsenal
 DTSTART:20261220T133000Z
 DTEND:20261220T145900Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9eab4ee69115cb3ec89e@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nJacques Demy
@@ -2034,7 +2034,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261220T134500Z
 DTEND:20261220T154500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:7c6e7e943472a4d54e90@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2045,7 +2045,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261220T134500Z
 DTEND:20261220T151800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ff9412761157ccb135c2@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -2059,11 +2059,11 @@ BEGIN:VEVENT
 SUMMARY:Das geträumte Abenteuer · Lichtblick-Kino
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:29feb3c0cb8e9e78e7dc@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.org/das-
- getraeumte-abenteuer/
+DESCRIPTION:Series: Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.
+ org/das-getraeumte-abenteuer/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/das-getraeumte-abenteuer/
 END:VEVENT
@@ -2071,14 +2071,14 @@ BEGIN:VEVENT
 SUMMARY:l o n g w a v e #2 · Berlintune + Stray Signals
 DTSTART:20261220T141500Z
 DTEND:20261220T161500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:15c91226172e38d4c3e5@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Long form ambient event for the winter solstice featuring Dura
- nd + Kerr\, μ ensemble\, Organza Ray\, Blues for Zam\; Werner Durand\, Dy
- lan Kerr\, Alfred Brooks\, Aisling Marnane\, Germán Gabriel García\, Jos
- eph Summers\, Hilary Jeffery\, Eleni Poulou\, Robin Hayward\, Paul Schwing
- enschlögl\nInfo: https://longwave.live\nvia echtzeitmusik
+ nd + Kerr\, μ ensemble\, Organza Ray\, Blues for Zam. Werner Durand\, Dyl
+ an Kerr\, Alfred Brooks\, Aisling Marnane\, Germán Gabriel García\, Jose
+ ph Summers\, Hilary Jeffery\, Eleni Poulou\, Robin Hayward\, Paul Schwinge
+ nschlögl.\nInfo: https://longwave.live\nvia echtzeitmusik
 LOCATION:Berlintune + Stray Signals\, near Janowitzbrücke\, Berlin Mitte
 URL:https://longwave.live
 END:VEVENT
@@ -2086,12 +2086,12 @@ BEGIN:VEVENT
 SUMMARY:longwave #2 · 90 Mil
 DTSTART:20261220T141500Z
 DTEND:20261220T161500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:540fd05b7322fc0f6530@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Berlintune + Stray Signals long-form ambient event for the win
- ter solstice featuring Durand + Kerr\, μ ensemble\, Organza Ray\, Blues f
- or Zam and others\nInfo: https://longwave.live\nvia echtzeitmusik
+ ter solstice\; Werner Durand\, Dylan Kerr\, μ ensemble\, Organza Ray\, Bl
+ ues for Zam and others\nInfo: https://longwave.live\nvia echtzeitmusik
 LOCATION:90 Mil\, near Janowitzbrücke\, Berlin Mitte
 URL:https://longwave.live
 END:VEVENT
@@ -2100,23 +2100,24 @@ SUMMARY:Phosphors Ensemble - „Alles Unsinn!“ · Industriesalon Schöne
  weide
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c268726974f5184f3980@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Angela Postweiler (soprano)\, Uli Pleßmann (speaker\, bass ba
  ritone)\, Frank Gratkowski (clarinet\, bass clarinet)\, Ulrike Brand (cell
- o)\, Meinrad Kneer (bass\, composition)\nDoors 15:00\, start 15:30\nInfo: 
- https://www.jazzkeller69.de\nvia echtzeitmusik
+ o)\, Meinrad Kneer (bass\, composition)\nDoors 15:00\, start 15:30\; more 
+ info www.jazzkeller69.de\nInfo: https://www.echtzeitmusik.de/index.php?pag
+ e=calendar\nvia echtzeitmusik
 LOCATION:Industriesalon Schöneweide\, Reinbeckstraße 9\, 12459 Berlin Sc
  höneweide
-URL:https://www.jazzkeller69.de
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow\,
   Schriftsteller\, Ostberlin · Zeughauskino
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8e0666de88b650e46c00@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -2131,7 +2132,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261220T144500Z
 DTEND:20261220T164500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:72974aecb82b02b15fd8@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -2142,7 +2143,7 @@ BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261220T153000Z
 DTEND:20261220T175100Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4ac7013cbf235315cd80@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Andrey Zvyagintsev\, Frankreich / Deutschland / Lettland 2026
@@ -2157,7 +2158,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261220T154500Z
 DTEND:20261220T174500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:05a76b05ef4aaa12cdde@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -2169,7 +2170,7 @@ BEGIN:VEVENT
 SUMMARY:The Lodger: A Story of the London Fog · Kino Arsenal
 DTSTART:20261220T160000Z
 DTEND:20261220T173100Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3bba43cdee78f0c19b77@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Eunice Martins on the piano\nSeries: Magical History Tour: Of 
@@ -2185,7 +2186,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland · Lichtblick-Kino
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9dd248f49e0591928d03@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
@@ -2196,7 +2197,7 @@ BEGIN:VEVENT
 SUMMARY:Sukkubus · Zeughauskino
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c2172b6aa111add5c1cf@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nMit Vorprogramm (Trailershow)\nInfo: https:/
@@ -2209,7 +2210,7 @@ BEGIN:VEVENT
 SUMMARY:Down And Out In Paris · fsk Kino
 DTSTART:20261220T173000Z
 DTEND:20261220T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3c0b32defe76f500f010@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/down-and-out-in-paris/
@@ -2220,7 +2221,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261220T180000Z
 DTEND:20261220T195900Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c214ca3d8d23bb509ad3@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
@@ -2234,7 +2235,7 @@ BEGIN:VEVENT
 SUMMARY:O Som ao Redor · Kino Arsenal
 DTSTART:20261220T183000Z
 DTEND:20261220T203400Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:08ff69a4278503ef9e54@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
@@ -2250,7 +2251,7 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261220T183000Z
 DTEND:20261220T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:73ead1559d5bb68a64ea@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/morgen-vor-langer-zeit/
@@ -2261,7 +2262,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261220T190000Z
 DTEND:20261220T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:83ea280242fdaab984ce@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2272,7 +2273,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261220T193000Z
 DTEND:20261220T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f7b7efe44cefdaf3158d@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -2283,7 +2284,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura (Eine letzte Runde) · Kino Krokodil
 DTSTART:20261220T201500Z
 DTEND:20261220T215300Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9ca6000a56bbb07990f7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Francesco Sossai\, Italien / Deutschland 2025\nOmdU\nInfo: htt
@@ -2297,7 +2298,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261220T201500Z
 DTEND:20261220T221500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9d46ce305eaa7e2afed7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -2308,7 +2309,7 @@ BEGIN:VEVENT
 SUMMARY:Achtung\, fertig\, Abflug! · Lichtblick-Kino
 DTSTART:20261221T160000Z
 DTEND:20261221T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d17470487b8708ecccff@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDie DEFA-Stiftung präsentiert\nInfo:
@@ -2322,7 +2323,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261221T164500Z
 DTEND:20261221T184500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:69f1d142521664c42ffc@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -2333,7 +2334,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261221T170000Z
 DTEND:20261221T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c82e05823e1c8946ce15@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2344,7 +2345,7 @@ BEGIN:VEVENT
 SUMMARY:Alles in Bewegung · Lichtblick-Kino
 DTSTART:20261221T171500Z
 DTEND:20261221T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:73f42439b044fabfdc00@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDie Deutsche Kinemathek präsentiert
@@ -2358,13 +2359,28 @@ BEGIN:VEVENT
 SUMMARY:R25 Xmas Special · RCHTN25
 DTSTART:20261221T183000Z
 DTEND:20261221T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:035a2cc08e60947bbb93@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Kazuhisa Uchihashi (guitar\, daxophone)\, Max Arsava (piano\, 
  keyboards)\, Dan Peter Sundland (bass\, vocals)\, Fabian Jung (drums\, toy
  s)\nDoors 19:30\, music 20:00 sharp\; Glühwein & Plätzchen provided\nInf
- o: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+ o: https://richten25.de\nvia echtzeitmusik
+LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
+URL:https://richten25.de
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:R25 Xmas Special with Kazuhisa Uchihashi · RCHTN25
+DTSTART:20261221T183000Z
+DTEND:20261221T203000Z
+DTSTAMP:20261213T191215Z
+UID:c7e79adeb12bc65a5af5@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Kazuhisa Uchihashi - guitar\, daxophone\; Max Arsava - piano\,
+  keyboards\; Dan Peter Sundland - bass\, vocals\; Fabian Jung - drums\, to
+ ys\nDoors 19:30\, music at 20:00 sharp. Glühwein & Plätzchen provided.\n
+ Info: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmu
+ sik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -2372,7 +2388,7 @@ BEGIN:VEVENT
 SUMMARY:Kaddu Beykat · Kino Arsenal
 DTSTART:20261221T190000Z
 DTEND:20261221T204000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d826ce0f4306f58418c4@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -2388,7 +2404,7 @@ BEGIN:VEVENT
 SUMMARY:Jazzkeller 69-Jam * Freebop/No Standards · Kühlspot Social Club
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:842a7924bc7f1e16fd37@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Opener: Anna Kaluza (alto sax)\, Isabel Anders (piano)\, Elia 
@@ -2403,7 +2419,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:b155fcf5832b9d0f9db2@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -2416,7 +2432,7 @@ SUMMARY:I miss you. Perspectives on absence\, loss and memories. · Lichtb
  lick-Kino
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0636b81f1b1b3dd2c4f8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDas achtung berlin filmfestival präs
@@ -2430,7 +2446,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261221T193000Z
 DTEND:20261221T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6831a32b17e5d8a34911@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -2441,15 +2457,14 @@ BEGIN:VEVENT
 SUMMARY:SOLSTICIOS Y EQUINOCCIOS 2026–2027\, Action 3 of 5 — Solstice 
  · Circular Plaza
 DTSTART:20261221T203800Z
-DTEND:20261221T223800Z
-DTSTAMP:20261213T190501Z
+DTEND:20261221T210200Z
+DTSTAMP:20261213T191215Z
 UID:f799741f873a9ed57e1d@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Carina Khorkhordina\, Elena Kakaliagou\, Bryan Eubanks\, Felip
- e Araya (temporal structure). 24-minute improvised sound performance in pu
- blic space\, solstice at 21:50\nOpen to the public\; performance 21:38–2
- 2:02\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echt
- zeitmusik
+ e Araya (temporal structure)\; 24-minute improvised sound performance in p
+ ublic space centered on the solstice (21:50)\nInfo: https://www.echtzeitmu
+ sik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Circular Plaza\, Mariannenplatz\, in front of Bethanien\, 10997 B
  erlin Kreuzberg
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -2459,7 +2474,7 @@ SUMMARY:Unless We Dance – Queere Filme zur längsten Nacht · Lichtblick
  -Kino
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:06b4634490b4eae36f59@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nOmU\nInfo: https://lichtblick-kino.or
@@ -2472,7 +2487,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261222T143000Z
 DTEND:20261222T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:87178a620f606c83b4c8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -2485,7 +2500,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261222T161500Z
 DTEND:20261222T181500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d0c68884e519c5cd63da@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -2498,7 +2513,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261222T164500Z
 DTEND:20261222T184500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:59eb6e7fda51da2b5cd7@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -2509,7 +2524,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:cab15557878515a007f6@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2517,10 +2532,26 @@ LOCATION:fsk Kino\, Segitzdamm 2\, 10969 Berlin
 URL:https://fsk-kino.peripherfilm.de/broken-english/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:IMLA 004 – Improvisation Laboratory · Art Space in Exile
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+DTSTAMP:20261213T191215Z
+UID:26501e67c11db7d128d4@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Part I: Didi Armor (violin\, electronics). Part II: Anton Ostr
+ ometskyi (drums)\, Hennadii Boichenko (keyboards)\, Laszlo Haegner (bass)
+ \, Mykola Lebed (saxophone)\nAdmission €5 with prior registration / €7
+  at the door\; doors 19:00\, start 20:00\nInfo: https://www.facebook.com/s
+ hare/1AEb127SBB/\nvia echtzeitmusik
+LOCATION:Art Space in Exile\, Hotel Continental\, Elsenstraße 87\, 12435 
+ Berlin
+URL:https://www.facebook.com/share/1AEb127SBB/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261222T181500Z
 DTEND:20261222T201500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:72ba882f3d11da4151c0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -2531,7 +2562,7 @@ BEGIN:VEVENT
 SUMMARY:Gremlins · Kino Arsenal
 DTSTART:20261222T190000Z
 DTEND:20261222T204800Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:dc0fce7fb3d38794ea93@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: 70 mm: GREMLINS\nJoe Dante\, USA 1984\n70 mm Original 
@@ -2545,14 +2576,14 @@ BEGIN:VEVENT
 SUMMARY:IMLA 004 – Improvisation Laboratory · Art Space in Exile
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f4203cac5053cfeeb635@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Part I: Didi Armor (violin\, electronics). Part II: Anton Ostr
- ometskyi (drums)\, Hennadii Boichenko (keyboards)\, Laszlo Haegner (bass)
- \, Mykola Lebed (saxophone)\nDoors 19:00\, start 20:00\; admission €5 wi
- th registration / €7 at door\nInfo: https://www.facebook.com/share/1AEb1
- 27SBB/\nvia echtzeitmusik
+DESCRIPTION:Part I: Didi Armor – violin\, electronics. Part II: Anton Os
+ trometskyi – drums\; Hennadii Boichenko – keyboards\; Laszlo Haegner 
+ – bass\; Mykola Lebed – saxophone.\nDoors 19:00\, start 20:00. Admissi
+ on €5 with registration / €7 at door.\nInfo: https://www.facebook.com/
+ share/1AEb127SBB/\nvia echtzeitmusik
 LOCATION:Art Space in Exile\, Hotel Continental\, Elsenstraße 87\, 12435 
  Berlin
 URL:https://www.facebook.com/share/1AEb127SBB/
@@ -2561,7 +2592,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e3e5df125afcfb34470a@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -2573,7 +2604,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0d10fe602257896bf6cd@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -2584,7 +2615,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
 DTSTART:20261222T210000Z
 DTEND:20261222T230000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8c7b516f26f34e278707@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
@@ -2595,7 +2626,7 @@ BEGIN:VEVENT
 SUMMARY:Parallele Leben · fsk Kino
 DTSTART:20261223T164500Z
 DTEND:20261223T184500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:34ce8ae40d5aa92c7820@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/parallele-leben/
@@ -2606,7 +2637,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6bf0466eda60de10ec10@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2617,14 +2648,14 @@ BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner · Kino Arsenal
 DTSTART:20261223T183000Z
 DTEND:20261223T200700Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2d646a713e6a596769c9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nErnst Lubitsch\, USA 1940\nOriginal version wi
- th German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-sc
- reening/the-shop-around-the-corner-6122/\nTickets: https://kinotickets.exp
- ress/arsenal-berlin/booking/9836
+ – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original vers
+ ion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/f
+ ilm-screening/the-shop-around-the-corner-6122/\nTickets: https://kinoticke
+ ts.express/arsenal-berlin/booking/9836
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
  -the-corner-6122/
@@ -2633,7 +2664,7 @@ BEGIN:VEVENT
 SUMMARY:Bruno Bode & Jojo Mann · YSY Bar
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:45caa350a390e5228c81@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Bruno Bode (alto sax)\, Jojo Mann (guitar)\nBy donation\, sugg
@@ -2646,7 +2677,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, Meine Konkubine · fsk Kino
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e06ff2adad6a57fc7b21@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubin
@@ -2658,7 +2689,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261223T193000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:25c7a7599c47a90c7f70@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -2669,7 +2700,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English · fsk Kino
 DTSTART:20261224T173000Z
 DTEND:20261224T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:607efb3855b672e80e53@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/broken-english/
@@ -2680,7 +2711,7 @@ BEGIN:VEVENT
 SUMMARY:We Are All Strangers · fsk Kino
 DTSTART:20261224T180000Z
 DTEND:20261224T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:33db8e87a4709d567814@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/we-are-all-strangers/
@@ -2691,7 +2722,7 @@ BEGIN:VEVENT
 SUMMARY:Wild Horse Nine · fsk Kino
 DTSTART:20261224T193000Z
 DTEND:20261224T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6fe78e257c4593e0560e@kinokalender
 CATEGORIES:fsk Kino
 DESCRIPTION:Info: https://fsk-kino.peripherfilm.de/wild-horse-nine/
@@ -2702,39 +2733,85 @@ BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner · Kino Arsenal
 DTSTART:20261225T160000Z
 DTEND:20261225T173700Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:52a7a8db4e25bd1a1dcd@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nErnst Lubitsch\, USA 1940\nOriginal version wi
- th German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-sc
- reening/the-shop-around-the-corner-6124/\nTickets: https://kinotickets.exp
- ress/arsenal-berlin/booking/9836
+ – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original vers
+ ion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/f
+ ilm-screening/the-shop-around-the-corner-6124/\nTickets: https://kinoticke
+ ts.express/arsenal-berlin/booking/9836
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
  -the-corner-6124/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Shop Around the Corner · Kino Arsenal
+SUMMARY:On connaît la chanson · Kino Arsenal
 DTSTART:20261225T183000Z
-DTEND:20261225T200700Z
-DTSTAMP:20261213T190501Z
-UID:f730de4400df1e3f9cca@kinokalender
+DTEND:20261225T202900Z
+DTSTAMP:20261213T191215Z
+UID:c53c399c824e4ba850ac@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nErnst Lubitsch\, USA 1940\nOriginal version wi
- th German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-sc
- reening/the-shop-around-the-corner-6122/\nTickets: https://kinotickets.exp
- ress/arsenal-berlin/booking/9836
+ – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
+ \n35 mm Original version with German subtitles\nInfo: https://www.arsenal-
+ berlin.de/en/cinema/film-screening/on-connait-la-chanson-6126/\nTickets: h
+ ttps://kinotickets.express/arsenal-berlin/booking/9837
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
- -the-corner-6122/
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/on-connait-la-c
+ hanson-6126/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eselshaut · Kino Arsenal
+DTSTART:20261226T140000Z
+DTEND:20261226T152900Z
+DTSTAMP:20261213T191215Z
+UID:10714f5559c738ad41c3@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Flipbook cinema – Program for Children\nJacques Demy
+ \, France 1970\nDigital file German version\nInfo: https://www.arsenal-ber
+ lin.de/en/cinema/film-screening/eselshaut-6128/\nTickets: https://kinotick
+ ets.express/arsenal-berlin/booking/9838
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6128/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:On connaît la chanson · Kino Arsenal
+DTSTART:20261226T160000Z
+DTEND:20261226T175900Z
+DTSTAMP:20261213T191215Z
+UID:4c8a56df6ec1fae5bab0@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
+ – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
+ \n35 mm Original version with German subtitles\nInfo: https://www.arsenal-
+ berlin.de/en/cinema/film-screening/on-connait-la-chanson-6130/\nTickets: h
+ ttps://kinotickets.express/arsenal-berlin/booking/9839
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/on-connait-la-c
+ hanson-6130/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Gay Divorcee · Kino Arsenal
+DTSTART:20261226T190000Z
+DTEND:20261226T204700Z
+DTSTAMP:20261213T191215Z
+UID:9c8427ccdaacbfa8c8f0@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
+ – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original version
+  with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fil
+ m-screening/the-gay-divorcee-6132/\nTickets: https://kinotickets.express/a
+ rsenal-berlin/booking/9840
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorce
+ e-6132/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261227T110000Z
 DTEND:20261227T130000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9cbb8eadedefae128709@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -2746,7 +2823,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261227T120000Z
 DTEND:20261227T140000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f24a8b4b8eae2d7b72cf@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -2758,7 +2835,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland · Lichtblick-Kino
 DTSTART:20261227T133000Z
 DTEND:20261227T153000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ec38b7a945691ab3de16@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
@@ -2766,10 +2843,25 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/vaterland/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Drei Haselnüsse für Aschenbrödel · Kino Arsenal
+DTSTART:20261227T140000Z
+DTEND:20261227T151500Z
+DTSTAMP:20261213T191215Z
+UID:04d69d9abc283ede6937@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Flipbook cinema – Program for Children\nVáclav Vorl
+ íček\, ČSSR\, GDR 1973\n35 mm German version\nInfo: https://www.arsenal
+ -berlin.de/en/cinema/film-screening/drei-haselnuesse-fuer-aschenbroedel-61
+ 34/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9841
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/drei-haselnuess
+ e-fuer-aschenbroedel-6134/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261227T150000Z
 DTEND:20261227T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:da0a785fa65dda19bbb9@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -2777,10 +2869,26 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/biermann/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Gay Divorcee · Kino Arsenal
+DTSTART:20261227T160000Z
+DTEND:20261227T174700Z
+DTSTAMP:20261213T191215Z
+UID:aa4e280a7a4cc25ddd89@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
+ – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original version
+  with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fil
+ m-screening/the-gay-divorcee-6136/\nTickets: https://kinotickets.express/a
+ rsenal-berlin/booking/9842
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorce
+ e-6136/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine · Lichtblick-Kino
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:de04a85ca5b43d3a329c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Grandfilm Re:visited\nOmU\nInfo: https://lichtblick-ki
@@ -2790,10 +2898,26 @@ URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
  kubine/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Retratos Fantasmas · Kino Arsenal
+DTSTART:20261227T183000Z
+DTEND:20261227T200300Z
+DTSTAMP:20261213T191215Z
+UID:ce51f060fbfbca151df0@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
+ ça Filho\nKleber Mendonça Filho\, Brazil 2023\nDCP Original version with
+  English subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scr
+ eening/retratos-fantasmas-6138/\nTickets: https://kinotickets.express/arse
+ nal-berlin/booking/9843
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/retratos-fantas
+ mas-6138/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SUM · PAS
 DTSTART:20261227T183000Z
 DTEND:20261227T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6c4952fe1aa623417bc9@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Michael Winter (sirens)\, Burkhard Beins (bass)\, Tony Elieh (
@@ -2801,16 +2925,16 @@ DESCRIPTION:Michael Winter (sirens)\, Burkhard Beins (bass)\, Tony Elieh (
  (drums)\, Joey Gavin (guitar)\, Stas Makovsky (electronics)\, Axel Dörner
   (trumpet)\, Max Evstropov (voice\, electronics)\, Alexander Markvart (pol
  ivoks\, drums\, bass\, voice)\nEntrance in courtyard\, Aufgang II\, 1OG\; 
- doors 19:30\, concert a bit later\nInfo: http://pas-berlin.org\nvia echtze
- itmusik
+ doors 19:30\, concert a bit later\nInfo: https://www.echtzeitmusik.de/inde
+ x.php?page=calendar\nvia echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
-URL:http://pas-berlin.org
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:7cdbd1733721499a68b5@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -2821,11 +2945,11 @@ BEGIN:VEVENT
 SUMMARY:L’AmoreKasper · Lichtblick-Kino
 DTSTART:20261228T153000Z
 DTEND:20261228T173000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:71f4233a3286e39e5926@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Albrecht Hirche\nin Anwesenheit des Regisseurs Albrecht Hirche
- \nInfo: https://lichtblick-kino.org/lamore-kasper/
+DESCRIPTION:in Anwesenheit des Regisseurs Albrecht Hirche\nInfo: https://l
+ ichtblick-kino.org/lamore-kasper/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/lamore-kasper/
 END:VEVENT
@@ -2833,7 +2957,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261228T171500Z
 DTEND:20261228T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:191510cd6ad830ef4036@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -2842,17 +2966,34 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Some Like It Hot · Kino Arsenal
+DTSTART:20261228T183000Z
+DTEND:20261228T203200Z
+DTSTAMP:20261213T191215Z
+UID:8e7851d9b32790997bc1@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
+ – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
+ \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-i
+ t-hot-6140/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9
+ 844
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-it-ho
+ t-6140/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Improvisation and the Reimagining of Classical Traditions · Kühl
  spot Social Club
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:da3a803438e9f63b867d@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Set 1: Isabel Anders - piano solo\, „24 IMPROVISED PRÉLUDES
- " (after Scriabin). Set 2: Julia Biłat - cello solo\, „Absolutely disgr
- aceful XXX"\nSupported by GEMA Stiftung\nInfo: https://www.echtzeitmusik.d
- e/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Set 1: Isabel Anders – piano solo\, „24 IMPROVISED PRÉLUD
+ ES” (Scriabin-inspired). Set 2: Julia Biłat – cello solo\, „Absolut
+ ely disgraceful XXX”. Music: Britten\, Penderecki\, Saariaho\, Biłat.\n
+ Supported by the GEMA Stiftung.\nInfo: https://www.echtzeitmusik.de/index.
+ php?page=calendar\nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -2861,7 +3002,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d0525bddcceff43f24fe@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
@@ -2872,11 +3013,11 @@ BEGIN:VEVENT
 SUMMARY:Hass – La Haine · Lichtblick-Kino
 DTSTART:20261228T211500Z
 DTEND:20261228T231500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6f518ef497ae78ad3819@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Mathieu Kassovitz\nOmeU\nInfo: https://lichtblick-kino.org/la-
- haine-wa/
+DESCRIPTION:Series: Mathieu Kassovitz\nOmeU\nInfo: https://lichtblick-kino
+ .org/la-haine-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-haine-wa/
 END:VEVENT
@@ -2884,7 +3025,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261229T153000Z
 DTEND:20261229T173000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3d5f23281775adf7a4cb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -2896,7 +3037,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261229T173000Z
 DTEND:20261229T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fc72bfe8d5e97fb350e4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -2906,25 +3047,41 @@ URL:https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-ge
  funden/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:O Agente Secreto · Kino Arsenal
+DTSTART:20261229T180000Z
+DTEND:20261229T204100Z
+DTSTAMP:20261213T191215Z
+UID:886c66a3460d166bd28b@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
+ ça Filho\nKleber Mendonça Filho\, Brazil\, France\, Netherlands\, German
+ y 2025\nDCP Original version with English subtitles\nInfo: https://www.ars
+ enal-berlin.de/en/cinema/film-screening/o-agente-secreto-6142/\nTickets: h
+ ttps://kinotickets.express/arsenal-berlin/booking/9845
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/o-agente-secret
+ o-6142/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SPATZ · Alter Schwede
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:57f30444549b85a46848@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Tobias Delius - tenor sax\, clarinet\; Declan Forde - piano\; 
  Jonas Westergaard - double bass\; Steve Heather - drums\nDonations sliding
-  scale 10-20 Euro\nInfo: https://alterschwedewedding.de/\nvia echtzeitmusi
- k
+  scale 10-20 Euro.\nInfo: https://www.echtzeitmusik.de/index.php?page=cale
+ ndar\nvia echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
-URL:https://alterschwedewedding.de/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261229T191500Z
 DTEND:20261229T211500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:fcabb520208dd0f2348a@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -2937,7 +3094,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
 DTSTART:20261229T211500Z
 DTEND:20261229T231500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:226875c15cc9c3019e8e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -2948,7 +3105,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261230T150000Z
 DTEND:20261230T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:195d8a07177dfd01da34@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -2960,12 +3117,12 @@ BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin · Lichtblick-Kino
 DTSTART:20261230T163000Z
 DTEND:20261230T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:51375c09885441ee29f3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
- r Stadt\nWim Wenders\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-u
- eber-berlin-wa/
+ r Stadt\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-w
+ a/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 END:VEVENT
@@ -2973,33 +3130,50 @@ BEGIN:VEVENT
 SUMMARY:Eternity · Lichtblick-Kino
 DTSTART:20261230T184500Z
 DTEND:20261230T204500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:08932d51d55cfdc5cb1b@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Florentina Holzinger\nOmU\nInfo: https://lichtblick-kino.org/e
- ternity/
+DESCRIPTION:Series: Florentina Holzinger\nOmU\nInfo: https://lichtblick-ki
+ no.org/eternity/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/eternity/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Some Like It Hot · Kino Arsenal
+DTSTART:20261230T190000Z
+DTEND:20261230T210200Z
+DTSTAMP:20261213T191215Z
+UID:c381d3df0502cfa7c3cb@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
+ – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
+ \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-i
+ t-hot-6144/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9
+ 846
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-it-ho
+ t-6144/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FAUSTROLL 4 · Alter Schwede
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4aacdb7f40558175a7ca@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Dirk Steglich - Klarinette\; Ruth Schepers - Klarinette\; Rolf
   Sudmann - Banjo\; Jason John Liebert - Sousaphon\nDonations sliding scale
-  10-20 Euro\nInfo: https://alterschwedewedding.de/\nvia echtzeitmusik
+  10-20 Euro.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\n
+ via echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
-URL:https://alterschwedewedding.de/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Peppis Jahresabschlusskonzert: SALVO / SCHICK / KNEER / STEIDLE ·
   Little Stage Club
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3d2d0030b2f9e3542b91@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Ignaz Schick (alto sax)\, Sofia Salvo (baritone sax)\, Meinrad
@@ -3012,7 +3186,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2a7675568e94d4a91fde@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -3023,14 +3197,14 @@ BEGIN:VEVENT
 SUMMARY:Silvester 2027 at PAS · PAS
 DTSTART:20261231T160000Z
 DTEND:20261231T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0f8eda7f2b0c230d012c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Dog Plug + Mazen Kerbaj\; Maurice Louca\; Tony Elieh\; Samuel 
  Hall\; Polivoks trio live dance music (Samuel Hall\, Adam Asnan\, Alexande
  r Markvart)\; DJs TBA. Full program very soon.\nDoors 17:00. Three locatio
- ns in PAS\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia
-  echtzeitmusik
+ ns in PAS.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvi
+ a echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -3039,7 +3213,7 @@ SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
  m 1. Juli 1990 · Lichtblick-Kino
 DTSTART:20270102T140000Z
 DTEND:20270102T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:317ea4e8cfbfdc8e409b@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nOmeU\nInfo: https://lichtb
@@ -3053,11 +3227,11 @@ BEGIN:VEVENT
 SUMMARY:Das geträumte Abenteuer · Lichtblick-Kino
 DTSTART:20270102T153000Z
 DTEND:20270102T173000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:48e307e3015d6bf8c85b@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.org/das-
- getraeumte-abenteuer/
+DESCRIPTION:Series: Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.
+ org/das-getraeumte-abenteuer/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/das-getraeumte-abenteuer/
 END:VEVENT
@@ -3065,7 +3239,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20270102T183000Z
 DTEND:20270102T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8cea8e431a36207cd841@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -3076,11 +3250,11 @@ BEGIN:VEVENT
 SUMMARY:Hass – La Haine · Lichtblick-Kino
 DTSTART:20270102T211500Z
 DTEND:20270102T231500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:083abc38eb46f36a8306@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Mathieu Kassovitz\nOmeU\nInfo: https://lichtblick-kino.org/la-
- haine-wa/
+DESCRIPTION:Series: Mathieu Kassovitz\nOmeU\nInfo: https://lichtblick-kino
+ .org/la-haine-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-haine-wa/
 END:VEVENT
@@ -3088,12 +3262,11 @@ BEGIN:VEVENT
 SUMMARY:Casablanca · Lichtblick-Kino
 DTSTART:20270102T230000Z
 DTEND:20270103T010000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:af403dfedc6c6fa7f02b@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nPrinted as Sa 02
- .01. 24:00 on page\; starts at midnight of 3 Jan\nInfo: https://lichtblick
- -kino.org/casablanca/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nPrinted as 24:00
+  on Sa 02.01.\nInfo: https://lichtblick-kino.org/casablanca/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/casablanca/
 END:VEVENT
@@ -3101,7 +3274,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20270103T120000Z
 DTEND:20270103T140000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d4f83aa8940e9ee19824@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
@@ -3114,7 +3287,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20270103T131500Z
 DTEND:20270103T151500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4c984ad43b33012572f0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -3127,7 +3300,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20270103T150000Z
 DTEND:20270103T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5cd634ac695f8d779b94@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -3139,11 +3312,11 @@ BEGIN:VEVENT
 SUMMARY:Eternity · Lichtblick-Kino
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:aef4a5b3a9a195d61c99@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Florentina Holzinger\nOmU\nInfo: https://lichtblick-kino.org/e
- ternity/
+DESCRIPTION:Series: Florentina Holzinger\nOmU\nInfo: https://lichtblick-ki
+ no.org/eternity/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/eternity/
 END:VEVENT
@@ -3151,11 +3324,11 @@ BEGIN:VEVENT
 SUMMARY:Mulholland Drive · Lichtblick-Kino
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:dde16eccb57066e6c8a8@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nDavid Lynch\nOmU\nIn
- fo: https://lichtblick-kino.org/mulholland-drive-wa/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / David Lynch\nOmU\nI
+ nfo: https://lichtblick-kino.org/mulholland-drive-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/mulholland-drive-wa/
 END:VEVENT
@@ -3163,7 +3336,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine · Lichtblick-Kino
 DTSTART:20270103T210000Z
 DTEND:20270103T230000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0245c19d9017f9088071@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Grandfilm Re:visited\nOmU\nInfo: https://lichtblick-ki
@@ -3173,32 +3346,31 @@ URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
  kubine/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concerts at LUISEN105 – Chris Pitsiokos / Dan Peter Sundland & J
- oss Turnball · Luisen105
-DTSTART:20270106T193000Z
-DTEND:20270106T213000Z
-DTSTAMP:20261213T190501Z
-UID:d9a0f3170747c40fdd6f@kinokalender
+SUMMARY:LUISEN105 concerts · Luisen105
+DTSTART:20270106T191500Z
+DTEND:20270106T211500Z
+DTSTAMP:20261213T191215Z
+UID:068a98bdb2d067819131@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:First set: Chris Pitsiokos - solo saxophone. Second set: Dan P
- eter Sunderland (bass) and Joss Turnball (percussion)\nDoors 20:15 / Conce
- rt 20:30\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia 
- echtzeitmusik
+DESCRIPTION:First set: Chris Pitsiokos – solo saxophone. Second set: Dan
+  Peter Sunderland (bass) and Joss Turnball (percussion).\nDoors 8.15pm / C
+ oncert 8:30.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\n
+ via echtzeitmusik
 LOCATION:Luisen105\, Gierkeplatz\, 10585 Berlin Charlottenburg
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concert Series "Improvisation International" – Lauren Newton / J
- oëlle Léandre · exploratorium berlin
+SUMMARY:Concert Series "Improvisation International" LAUREN NEWTON / JOËL
+ LE LÉANDRE · exploratorium berlin
 DTSTART:20270107T190000Z
 DTEND:20270107T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:27894602a41c7f7bcd4b@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Lauren Newton (voice)\; Joëlle Léandre (double bass). 19:00
- –19:45 soundwalk with Thomas Gerwin\nAdmission 15/12/6 €. Box office o
- pens 19:30\nInfo: https://exploratorium-berlin.de/en/events/stage/concert-
- lauren-newton-joelle-leandre/\nvia echtzeitmusik
+DESCRIPTION:Lauren Newton (voice)\, Joëlle Léandre (double bass). 19:00
+ –19:45 soundwalk with Thomas Gerwin.\nAdmission 15/12/6 €. Box office 
+ opens 19:30. Cash only.\nInfo: https://exploratorium-berlin.de/en/events/s
+ tage/concert-lauren-newton-joelle-leandre/\nvia echtzeitmusik
 LOCATION:exploratorium berlin\, Zossener Straße 24 10961 Berlin Kreuzberg
 URL:https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-
  joelle-leandre/
@@ -3207,7 +3379,7 @@ BEGIN:VEVENT
 SUMMARY:Dorado (One Way) · Zeughauskino
 DTSTART:20270108T180000Z
 DTEND:20270108T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:85e686c3ec335df9502e@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Wiederentdeckt\nBRD 1983\nInfo: https://www.dhm.de/zeu
@@ -3217,10 +3389,26 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/dorado-one-way-15052/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Jack Day – Sherlock Jr. (silent film with improvised organ) · D
+ orfkirche Heiligensee
+DTSTART:20270109T160000Z
+DTEND:20270109T180000Z
+DTSTAMP:20261213T191215Z
+UID:9d632bb94edcf6c5025a@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Jack Day (organ\, improvised)\, accompanying Buster Keaton's s
+ ilent comedy "Sherlock Jr." (1924).\nFree entry\, collection at exit. Heil
+ igenseer Kirchenmusiken series.\nInfo: https://www.echtzeitmusik.de/index.
+ php?page=calendar\nvia echtzeitmusik
+LOCATION:Dorfkirche Heiligensee\, Alt-Heiligensee 45/47\, 13503 Berlin Hei
+ ligensee
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Projectionist · Zeughauskino
 DTSTART:20270109T180000Z
 DTEND:20270109T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:6ab598ef3c6ee2137c84@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3233,7 +3421,7 @@ BEGIN:VEVENT
 SUMMARY:Der Vorführ-Effekt · Zeughauskino
 DTSTART:20270110T150000Z
 DTEND:20270110T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:457cc1cc8eac4c0d8a82@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3246,7 +3434,7 @@ BEGIN:VEVENT
 SUMMARY:Motforestilling · Zeughauskino
 DTSTART:20270110T173000Z
 DTEND:20270110T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:71e1f4d810c5db8bde73@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3256,10 +3444,25 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/motforestilling-14929/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Improvised & Experimental No. 306 (sound installation) · Hošek C
+ ontemporary
+DTSTART:20270110T183000Z
+DTEND:20270110T203000Z
+DTSTAMP:20261213T191215Z
+UID:035c79e0379d7c938cf8@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:-Set 1- Heather Green Trio -Set 2- Teppei Higuchi (voice\, awk
+ wardness)\, Eric Guo (keyboard)\, Han Yu (dance)\nDoors: 19:00\, Start: 19
+ :30. Admission: suggested donation 10 € at the doors\nInfo: https://www.
+ facebook.com/events/1754132809218055\nvia echtzeitmusik
+LOCATION:Hošek Contemporary\, Märkisches Ufer 1z\, 10179 Berlin
+URL:https://www.facebook.com/events/1754132809218055
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dorado (One Way) · Zeughauskino
 DTSTART:20270111T180000Z
 DTEND:20270111T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:13dc99ed713884572349@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Wiederentdeckt\nBRD 1983\nInfo: https://www.dhm.de/zeu
@@ -3272,7 +3475,7 @@ BEGIN:VEVENT
 SUMMARY:Die innere Sicherheit · Zeughauskino
 DTSTART:20270112T180000Z
 DTEND:20270112T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f416874f85df4f953141@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nD 2000\nInfo: https://www.dhm.de/zeugh
@@ -3282,14 +3485,14 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14964/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zugvögel · Kino Krokodil
+SUMMARY:Spatzenkino – Winterzauber · Kino Krokodil
 DTSTART:20270113T090000Z
 DTEND:20270113T110000Z
-DTSTAMP:20261213T190501Z
-UID:b4f79b69dd2c93b99c83@kinokalender
+DTSTAMP:20261213T191215Z
+UID:b373f9d9282dec446bf8@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Series: Spatzenkino – Winterzauber\nnur mit Voranmeldung\nIn
- fo: https://kino-krokodil.de/film/spatzenkino-winterzauber/
+DESCRIPTION:Nur mit Voranmeldung! reservierung@spatzenkino.de\nInfo: https
+ ://kino-krokodil.de/film/spatzenkino-winterzauber/
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/spatzenkino-winterzauber/
 END:VEVENT
@@ -3297,7 +3500,7 @@ BEGIN:VEVENT
 SUMMARY:Camila · Zeughauskino
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4e16a764bc6df1740f12@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nAR/ES 1984\nOmeU\nInfo: https://w
@@ -3310,7 +3513,7 @@ BEGIN:VEVENT
 SUMMARY:Momentos · Zeughauskino
 DTSTART:20270116T160000Z
 DTEND:20270116T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:923dcbb06e3963d65ea2@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nMit Vorprogramm\nInfo: https://ww
@@ -3323,7 +3526,7 @@ BEGIN:VEVENT
 SUMMARY:The Lickerish Quartet · Zeughauskino
 DTSTART:20270116T190000Z
 DTEND:20270116T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:43e35de6c083ba1144f5@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3337,7 +3540,7 @@ BEGIN:VEVENT
 SUMMARY:Der Platz · Zeughauskino
 DTSTART:20270117T143000Z
 DTEND:20270117T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:238c847759860400350d@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nMit Vorprogramm\nInfo: https://www.dh
@@ -3350,7 +3553,7 @@ BEGIN:VEVENT
 SUMMARY:Miss Mary · Zeughauskino
 DTSTART:20270117T170000Z
 DTEND:20270117T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8a24a60b3373bd5f2542@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nAR 1986\nOmeU\nInfo: https://www.
@@ -3363,7 +3566,7 @@ BEGIN:VEVENT
 SUMMARY:Kako sam se Zaljubio u Eva Ras · Zeughauskino
 DTSTART:20270118T180000Z
 DTEND:20270118T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0a5172b784b1009f897b@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3377,7 +3580,7 @@ BEGIN:VEVENT
 SUMMARY:Certain Women · Zeughauskino
 DTSTART:20270119T180000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:41ffb231229c4c655939@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nUSA 2016\nOmU\nInfo: https://www.dhm.d
@@ -3390,7 +3593,7 @@ BEGIN:VEVENT
 SUMMARY:The Cheat · Zeughauskino
 DTSTART:20270122T180000Z
 DTEND:20270122T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:69636a3b7695570707bd@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: S wie Sonderprogramm\nUSA 1915\nStummfilm (englische Z
@@ -3403,7 +3606,7 @@ BEGIN:VEVENT
 SUMMARY:Der Platz · Zeughauskino
 DTSTART:20270123T163000Z
 DTEND:20270123T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d54a3ce08b6b2f18efe9@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nMit Vorprogramm\nInfo: https://www.dh
@@ -3416,7 +3619,7 @@ BEGIN:VEVENT
 SUMMARY:La valigia dei sogni · Zeughauskino
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e661765938261f7953ae@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3430,7 +3633,7 @@ BEGIN:VEVENT
 SUMMARY:Festival panafricain d'Alger 1969 · Zeughauskino
 DTSTART:20270124T140000Z
 DTEND:20270124T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:99db5eff71adf17f0866@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nDZ/FR/BRD 1969\nOmeU\nInfo
@@ -3443,7 +3646,7 @@ BEGIN:VEVENT
 SUMMARY:Ich bei Tag und Du bei Nacht · Zeughauskino
 DTSTART:20270124T170000Z
 DTEND:20270124T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:053d2e08f78911168946@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3457,7 +3660,7 @@ BEGIN:VEVENT
 SUMMARY:De eso no se habla · Zeughauskino
 DTSTART:20270125T180000Z
 DTEND:20270125T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a157413592ac0d7195ca@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nAR/IT 1993\nOmeU\nInfo: https://w
@@ -3470,7 +3673,7 @@ BEGIN:VEVENT
 SUMMARY:All of Us Strangers · Zeughauskino
 DTSTART:20270126T180000Z
 DTEND:20270126T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9fca334aef7cdec61d7e@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nGB/USA 2023\nOmU\nInfo: https://www.dh
@@ -3483,7 +3686,7 @@ BEGIN:VEVENT
 SUMMARY:Señora de nadie · Zeughauskino
 DTSTART:20270129T163000Z
 DTEND:20270129T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f638780c16aae7603658@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nMit Vorprogramm\nInfo: https://ww
@@ -3496,7 +3699,7 @@ BEGIN:VEVENT
 SUMMARY:Sherlock Jr. · Zeughauskino
 DTSTART:20270129T193000Z
 DTEND:20270129T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:349150255b0bde8aeffc@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3510,7 +3713,7 @@ SUMMARY:Alois Gugutzer – Filmvorführer: „Das Zelluloid läßt einen n
  icht los“ · Zeughauskino
 DTSTART:20270130T160000Z
 DTEND:20270130T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e93c428a6cb0f606769d@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3525,7 +3728,7 @@ BEGIN:VEVENT
 SUMMARY:Yo\, la peor de todas · Zeughauskino
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:b7eda0e8573615fe993c@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Ich gehöre niemand\nAR 1990\nOmeU\nInfo: https://www.
@@ -3538,7 +3741,7 @@ BEGIN:VEVENT
 SUMMARY:Hellzapoppin‘ · Zeughauskino
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:baa0899cb6fbea17d02c@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3551,7 +3754,7 @@ BEGIN:VEVENT
 SUMMARY:Forever Film(vorführung) · Zeughauskino
 DTSTART:20270131T160000Z
 DTEND:20270131T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:632d84d5e20118fc34d0@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nUSA 2006\nInfo: https://www.dhm.de/zeu
@@ -3565,7 +3768,7 @@ BEGIN:VEVENT
 SUMMARY:Die Frau ohne Körper und der Projektionist · Zeughauskino
 DTSTART:20270131T173000Z
 DTEND:20270131T193000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:56fc5b2a961e0ae4d99d@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3578,7 +3781,7 @@ BEGIN:VEVENT
 SUMMARY:Last Action Hero · Zeughauskino
 DTSTART:20270201T180000Z
 DTEND:20270201T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a14e9f5831e030e5c77f@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3591,7 +3794,7 @@ BEGIN:VEVENT
 SUMMARY:Her · Zeughauskino
 DTSTART:20270202T180000Z
 DTEND:20270202T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:41a856fea848721e3989@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nUSA 2013\nOmU\nInfo: https://www.dhm.d
@@ -3604,7 +3807,7 @@ BEGIN:VEVENT
 SUMMARY:Blondes Gift · Zeughauskino
 DTSTART:20270205T163000Z
 DTEND:20270205T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:24f008126cdbf77780c7@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Wiederentdeckt\nD 1919\nInfo: https://www.dhm.de/zeugh
@@ -3617,7 +3820,7 @@ BEGIN:VEVENT
 SUMMARY:Chhello Show · Zeughauskino
 DTSTART:20270205T190000Z
 DTEND:20270205T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:71f766f9c7aef66f2885@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3630,7 +3833,7 @@ BEGIN:VEVENT
 SUMMARY:Taivasta vasten · Zeughauskino
 DTSTART:20270206T170000Z
 DTEND:20270206T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c8790985ace3533e80a4@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3643,7 +3846,7 @@ BEGIN:VEVENT
 SUMMARY:El cine soy yo · Zeughauskino
 DTSTART:20270206T190000Z
 DTEND:20270206T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:352fa723af32343e4ec0@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3656,7 +3859,7 @@ BEGIN:VEVENT
 SUMMARY:The Dying of the Light · Zeughauskino
 DTSTART:20270207T143000Z
 DTEND:20270207T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:123557be99d2dfdcae37@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Vorprogramm\nInfo: https://www.dhm
@@ -3669,7 +3872,7 @@ BEGIN:VEVENT
 SUMMARY:La noche está marchándose ya · Zeughauskino
 DTSTART:20270207T170000Z
 DTEND:20270207T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f82699e7daa20f90df23@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Im Verborgenen\nMit Abschlussfilm\nInfo: https://www.d
@@ -3683,7 +3886,7 @@ BEGIN:VEVENT
 SUMMARY:Woschoschdenije · Zeughauskino
 DTSTART:20270208T180000Z
 DTEND:20270208T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e72c5efef38d62e36902@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nSU 1977\nOmU\nInfo: https:
@@ -3696,7 +3899,7 @@ BEGIN:VEVENT
 SUMMARY:Perfect Days · Zeughauskino
 DTSTART:20270209T180000Z
 DTEND:20270209T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:73c6d7e65b0ff382992c@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nD/JP 2023\nOmU\nInfo: https://www.dhm.
@@ -3706,10 +3909,22 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14972/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Spatzenkino – Schneevergnügen · Kino Krokodil
+DTSTART:20270210T090000Z
+DTEND:20270210T110000Z
+DTSTAMP:20261213T191215Z
+UID:1846c648d07665bcf88e@kinokalender
+CATEGORIES:Kino Krokodil
+DESCRIPTION:Nur mit Voranmeldung! reservierung@spatzenkino.de\nInfo: https
+ ://kino-krokodil.de/film/spatzenkino-schneevergnuegen/
+LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
+URL:https://kino-krokodil.de/film/spatzenkino-schneevergnuegen/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DM – Die Mauer. Ein Videosampler · Zeughauskino
 DTSTART:20270212T180000Z
 DTEND:20270212T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:cd8fab010084961d6d64@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -3723,7 +3938,7 @@ BEGIN:VEVENT
 SUMMARY:Lang ist der Weg · Zeughauskino
 DTSTART:20270213T180000Z
 DTEND:20270213T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:79d8a170826c3d13678a@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nD (West) 1948\nInfo: https
@@ -3736,7 +3951,7 @@ BEGIN:VEVENT
 SUMMARY:DM – Die Mauer. Ein Videosampler · Zeughauskino
 DTSTART:20270214T170000Z
 DTEND:20270214T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ef7ecf30a5aa939ca1b2@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -3750,7 +3965,7 @@ BEGIN:VEVENT
 SUMMARY:La zerda et Les chants de l'oubli · Zeughauskino
 DTSTART:20270215T180000Z
 DTEND:20270215T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9b9aa8cb35c1621c16ec@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nDZ 1952\nOmU\nInfo: https:
@@ -3763,7 +3978,7 @@ BEGIN:VEVENT
 SUMMARY:Rìzi · Zeughauskino
 DTSTART:20270216T180000Z
 DTEND:20270216T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ff27f6f8992b13c213a4@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Alone Together\nTW 2020\nOmU\nInfo: https://www.dhm.de
@@ -3776,7 +3991,7 @@ BEGIN:VEVENT
 SUMMARY:Trick nach Schule und Feierabend · Zeughauskino
 DTSTART:20270219T180000Z
 DTEND:20270219T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e6a3fed2ab33afba1c4e@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: FilmDokument\nKurzfilmprogramm\nInfo: https://www.dhm.
@@ -3790,7 +4005,7 @@ BEGIN:VEVENT
 SUMMARY:La bataille d’Alger · Zeughauskino
 DTSTART:20270220T170000Z
 DTEND:20270220T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:eddf697d5ab864de3b25@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nDZ 1965\nOmeU\nInfo: https
@@ -3803,7 +4018,7 @@ BEGIN:VEVENT
 SUMMARY:La bataille d'Alger\, un film dans l'histoire · Zeughauskino
 DTSTART:20270220T193000Z
 DTEND:20270220T213000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d42fb146b3c24088c4c2@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nFR/CH/DZ/QA 2017\nOmeU\nIn
@@ -3816,7 +4031,7 @@ BEGIN:VEVENT
 SUMMARY:Exterminate All the Brutes · Zeughauskino
 DTSTART:20270221T150000Z
 DTEND:20270221T170000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d989718f2f40ccb1bb0d@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nFR/USA 2021\nOF\nInfo: htt
@@ -3829,7 +4044,7 @@ BEGIN:VEVENT
 SUMMARY:Idi i smotri · Zeughauskino
 DTSTART:20270222T180000Z
 DTEND:20270222T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:df43a4998e9b4d119afb@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nSU 1985\nOmU\nInfo: https:
@@ -3842,7 +4057,7 @@ BEGIN:VEVENT
 SUMMARY:Kongo-Express · Zeughauskino
 DTSTART:20270223T180000Z
 DTEND:20270223T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:3e375e18a131500df305@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nD 1939\nInfo: https://www.
@@ -3855,12 +4070,12 @@ BEGIN:VEVENT
 SUMMARY:Inmitten von Deutschland · Zeughauskino
 DTSTART:20270226T180000Z
 DTEND:20270226T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:a1340d257001fd03c58c@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
- h Hübner\nEröffnung der Werkschau mit Gästen\; BRD 1982\; 77 Min.\; DCP
- \nInfo: https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14998/
+ h Hübner\nEröffnung der Werkschau mit Gästen\; 77 Min.\, DCP\nInfo: htt
+ ps://www.dhm.de/zeughauskino/vorfuehrung/default-title-14998/
 LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
  \, 10117 Berlin
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14998/
@@ -3869,7 +4084,7 @@ BEGIN:VEVENT
 SUMMARY:Vincent van Gogh – Der Weg nach Courrières · Zeughauskino
 DTSTART:20270227T163000Z
 DTEND:20270227T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:296d86c1b695b3e090b8@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -3883,7 +4098,7 @@ BEGIN:VEVENT
 SUMMARY:Thomas Harlan – Wandersplitter · Zeughauskino
 DTSTART:20270227T190000Z
 DTEND:20270227T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ae952ac68fcdfb55bca2@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -3897,7 +4112,7 @@ BEGIN:VEVENT
 SUMMARY:The Halfmoon Files · Zeughauskino
 DTSTART:20270228T140000Z
 DTEND:20270228T160000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:5c46e545dce5af1e4877@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nD 2007\nOmU\nInfo: https:/
@@ -3910,7 +4125,7 @@ BEGIN:VEVENT
 SUMMARY:Die Champions · Zeughauskino
 DTSTART:20270228T170000Z
 DTEND:20270228T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:e75ee4c5a51b4c1f5b65@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -3924,7 +4139,7 @@ BEGIN:VEVENT
 SUMMARY:A byahme mladi · Zeughauskino
 DTSTART:20270301T180000Z
 DTEND:20270301T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:751866f785c841d2729c@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nBG 1961\nOmeU\nInfo: https
@@ -3937,7 +4152,7 @@ BEGIN:VEVENT
 SUMMARY:Transmitting · Zeughauskino
 DTSTART:20270302T180000Z
 DTEND:20270302T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:cdf5b8464359bf713759@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -3948,15 +4163,14 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15006/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Weißt du eigentlich\, wie lieb ich dich hab? – Blauvogels Nest 
- · Kino Krokodil
+SUMMARY:Spatzenkino – Frühlingsgefühle · Kino Krokodil
 DTSTART:20270303T090000Z
 DTEND:20270303T110000Z
-DTSTAMP:20261213T190501Z
-UID:ce0c92e2c4be36dde1e1@kinokalender
+DTSTAMP:20261213T191215Z
+UID:e7243f54f83200cb474a@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Series: Spatzenkino – Frühlingsgefühle\nnur mit Voranmeldu
- ng\nInfo: https://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/
+DESCRIPTION:Nur mit Voranmeldung! reservierung@spatzenkino.de\nInfo: https
+ ://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/
 END:VEVENT
@@ -3964,7 +4178,7 @@ BEGIN:VEVENT
 SUMMARY:Anna Zeit Land · Zeughauskino
 DTSTART:20270305T163000Z
 DTEND:20270305T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:4c27d567efe6016b5362@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Wiederentdeckt\nD 1994\nInfo: https://www.dhm.de/zeugh
@@ -3978,7 +4192,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Zeughauski
  no
 DTSTART:20270305T190000Z
 DTEND:20270305T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:de8afca7d901b294c559@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2026\nInfo: https://www.dhm.de/zeugh
@@ -3991,7 +4205,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland · Zeughauskino
 DTSTART:20270306T170000Z
 DTEND:20270306T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f9ca249232e282c65a97@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nIT/PL/D/FR 2026\nInfo: https://www.dhm
@@ -4004,7 +4218,7 @@ BEGIN:VEVENT
 SUMMARY:Das Alte und das Neue · Zeughauskino
 DTSTART:20270306T190000Z
 DTEND:20270306T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:2206d0ef0af523b1f7c6@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -4019,7 +4233,7 @@ SUMMARY:Dokumentarisch Arbeiten: Herz Frank & Johan van der Keuken · Zeug
  hauskino
 DTSTART:20270307T143000Z
 DTEND:20270307T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:630260e953ce333e543f@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -4035,7 +4249,7 @@ BEGIN:VEVENT
 SUMMARY:Silent Friend · Zeughauskino
 DTSTART:20270307T170000Z
 DTEND:20270307T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:7033422bf3e9260ad2e6@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/HU/FR 2025\nInfo: https://www.dhm.de
@@ -4048,7 +4262,7 @@ BEGIN:VEVENT
 SUMMARY:Anna Zeit Land · Zeughauskino
 DTSTART:20270308T180000Z
 DTEND:20270308T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:f10d41cd801d89f35844@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Wiederentdeckt\nD 1994\nInfo: https://www.dhm.de/zeugh
@@ -4061,7 +4275,7 @@ BEGIN:VEVENT
 SUMMARY:Chronos – Fluss der Zeit · Zeughauskino
 DTSTART:20270309T180000Z
 DTEND:20270309T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:8d6b3f3dd420e774867b@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2026\nInfo: https://www.dhm.de/zeugh
@@ -4074,7 +4288,7 @@ BEGIN:VEVENT
 SUMMARY:Über die Gleichbehandlung von Nebensachen · Zeughauskino
 DTSTART:20270312T180000Z
 DTEND:20270312T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:b7ab7f330885aea7d63d@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -4088,7 +4302,7 @@ BEGIN:VEVENT
 SUMMARY:Rose · Zeughauskino
 DTSTART:20270313T170000Z
 DTEND:20270313T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ecd225e95a059212c562@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/AT 2026\nInfo: https://www.dhm.de/ze
@@ -4101,7 +4315,7 @@ BEGIN:VEVENT
 SUMMARY:Holofiction · Zeughauskino
 DTSTART:20270313T190000Z
 DTEND:20270313T210000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:ec04b0664efac322269e@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/AT 2025\nInfo: https://www.dhm.de/ze
@@ -4114,7 +4328,7 @@ BEGIN:VEVENT
 SUMMARY:Nachlass · Zeughauskino
 DTSTART:20270314T143000Z
 DTEND:20270314T163000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:c9802874362ae00998f3@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -4128,7 +4342,7 @@ BEGIN:VEVENT
 SUMMARY:Stolz und Eigensinn · Zeughauskino
 DTSTART:20270314T170000Z
 DTEND:20270314T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:d13d978a1c5e6751ccb7@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2025\nInfo: https://www.dhm.de/zeugh
@@ -4141,7 +4355,7 @@ BEGIN:VEVENT
 SUMMARY:The Education of Jane Cumming · Zeughauskino
 DTSTART:20270315T180000Z
 DTEND:20270315T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:df8c3f7205af97611b09@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/CH/GB 2026\nOmU\nInfo: https://www.d
@@ -4155,7 +4369,7 @@ SUMMARY:Lebens-Geschichte des Bergarbeiters Alphons S. (Teile 1\, 5 und 8)
   · Zeughauskino
 DTSTART:20270316T180000Z
 DTEND:20270316T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:1a770b7175e907b76995@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
@@ -4169,7 +4383,7 @@ BEGIN:VEVENT
 SUMMARY:Ingeborg Bachmann – Jemand\, der einmal ich war · Zeughauskino
 DTSTART:20270319T163000Z
 DTEND:20270319T183000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:b768d6527fe5c26b1ea5@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/AT 2026\nInfo: https://www.dhm.de/ze
@@ -4179,11 +4393,24 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15056/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Etwas ganz Besonderes · Zeughauskino
+DTSTART:20270320T190000Z
+DTEND:20270320T210000Z
+DTSTAMP:20261213T191215Z
+UID:549da266be1a98108259@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Series: moving history\n2026 D\nInfo: https://www.dhm.de/zeugh
+ auskino/vorfuehrung/default-title-15078/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15078/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Nachspiel · Zeughauskino
-DTSTART:20270319T190000Z
-DTEND:20270319T210000Z
-DTSTAMP:20261213T190501Z
-UID:68890374bfa4518b7a40@kinokalender
+DTSTART:20270320T190000Z
+DTEND:20270320T210000Z
+DTSTAMP:20261213T191215Z
+UID:90db92252e2bf0288630@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
  h Hübner\nD 2019\nSchweinebucht (EmscherSkizze Nr. 38)\nInfo: https://www
@@ -4194,10 +4421,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15018/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vom Ende eines Zeitalters · Zeughauskino
-DTSTART:20270320T180000Z
-DTEND:20270320T200000Z
-DTSTAMP:20261213T190501Z
-UID:1f03cac9d182b7397efd@kinokalender
+DTSTART:20270321T150000Z
+DTEND:20270321T170000Z
+DTSTAMP:20261213T191215Z
+UID:e884461a446ae0c9daab@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Dokumentarische Positionen: Gabriele Voss und Christop
  h Hübner\nD 2023\nInfo: https://www.dhm.de/zeughauskino/vorfuehrung/defau
@@ -4207,27 +4434,14 @@ LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15020/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Etwas ganz Besonderes · Zeughauskino
-DTSTART:20270320T190000Z
-DTEND:20270320T210000Z
-DTSTAMP:20261213T190501Z
-UID:549da266be1a98108259@kinokalender
-CATEGORIES:Zeughauskino
-DESCRIPTION:Series: moving history\n2026 D\nInfo: https://www.dhm.de/zeugh
- auskino/vorfuehrung/default-title-15078/
-LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
- \, 10117 Berlin
-URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15078/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Erfolglose Künstler · Zeughauskino
-DTSTART:20270321T150000Z
-DTEND:20270321T170000Z
-DTSTAMP:20261213T190501Z
-UID:6321a13fa6f23aebb4f0@kinokalender
+DTSTART:20270321T170000Z
+DTEND:20270321T190000Z
+DTSTAMP:20261213T191215Z
+UID:bdbe210a16a38004860a@kinokalender
 CATEGORIES:Zeughauskino
-DESCRIPTION:BRD 1996\nInfo: https://www.dhm.de/zeughauskino/vorfuehrung/er
- folglose-kuenstler-15033/
+DESCRIPTION:Series: Berlin.Dokument\nBRD 1996\nInfo: https://www.dhm.de/ze
+ ughauskino/vorfuehrung/erfolglose-kuenstler-15033/
 LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
  \, 10117 Berlin
 URL:https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15033
@@ -4235,10 +4449,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15033
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Wilma will mehr · Zeughauskino
-DTSTART:20270321T170000Z
-DTEND:20270321T190000Z
-DTSTAMP:20261213T190501Z
-UID:40c132b84afe75e47593@kinokalender
+DTSTART:20270322T180000Z
+DTEND:20270322T200000Z
+DTSTAMP:20261213T191215Z
+UID:a326bfb659e6a8613147@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2025\nInfo: https://www.dhm.de/zeugh
  auskino/vorfuehrung/default-title-15062/
@@ -4249,10 +4463,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Weltkarriere einer Lüge. Die Protokolle der Weisen von Zion · Ze
  ughauskino
-DTSTART:20270322T180000Z
-DTEND:20270322T200000Z
-DTSTAMP:20261213T190501Z
-UID:87093d1c602919b7976d@kinokalender
+DTSTART:20270323T180000Z
+DTEND:20270323T200000Z
+DTSTAMP:20261213T191215Z
+UID:995b3afaa927caa8a574@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2025\nInfo: https://www.dhm.de/zeugh
  auskino/vorfuehrung/default-title-15066/
@@ -4262,10 +4476,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15066/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Erfolglose Künstler · Zeughauskino
-DTSTART:20270323T180000Z
-DTEND:20270323T200000Z
-DTSTAMP:20261213T190501Z
-UID:6d7a23a02595920c8e1f@kinokalender
+DTSTART:20270326T170000Z
+DTEND:20270326T190000Z
+DTSTAMP:20261213T191215Z
+UID:3558bcab58f1e3c71a08@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nBRD 1996\nInfo: https://www.dhm.de/ze
  ughauskino/vorfuehrung/erfolglose-kuenstler-15042/
@@ -4276,10 +4490,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15042
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Vaterland · Zeughauskino
-DTSTART:20270326T170000Z
-DTEND:20270326T190000Z
-DTSTAMP:20261213T190501Z
-UID:20b9eddb1a37b95b1a2e@kinokalender
+DTSTART:20270326T190000Z
+DTEND:20270326T210000Z
+DTSTAMP:20261213T191215Z
+UID:99e54cf2213127d07d43@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nIT/PL/D/FR 2026\nInfo: https://www.dhm
  .de/zeughauskino/vorfuehrung/vaterland-15036/
@@ -4289,10 +4503,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/vaterland-15036/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heimsuchung – Eine Jahrhundertgeschichte · Zeughauskino
-DTSTART:20270326T190000Z
-DTEND:20270326T210000Z
-DTSTAMP:20261213T190501Z
-UID:b7779d89d4b66f046fdc@kinokalender
+DTSTART:20270327T163000Z
+DTEND:20270327T183000Z
+DTSTAMP:20261213T191215Z
+UID:d254b0fd414960c335dd@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/F 2026\nInfo: https://www.dhm.de/zeu
  ghauskino/vorfuehrung/default-title-15068/
@@ -4302,10 +4516,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15068/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Born to Fake · Zeughauskino
-DTSTART:20270327T163000Z
-DTEND:20270327T183000Z
-DTSTAMP:20261213T190501Z
-UID:117c84d49bac61cc1efb@kinokalender
+DTSTART:20270327T190000Z
+DTEND:20270327T210000Z
+DTSTAMP:20261213T191215Z
+UID:e0e0dfb2513ffa378234@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\n2025 D\nInfo: https://www.dhm.de/zeugh
  auskino/vorfuehrung/default-title-15074/
@@ -4315,10 +4529,10 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15074/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Etwas ganz Besonderes · Zeughauskino
-DTSTART:20270327T190000Z
-DTEND:20270327T210000Z
-DTSTAMP:20261213T190501Z
-UID:ce1bc1035305350f9909@kinokalender
+DTSTART:20270328T153000Z
+DTEND:20270328T173000Z
+DTSTAMP:20261213T191215Z
+UID:ddd65d2ebab32b493d35@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\n2026 D\nInfo: https://www.dhm.de/zeugh
  auskino/vorfuehrung/default-title-15078/
@@ -4330,7 +4544,7 @@ BEGIN:VEVENT
 SUMMARY:Karla · Zeughauskino
 DTSTART:20270328T153000Z
 DTEND:20270328T173000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:36de7e0c846765811d89@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD 2025\nInfo: https://www.dhm.de/zeugh
@@ -4343,7 +4557,7 @@ BEGIN:VEVENT
 SUMMARY:Ingeborg Bachmann – Jemand\, der einmal ich war · Zeughauskino
 DTSTART:20270328T180000Z
 DTEND:20270328T200000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:9fcc50e85c197a9c391b@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/AT 2026\nInfo: https://www.dhm.de/ze
@@ -4354,10 +4568,23 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/ingeborg-bachmann-jemand-d
  er-einmal-ich-war-15060/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Karla · Zeughauskino
+DTSTART:20270328T180000Z
+DTEND:20270328T200000Z
+DTSTAMP:20261213T191215Z
+UID:e160e0d28b384351c117@kinokalender
+CATEGORIES:Zeughauskino
+DESCRIPTION:Series: moving history\nD 2025\nInfo: https://www.dhm.de/zeugh
+ auskino/vorfuehrung/default-title-15080/
+LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
+ \, 10117 Berlin
+URL:https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15080/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Heimsuchung – Eine Jahrhundertgeschichte · Zeughauskino
 DTSTART:20270329T133000Z
 DTEND:20270329T153000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:42eb168d83b882b41cb5@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/F 2026\nInfo: https://www.dhm.de/zeu
@@ -4368,22 +4595,24 @@ URL:https://www.dhm.de/zeughauskino/vorfuehrung/heimsuchung-eine-jahrhunde
  rtgeschichte-15070/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ingeborg Bachmann – (Termin) · Zeughauskino
+SUMMARY:Ingeborg Bachmann – Jemand\, der einmal ich war · Zeughauskino
 DTSTART:20270329T133000Z
 DTEND:20270329T153000Z
-DTSTAMP:20261213T190501Z
-UID:cd3126b92c72f5d823e2@kinokalender
+DTSTAMP:20261213T191215Z
+UID:361f824dad86468b3074@kinokalender
 CATEGORIES:Zeughauskino
-DESCRIPTION:Info: https://www.dhm.de/zeughauskino/spielplan/
+DESCRIPTION:Series: moving history\nD/AT 2026\nInfo: https://www.dhm.de/ze
+ ughauskino/vorfuehrung/ingeborg-bachmann-jemand-der-einmal-ich-war-15060/
 LOCATION:Zeughauskino\, Deutsches Historisches Museum\, Unter den Linden 2
  \, 10117 Berlin
-URL:https://www.dhm.de/zeughauskino/spielplan/
+URL:https://www.dhm.de/zeughauskino/vorfuehrung/ingeborg-bachmann-jemand-d
+ er-einmal-ich-war-15060/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Rose · Zeughauskino
 DTSTART:20270329T160000Z
 DTEND:20270329T180000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:361422f464ab4adfb483@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nD/AT 2026\nInfo: https://www.dhm.de/ze
@@ -4396,7 +4625,7 @@ BEGIN:VEVENT
 SUMMARY:Das Verschwinden des Josef Mengele · Zeughauskino
 DTSTART:20270330T170000Z
 DTEND:20270330T190000Z
-DTSTAMP:20261213T190501Z
+DTSTAMP:20261213T191215Z
 UID:0b537a5830dbd80338cb@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: moving history\nFR/MO/D/MX/USA/GB/LV/SER 2025\nInfo: h
