@@ -1,0 +1,12 @@
+name: KM28
+url: https://www.km28.de/
+address: Karl-Marx-Str. 28, 12043 Berlin
+color: "#ca8a04"
+expand: '[aria-expanded="false"]'   # open the folded concert details
+hints: >
+  Concert venue. At the top: "Doors 20:00 / Start time 20:30 / entry by donation";
+  this applies to every concert unless an entry says otherwise. Use 20:30 as the
+  time and put "Doors 20:00 · entry by donation" in note. Each concert is a date
+  line like "Dec 18 Friday" (no year) followed by the act(s) as the title; the
+  folded-out text below it holds the line-up and instruments (use it for
+  description). "Back in January!" and newsletter/booking links are not events.

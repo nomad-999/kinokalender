@@ -1,0 +1,18 @@
+name: echtzeitmusik
+url: https://www.echtzeitmusik.de/index.php?page=calendar
+color: "#4d7c78"
+multi_venue: true
+days_ahead: 28           # the page lists almost a year ahead; 4 weeks is plenty
+exclude_venues: [KM28]   # has its own source below
+hints: >
+  A calendar of experimental/improvised music concerts at many venues.
+  Each entry starts with the date as "13. 12. 26" (day. month. two-digit year)
+  and the street address, then weekday and time ("Sunday 20.00"), then the venue
+  name and a free-text block. Use the time next to the weekday as the start time;
+  if the text gives doors/start times ("Doors 19:00, start 20:00"), copy them into
+  note. Title: the act(s) or event name from the first line(s) of the text, e.g.
+  "Hannes Buder & The Italian Brotherhood" or "Hard to Talk! December Edition";
+  put musicians and instruments in description. A line like
+  "** THIS CONCERT HAS BEEN CANCELED **" means cancelled = true.
+  url: an event-specific link in the text if there is one (not the venue's
+  homepage, not Google Maps), otherwise null.

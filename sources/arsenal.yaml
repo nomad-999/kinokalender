@@ -1,1 +1,10 @@
-x
+name: Kino Arsenal
+url: https://www.arsenal-berlin.de/en/calendar/
+address: Plantagenstr. 30, 13347 Berlin
+color: "#c2410c"
+load_more: Load more results
+hints: >
+  Each card shows date+time like "Sun 13.12. 17:30", the film series above the title,
+  director/country/year, an optional note (guests, introductions), and
+  "format version runtime" like "35 mm Original version with German subtitles 106 min."
+  Use the runtime as duration_minutes. Ticket links go to kinotickets.express.

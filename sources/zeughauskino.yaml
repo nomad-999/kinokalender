@@ -1,0 +1,10 @@
+name: Zeughauskino
+url: https://www.dhm.de/zeughauskino/spielplan/
+address: Deutsches Historisches Museum, Unter den Linden 2, 10117 Berlin
+color: "#0284c7"
+load_more: mehr anzeigen
+hints: >
+  The date (weekday, day, month name in German) is printed only on the FIRST
+  screening of each day; following screenings show only a time like "18.30 Uhr"
+  and belong to the most recent date above them. The small label above the
+  title (e.g. "Heim Weh", "Berlin.Dokument") is the film series.

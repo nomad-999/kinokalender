@@ -1,0 +1,23 @@
+# TEMPLATE for a new source. Files starting with "_" are ignored.
+#
+# To add a venue: copy this file to sources/<short-name>.yaml (lowercase, e.g.
+# babylon.yaml), fill it in, and delete the lines you don't need.
+# The file name becomes the id. To pause a source, rename it to start with "_".
+
+name: Babylon                               # shown on the page and in calendars
+url: https://babylonberlin.eu/programm      # page with the programme (or a list of pages)
+address: Rosa-Luxemburg-Str. 30, 10178 Berlin
+color: "#0f766e"                            # optional; picked automatically if left out
+
+# --- only if needed ---------------------------------------------------------
+# load_more: Mehr laden          # text of a "load more" button to click until gone
+# max_clicks: 20                 # safety limit for load_more
+# expand: '[aria-expanded="false"]'   # fold-out sections to open before reading
+# days_ahead: 28                 # ignore events further ahead (long pages = cost)
+# multi_venue: true              # the page lists events at many different venues
+# exclude_venues: [KM28]         # (multi_venue) venues that have their own source
+
+# Anything odd about the page, in plain words. This is the main tool for fixing
+# wrong results: missing years, series names in titles, closure notices, etc.
+hints: >
+  Screenings are grouped under date headings like "Mo 14.12.".

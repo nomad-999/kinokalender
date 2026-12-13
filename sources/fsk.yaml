@@ -1,0 +1,7 @@
+name: fsk Kino
+url: https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/
+address: Segitzdamm 2, 10969 Berlin
+color: "#7c3aed"
+hints: >
+  Grouped by day headings like "So., 13. 12."; each line is "Title time".
+  A suffix like "– mit Gast" means a guest attends.

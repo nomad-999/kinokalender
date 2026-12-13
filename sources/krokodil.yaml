@@ -1,0 +1,8 @@
+name: Kino Krokodil
+url: https://kino-krokodil.de/programm/
+address: Greifenhagener Str. 32, 10437 Berlin
+color: "#15803d"
+hints: >
+  Table rows: date "So. 13.12.", time "14:30 Uhr", title (", OmdU" = original with
+  German subtitles; text after "–" is an extra such as a guest or introduction),
+  director. "Betriebsferien" rows mean the cinema is closed: skip them.

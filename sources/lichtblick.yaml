@@ -1,0 +1,10 @@
+name: Lichtblick-Kino
+url: https://lichtblick-kino.org/programm/
+address: Kastanienallee 77, 10435 Berlin
+color: "#be185d"
+hints: >
+  The top of the page lists current films WITHOUT dates – ignore that overview.
+  Use only the day-by-day schedule (headings like "So 13.12." followed by
+  "time series title (version) note Tickets" lines). "keine Vorstellung" means
+  no screenings that day. A time of "24:00" means midnight at the START of the
+  FOLLOWING day (so "Sa 19.12. 24:00" is 20 Dec 00:00).
