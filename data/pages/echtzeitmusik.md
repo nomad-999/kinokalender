@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[techeitzmusik](https://www.echtzeitmusik.de/index.php)
+[zeittechmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@
 | | | | | | | | | |
 | | 20. | 12. | 26 | | | near Janowitzbrücke, Berlin Mitte | | |
 | | | | | | --- | --- | | Sunday | 15.15 | | | | | | |
-| 90 Mil | | | | | | Berlintune + Stray Signals present l o n g w a v e #2 a long form ambient event for the winter solstice breath into the shortest day ~ tune into winter waves featuring Durand + Kerr Werner Durand - invented wind instruments, delays Dylan Kerr - voice, resonating objects, delays μ ensemble Alfred Brooks – sine waves, radio Aisling Marnane – viola Germán Gabriel García – trumpet, flugelhorn Joseph Summers – bagpipes, hurdy gurdy, string instruments, whistles Organza Ray play "Bridge Call" (live) + "Jupiter Lounge" (DJ Set) Hilary Jeffery - brass, electronics Eleni Poulou - synth, voice Brooks / Hayward / Jeffery Well Tuned Brass + Electronics Alfred Brooks - sine waves, tape machine Robin Hayward - microtonal tuba, tuning vine Hilary Jeffery - trombone, trumpet https://longwave.live https://berlintune.com https://auxxx.blogspot.com | | |
+| 90 Mil | | | | | | Berlintune + Stray Signals present l o n g w a v e #2 a long form ambient event for the winter solstice breath into the shortest day ~ tune into winter waves featuring Durand + Kerr Werner Durand - invented wind instruments, delays Dylan Kerr - voice, resonating objects, delays μ ensemble Alfred Brooks – sine waves, radio Aisling Marnane – viola Germán Gabriel García – trumpet, flugelhorn Joseph Summers – bagpipes, hurdy gurdy, string instruments, whistles Organza Ray Hilary Jeffery - trombone, electronics Eleni Poulou - synth, voice Blues for Zam Alfred Brooks - sine waves, tape machine Robin Hayward - microtonal tuba Hilary Jeffery - trombone Paul Schwingenschlögl - flugel horn https://longwave.live https://berlintune.com https://auxxx.blogspot.com | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 21. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
