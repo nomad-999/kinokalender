@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261213T160000Z
 DTEND:20261213T175900Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:c0c2a03afab8fe7064ad@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261213T181000Z
 DTEND:20261213T193600Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:c6ca21562e72df5e7be1@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
 DTSTART:20261213T194500Z
 DTEND:20261213T211800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:f35e14f3e21ba029ec50@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261214T161000Z
 DTEND:20261214T173600Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:eb0fe31a7ac380059c8f@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -68,7 +68,7 @@ SUMMARY:DEFA-Stiftung präsentiert | Wiederentdeckt: So viele Träume · K
  ino Krokodil
 DTSTART:20261214T180000Z
 DTEND:20261214T192600Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:be37dc5fb5d6d9b14e98@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Series: DEFA-Stiftung präsentiert\nHeiner Carow\, DDR 1986\nd
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
 DTSTART:20261214T200000Z
 DTEND:20261214T213300Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:31429e3ea7ef85e90dbe@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -98,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261215T160000Z
 DTEND:20261215T172600Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:3dfba43cfae21db07aaa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -112,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
 DTSTART:20261215T174500Z
 DTEND:20261215T191800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:2e84f5a0467f6209765a@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -127,7 +127,7 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261215T193000Z
 DTEND:20261215T204200Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:b768b938227f5db5fc13@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nz
@@ -143,7 +143,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
 DTSTART:20261216T170000Z
 DTEND:20261216T183300Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:c409e2f51624227dfa78@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -158,7 +158,7 @@ SUMMARY:Ein weites Feld oder Wer einmal hat vom Zelluloid geleckt… · Ki
  no Krokodil
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:5bd10c73c703be0c69d6@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Öffentliche Kinobetriebsfeier zur Thomasnacht - Wir feiern da
@@ -176,7 +176,7 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261217T160000Z
 DTEND:20261217T171200Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:6d6f05225a31e6e832d5@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261217T173000Z
 DTEND:20261217T192900Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:6ba6102c88638103b81e@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261217T194500Z
 DTEND:20261217T211800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:642f7ee983c4b17f329d@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -220,7 +220,7 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261218T160000Z
 DTEND:20261218T171200Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:19ff38dd28a0b7495168@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
@@ -235,7 +235,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261218T173000Z
 DTEND:20261218T192900Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:4dc105388a74b0c2a1e5@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
@@ -249,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261218T194500Z
 DTEND:20261218T211800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:d8caedef9e7f50edd0c7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261219T133000Z
 DTEND:20261219T155100Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:977959af874ea83b6daa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Russland\, 2022: Firmenchef Gleb gerät unter Druck\, ein Kont
@@ -280,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261219T160000Z
 DTEND:20261219T175900Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:a15bb534a8e22fa3b4db@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -294,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261219T181000Z
 DTEND:20261219T193600Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:ccb04a31a4711810a1f9@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -308,7 +308,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261219T194500Z
 DTEND:20261219T211800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:fa61fa3b1cd0b0258acc@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -322,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261220T134500Z
 DTEND:20261220T151800Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:ff9412761157ccb135c2@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -336,7 +336,7 @@ BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261220T153000Z
 DTEND:20261220T175100Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:4ac7013cbf235315cd80@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Andrey Zvyagintsev\, Frankreich / Deutschland / Lettland 2026
@@ -351,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261220T180000Z
 DTEND:20261220T195900Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:c214ca3d8d23bb509ad3@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\nDeutsche Origin
@@ -365,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura (Eine letzte Runde) · Kino Krokodil
 DTSTART:20261220T201500Z
 DTEND:20261220T215300Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:9ca6000a56bbb07990f7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Francesco Sossai\, Italien / Deutschland 2025\nOmdU\nInfo: htt
@@ -379,7 +379,7 @@ BEGIN:VEVENT
 SUMMARY:Spatzenkino – Winterzauber · Kino Krokodil
 DTSTART:20270113T090000Z
 DTEND:20270113T110000Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:b373f9d9282dec446bf8@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Zugvögel (D 1997\, 7 Min.)\; Lolek und Bolek als Tierpfleger 
@@ -393,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Spatzenkino – Schneevergnügen · Kino Krokodil
 DTSTART:20270210T090000Z
 DTEND:20270210T110000Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:1846c648d07665bcf88e@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ringelgasse 19 – Als Svenja einen Schneemann wollte (D 2012
@@ -408,7 +408,7 @@ BEGIN:VEVENT
 SUMMARY:Spatzenkino – Frühlingsgefühle · Kino Krokodil
 DTSTART:20270303T090000Z
 DTEND:20270303T110000Z
-DTSTAMP:20261213T182202Z
+DTSTAMP:20261213T182439Z
 UID:e7243f54f83200cb474a@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Weißt du eigentlich\, wie lieb ich dich hab? – Blauvogels N
