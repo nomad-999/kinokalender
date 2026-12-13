@@ -33,21 +33,45 @@ def save_json(path: Path, data) -> None:
 
 def merge(stored: list[dict], fresh_by_source: dict[str, list[dict]], now: datetime,
           keep_days: int = 60) -> list[dict]:
+    """Combine saved events with this run's results.
+
+    For every source read successfully this run, its fresh results replace ALL of
+    its saved events from today on, including screenings earlier today. (Before,
+    only events that hadn't ended yet were replaced, so leftovers from a broken
+    run earlier the same day survived.) Earlier days are kept as history.
+    """
     cutoff = now - timedelta(days=keep_days)
+    today = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    seen = now.isoformat(timespec="minutes")
     out: dict[str, dict] = {}
     for ev in stored:
         start = datetime.fromisoformat(ev["start"])
         if start < cutoff:
             continue
-        fresh = fresh_by_source.get(ev["source"])
-        if fresh is not None and datetime.fromisoformat(ev["end"]) > now:
-            continue  # upcoming: replaced by the fresh scrape
+        if ev["source"] in fresh_by_source and start >= today:
+            continue  # replaced by this run's results
         out[ev["uid"]] = ev
     for events in fresh_by_source.values():
         for ev in events:
             if datetime.fromisoformat(ev["start"]) >= cutoff:
-                out[ev["uid"]] = ev
-    return sorted(out.values(), key=lambda e: (e["start"], e["source"], e["title"]))
+                out[ev["uid"]] = dict(ev, seen=seen)
+    events = drop_stale_history(list(out.values()))
+    return sorted(events, key=lambda e: (e["start"], e["source"], e["title"]))
+
+
+def drop_stale_history(events: list[dict]) -> list[dict]:
+    """Past events: if one source has several events at the same time and venue
+    that were last seen in DIFFERENT runs, only the most recently seen ones are
+    real; the older ones are leftovers of an earlier, worse reading. (Several
+    events seen in the same run are kept: cinemas often have two screens.)"""
+    groups: dict[tuple, list[dict]] = {}
+    for ev in events:
+        groups.setdefault((ev["source"], ev["start"], (ev.get("venue") or "").lower()), []).append(ev)
+    out = []
+    for group in groups.values():
+        latest = max(e.get("seen", "") for e in group)
+        out += [e for e in group if e.get("seen", "") == latest]
+    return out
 
 
 def looks_broken(source_id: str, fresh: list[dict], stored: list[dict], now: datetime) -> bool:

@@ -74,6 +74,7 @@ Rules:
 - Events marked as cancelled: still include them, with cancelled = true.
 - Copy times exactly as printed, converted to HH:MM ("18.30 Uhr" -> "18:30"; keep "24:00").
 - Keep titles in their original language; don't translate or embellish anything.
+- If an entry has no visible title, skip it. Never write placeholders like "Unknown".
 - Leave out fields the page doesn't state (don't write them as null): answers must stay short.
   Never invent links.
 """
@@ -134,11 +135,16 @@ def _clean(s) -> str | None:
     return s or None
 
 
+PLACEHOLDER_TITLE = re.compile(
+    r"^(unknown|untitled|unbekannt\w*|ohne titel|kein titel|no title|n/?a|title|titel)"
+    r"( (film|titel|title|event|veranstaltung))?$", re.I)
+
+
 def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
               default_minutes: int) -> dict | None:
     title = _clean(raw.get("title"))
-    if not title:
-        return None
+    if not title or PLACEHOLDER_TITLE.match(title.strip(" .")):
+        return None  # the model couldn't see a title; a made-up one is worse than none
     try:
         d = date.fromisoformat(str(raw.get("date"))[:10])
     except ValueError:
@@ -247,8 +253,9 @@ class Extractor:
             + (f"Only include events up to {(today + timedelta(days=int(source['days_ahead']))).isoformat()}; "
                "skip everything later.\n" if source.get("days_ahead") else "")
             + (f"Notes about this page: {source['hints'].strip()}\n" if source.get("hints") else "")
-            + ("(This is one part of a longer page; parts overlap slightly. An event cut off at the "
-               "very start or end may be skipped: it is in the neighbouring part.)\n" if partial else "")
+            + ("(This is one part of a longer page; parts overlap. Skip any entries that come BEFORE "
+               "the first date shown in this part: their date is not visible here and they are read "
+               "in the previous part. Also skip an entry cut off at the very end.)\n" if partial else "")
             + f"\n<page>\n{chunk}\n</page>"
         )
 
@@ -270,11 +277,23 @@ class Extractor:
 
     def extract(self, text: str, source: dict, page_url: str, today: date,
                 tz: ZoneInfo, default_minutes: int) -> list[dict]:
+        from .dedupe import similar_titles
         events: dict[str, dict] = {}
         chunks = chunk_text(text, max_chars=CHUNK_CHARS)
         for chunk in chunks:
             for raw in self._extract_piece(chunk, source, page_url, today, len(chunks) > 1):
                 ev = normalize(raw, source, page_url, today, tz, default_minutes)
-                if ev:
-                    events.setdefault(ev["uid"], ev)
+                if not ev or ev["uid"] in events:
+                    continue
+                # The same entry read twice in overlapping parts, worded slightly
+                # differently: keep the more detailed title.
+                twin = next((e for e in events.values() if e["start"] == ev["start"]
+                             and (e.get("venue") or "") == (ev.get("venue") or "")
+                             and similar_titles(e["title"], ev["title"])), None)
+                if twin:
+                    if len(ev["title"]) > len(twin["title"]):
+                        del events[twin["uid"]]
+                        events[ev["uid"]] = {**ev, **{k: v for k, v in twin.items() if v and not ev.get(k)}}
+                    continue
+                events[ev["uid"]] = ev
         return sorted(events.values(), key=lambda e: e["start"])

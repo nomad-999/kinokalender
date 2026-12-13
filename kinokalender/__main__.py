@@ -10,12 +10,15 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import config as configmod
+from . import report
 from .dedupe import merge_duplicates
 from .ics import build_calendar
 from .store import load_json, looks_broken, merge, save_json
 from .textify import html_to_text
 
 ROOT = Path(__file__).resolve().parent.parent
+# Bump when the way pages are read changes: every page is then read fresh once.
+EXTRACT_VERSION = "3"
 log = logging.getLogger("kinokalender")
 
 
@@ -54,6 +57,7 @@ def main(argv=None) -> int:
     cache = load_json(cache_path, {})
     fresh_by_source: dict[str, list[dict]] = {}
     failures = []
+    run_status: dict[str, str] = {}
 
     if not args.build_only:
         from .extract import Extractor
@@ -90,22 +94,25 @@ def main(argv=None) -> int:
                         "\n\n".join(f"<!-- {u} -->\n{t}" for u, t in texts), encoding="utf-8")
 
                     digest = hashlib.sha256(
-                        (repr(src) + "".join(t for _, t in texts)).encode()).hexdigest()
+                        (EXTRACT_VERSION + repr(src) + "".join(t for _, t in texts)).encode()).hexdigest()
                     cached = cache.get(src["id"])
                     if cached and cached.get("events") and cached.get("hash") == digest and not args.force:
                         log.info("  page unchanged, reusing %d events", len(cached["events"]))
                         events = cached["events"]
+                        run_status[src["id"]] = f"page unchanged, {len(events)} events"
                     else:
                         events = []
                         for url, text in texts:
                             log.info("  %d characters of text -> AI", len(text))
                             events += extractor.extract(text, src, url, today, tz, default_minutes)
+                        run_status[src["id"]] = f"read, {len(events)} events"
                         if events:  # an empty result is retried next run instead of cached
                             cache[src["id"]] = {"hash": digest, "updated": now.isoformat(), "events": events}
                         else:
                             cache.pop(src["id"], None)
                     log.info("  %d events", len(events))
                     if not events:
+                        run_status[src["id"]] = "no events found"
                         log.warning("  NO EVENTS found for %s - see data/pages/%s.md for what the AI read",
                                     src["name"], src["id"])
 
@@ -115,6 +122,7 @@ def main(argv=None) -> int:
                 except Exception as exc:  # one broken source must not stop the others
                     log.error("  FAILED: %s", exc)
                     failures.append(src["id"])
+                    run_status[src["id"]] = f"FAILED: {str(exc)[:120]}"
         finally:
             if context_cm is not None:
                 context_cm.__exit__(None, None, None)
@@ -124,6 +132,12 @@ def main(argv=None) -> int:
         save_json(cache_path, cache)
 
     write_outputs(stored, config, sources_by_id, args.site, now)
+    if not args.build_only:
+        text = report.build([e for e in stored if e["source"] in sources_by_id], sources_by_id, run_status, now)
+        report.write(text, args.data)
+        for line in text.splitlines():
+            if line.startswith("- "):
+                log.warning("check: %s", line[2:])
     log.info("done: %d events in total%s", len(stored),
              f"; failed: {', '.join(failures)}" if failures else "")
     return 1 if failures and len(failures) == len(sources) else 0

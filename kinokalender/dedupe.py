@@ -42,6 +42,14 @@ def same_venue(a: str | None, b: str | None) -> bool:
     return len(ta & tb) / len(ta | tb) > 0.6
 
 
+def similar_titles(a: str, b: str) -> bool:
+    """'R25 Xmas Special' ~ 'R25 Xmas Special with Kazuhisa Uchihashi'."""
+    ta, tb = _tokens(a), _tokens(b)
+    if not ta or not tb:
+        return False
+    return ta <= tb or tb <= ta or len(ta & tb) / len(ta | tb) > 0.6
+
+
 def venue_of(ev: dict, sources: dict[str, dict]) -> str | None:
     return ev.get("venue") or (sources.get(ev["source"]) or {}).get("name")
 
