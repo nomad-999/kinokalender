@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[zeittechmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,11 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 13. | 12. | 26 | | | Christinenstraße 18–19 · Haus 5, Auf dem Pfefferberg · 10119 Berlin | | |
-| | | | | | --- | --- | | Sunday | 17.00 | | | | | | |
-| Meinblau Projektraum | | | | | | IMPROSITIONS A collective composting happening by Simon Berz, transforming sound and visual notation through new encounters. Finissage & artist talk 17:00 · Artist talk: What is all this for? The final day opens a space for exchange and reflection. Simon Berz and invited artists look back on the encounters, questions and traces that have emerged throughout IMPROSITIONS. The conversation continues into an open-ended finissage. With Simon Berz. Invited guests: Katrin Vogel, Reinhold Gottwald, Gabriel Obergfell and Markus Keibel. Guest confirmations for the new date are pending. IMPROSITIONS @ Meinblau Berlin · www.simonberz.ch | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 13. | 12. | 26 | | | Ackerstraße 169/170 10115 Berlin Mitte | | |
 | | | | | | --- | --- | | Sunday | 17.30 | | | | | | [*web\_asset*](https://ackerstadtpalast.de/) [*place*](https://www.google.com/maps/place/Ackerstra%C3%9Fe+169-170,+10115+Berlin/@52.5297417,13.3940064,17z/data=!3m1!4b1!4m6!3m5!1s0x47a851e58ffc33d9:0x4bf59ec140f1b7f!8m2!3d52.5297385!4d13.3965813!16s%2Fg%2F11c5dyd2v8?entry=ttu) |
 | [Acker Stadt Palast](https://ackerstadtpalast.de/) | | | | | | EMPTY Composition, Video & Light by Matthias Erian https://ackerstadtpalast.de/empty-matthias-erian Doors open: 17:30 / Start 18:00 | | |

@@ -8,87 +8,75 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/Berlin
 BEGIN:VEVENT
-SUMMARY:IMPROSITIONS · Meinblau Projektraum
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
-DTSTAMP:20261213T195118Z
-UID:bac3ddcafc806b13f671@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:A collective composting happening by Simon Berz. Finissage & a
- rtist talk. Invited guests: Katrin Vogel\, Reinhold Gottwald\, Gabriel Obe
- rgfell and Markus Keibel.\nInfo: https://www.echtzeitmusik.de/index.php?pa
- ge=calendar\nvia echtzeitmusik
-LOCATION:Meinblau Projektraum\, Christinenstraße 18–19 · Haus 5\, Auf 
- dem Pfefferberg · 10119 Berlin
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:EMPTY · Acker Stadt Palast
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:c3de3e265f3a43c3bc50@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Composition\, Video & Light by Matthias Erian.\nDoors open 17:
- 30 / Start 18:00\nInfo: https://ackerstadtpalast.de/empty-matthias-erian\n
- via echtzeitmusik
+DESCRIPTION:Composition\, Video & Light by Matthias Erian\nDoors open 17:3
+ 0 / Start 18:00\nInfo: https://ackerstadtpalast.de/empty-matthias-erian\nv
+ ia echtzeitmusik
 LOCATION:Acker Stadt Palast\, Ackerstraße 169/170 10115 Berlin Mitte
 URL:https://ackerstadtpalast.de/empty-matthias-erian
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CANCELLED: Juliana Venter: Release tour of Home Galactic · Melanc
  hthon Church
-DTSTART:20261213T180000Z
-DTEND:20261213T200000Z
-DTSTAMP:20261213T195118Z
-UID:a5a80416df1a445aa0e2@kinokalender
+DTSTART:20261213T173000Z
+DTEND:20261213T193000Z
+DTSTAMP:20261213T202205Z
+UID:7ae08a7ed136911556a6@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:CANCELLED\nSolo vocal. Accompanied by traditional South Africa
- n instruments.\nCancelled. Tickets 15 euro at the door. Doors 18:30.\nInfo
- : https://julianaventer.com/\nvia echtzeitmusik
+DESCRIPTION:CANCELLED\nSolo vocal. Released on Sonic transmissions. Record
+ ed in a water tower in Norway. Accompanied by traditional South African in
+ struments.\nTickets 15 euro at the door. Doors open 18:30\, concert starts
+  19:00\nInfo: https://julianaventer.com/\nvia echtzeitmusik
 LOCATION:Melanchthon Church\, Planufer 84\, 10967 Berlin Kreuzberg
 STATUS:CANCELLED
 URL:https://julianaventer.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Improvised & Experimental No. 306 (sound installation) · Hošek C
+SUMMARY:Improvised & Experimental No. 315 (sound installation) · Hošek C
  ontemporary
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
-DTSTAMP:20261213T195118Z
-UID:037a3a09079730c5f483@kinokalender
+DTSTAMP:20261213T202205Z
+UID:50f9f3f14452042b68ca@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:-Set 1- Heather Green Trio -Set 2- Teppei Higuchi (voice\, awk
- wardness) Eric Guo (keyboard) Han Yu (dance)\nDoors: 19:00\, Start: 19:30.
-  Suggested donation 10 € at the doors\nInfo: https://www.facebook.com/ev
- ents/1754132809218055\nvia echtzeitmusik
-LOCATION:Hošek Contemporary\, Märkisches Ufer 1z\, 10179 Berlin
-URL:https://www.facebook.com/events/1754132809218055
+DESCRIPTION:-Set 1- Hada Benedito (electronics)\, Axel Dörner (trumpet)\,
+  Lorena Izquierdo (action poetry) -Set 2- Pedro Mileu (electronics)\, esil
+  (electronics)\, Tom Varvill (visuals)\nDoors: 19:00\, Start: 19:30. Sugge
+ sted donation 10 € at the doors.\nInfo: https://www.facebook.com/events/
+ 1056165914146855\nvia echtzeitmusik
+LOCATION:Hošek Contemporary\, Motor Ship HEIMATLAND\, Märkisches Ufer 1z
+ \, 10179 Berlin
+URL:https://www.facebook.com/events/1056165914146855
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Andreas Voccia\, Alexander Frangangenheim\, Sascha Henkel\, Tobias
-  Delius\, Christian Lillinger · studioboerne45
+SUMMARY:Andreas Voccia / Alexander Frangangenheim / Sascha Henkel / Tobias
+  Delius / Christian Lillinger · studioboerne45
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:48ee1e4351dda9cfe054@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Andreas Voccia (modular synthesizer)\, Alexander Frangangenhei
  m (double bass)\, Sascha Henkel (guitar)\, Tobias Delius (tenor sax\, clar
- inet)\, Christian Lillinger (drums).\nDonation\nInfo: http://studioboerne4
- 5.de/\nvia echtzeitmusik
+ inet)\, Christian Lillinger (drums)\nDonation\nInfo: https://www.echtzeitm
+ usik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:studioboerne45\, Börnestraße 43/45 13086 Berlin
-URL:http://studioboerne45.de/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hannes Buder & The Italian Brotherhood · Alter Roter Löwe
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:bb6365e0bdfcf76cf612@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Hannes Buder - cello\, Giuseppe Bottiglieri - doublebass\, Sil
- vio Annese - drums. Record Release Tour // Birds (2026\, Not Two Records).
+ vio Annese - drums. Record Release Tour // Birds (2026\, Not Two Records)
  \nDoors 19:30\, Concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
  ect/brotherhood/\nvia echtzeitmusik
 LOCATION:Alter Roter Löwe\, Richardstraße 31\, 12043 Berlin Neukölln
@@ -98,13 +86,13 @@ BEGIN:VEVENT
 SUMMARY:Hard to Talk! December Edition · PAS
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:c36d8f01581827c45bed@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Exhibition / music / performances. joy lee seko\, Rowan Farabi
- \, Toshiyuki Suzuki\, Werner Levant\, mirettte pani smuta.\nDoors 19:00\, 
- start 20:00\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nv
- ia echtzeitmusik
+DESCRIPTION:Exhibition / music / performances with joy lee seko\, Rowan Fa
+ rabi\, Toshiyuki Suzuki\, Werner Levant\, mirettte\, pani smuta\nDoors 19:
+ 00\, start 20:00. Entrance in the courtyard\, Aufgang II\, 1OG\nInfo: http
+ s://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -113,56 +101,58 @@ SUMMARY:CANCELLED: Sonic Tracers and Lucy Zhao: Sonic Borderlines 2026 –
   Listening Series · Lettrétage
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:f81dba15c19167028c5b@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:CANCELLED\nClaudia van Hasselt (mezzo-soprano)\, Bakr Khleifi 
- (oud)\, Mathis Mayr (cello)\, Jeremy Woodruff (baritone sax\, bansuri\, ne
- y)\, Lucy Zhao (pipa).\nCancelled. Doors 19:30\, Concert 20:00. Tickets 10
-  / red. 7 €.\nInfo: http://www.sonicborderlines.org\nvia echtzeitmusik
+DESCRIPTION:CANCELLED\nClaudia van Hasselt (mezzosoprano)\, Bakr Khleifi (
+ oud)\, Mathis Mayr (cello)\, Jeremy Woodruff (bari sax\, bansuri\, ney)\, 
+ Lucy Zhao (pipa)\nDoors 19:30\, Concert 20:00. Tickets 10 / red. 7 €. In
+ fo: www.sonicborderlines.org\nInfo: https://www.echtzeitmusik.de/index.php
+ ?page=calendar\nvia echtzeitmusik
 LOCATION:Lettrétage\, Veteranenstraße 21\, 10119 Berlin Mitte
 STATUS:CANCELLED
-URL:http://www.sonicborderlines.org
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday concert at PAS: Composition from Seijiro Murayama · PAS
 DTSTART:20261214T183000Z
 DTEND:20261214T203000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:dc13e8b0e4b0677220ed@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Seiji Morimoto\, Chris Pitsiokos\, Christian Kesten\, Seijiro 
- Murayama\, Alexander Markvart - voice and instruments.\nDoors 19:30\, musi
- c a bit later\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
- \nvia echtzeitmusik
+ Murayama\, Alexander Markvart (voice and instruments)\nDoors 19:30\, music
+  a bit later. Entrance in the courtyard\, Aufgang II\, 1OG\nInfo: https://
+ www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Experimontag · Madame Claude
+SUMMARY:Experimontag Hannes Buder & The Italian Brotherhood · Madame Clau
+ de
 DTSTART:20261214T190000Z
 DTEND:20261214T210000Z
-DTSTAMP:20261213T195118Z
-UID:99d29ab7d768321424cc@kinokalender
+DTSTAMP:20261213T202205Z
+UID:8a78636d19c99ecba4ae@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Hannes Buder & The Italian Brotherhood (cello\, guitar\, doubl
  e bass\, drums)\; Ombra (double bass\, electronics\, overhead projector\, 
  visuals)\; Kapno & Alexz Grieco (modular synthesizer\, no-input mixing)\; 
- Poko Cox (DJ-Set).\nDoors 19:00. Donation based.\nInfo: https://madameclau
- de.de\nvia echtzeitmusik
+ Poko Cox (DJ-Set)\nDoors 19:00\, start 20:00. Donation based\nInfo: https:
+ //www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Madame Claude\, Lübbener Straße 19 10997 Berlin Kreuzberg
-URL:https://madameclaude.de
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:I AM THREE · Kühlspot Social Club
 DTSTART:20261214T193000Z
 DTEND:20261214T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:0d7a90e6094bd1d89113@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Christian Marien (drums\, cymbals)\, Silke Eberhard (alto saxo
- phone)\, Nikolaus Neuser (trumpet). Mingus-inspired.\nInfo: https://iamthr
- ee.de/\nvia echtzeitmusik
+ phone)\, Nikolaus Neuser (trumpet). Mingus-inspired Berlin trio.\nInfo: ht
+ tps://iamthree.de/\nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://iamthree.de/
@@ -171,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:Maryjazzwoman feat. StarEyes · Heller Kaffees
 DTSTART:20261215T173000Z
 DTEND:20261215T193000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:77e3f78d4efa5661eaa6@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Einlass 18:30\, Beginn 19:30. Eintritt frei\, 10 - 20+ € Spe
@@ -184,12 +174,12 @@ BEGIN:VEVENT
 SUMMARY:AKI TAKASE & RUDI MAHALL feat. BEN LEHMANN · Alter Schwede
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:a28794083c4637129dec@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Aki Takase (piano)\, Rudi Mahall (reeds)\, Ben Lehmann (bass\,
-  tuba).\nDonations sliding scale 10-20 Euro\nInfo: https://alterschwedewed
- ding.de/\nvia echtzeitmusik
+  tuba)\nDonations sliding scale 10-20 Euro\nInfo: https://alterschwedewedd
+ ing.de/\nvia echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
 URL:https://alterschwedewedding.de/
 END:VEVENT
@@ -197,25 +187,27 @@ BEGIN:VEVENT
 SUMMARY:Murayama/Dörner · RCHTN25
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:4551e123ea99a54ffd11@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Seijiro Murayama (voice\, percussion)\, Axel Dörner (trumpet/
- electronics)\, Lucio Capece solo (bass clarinet\, mini speakers).\nDoors 1
- 9:30\, music 20:00 sharp\nInfo: https://richten25.de\nvia echtzeitmusik
+ electronics)\, Lucio Capece Solo (bass clarinet\, mini speakers)\nDoors at
+  19:30\, music at 20:00 sharp\nInfo: https://www.echtzeitmusik.de/index.ph
+ p?page=calendar\nvia echtzeitmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
-URL:https://richten25.de
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Pastiche Ambient Sessions · Pastiche
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:ce1a8a4a246cbb92027e@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Bobbi (keyboard\, samples\, sound design)\, JaMichael Frazier 
- (flute)\, Patrick Lema (percussion). Free-form jam.\nInfo: https://www.ech
- tzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+ (flute)\, Patrick Lema (percussion). Free-form jam for ambient and experim
+ ental music.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\n
+ via echtzeitmusik
 LOCATION:Pastiche\, Weserstraße 46\, 12045 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -223,42 +215,41 @@ BEGIN:VEVENT
 SUMMARY:Eichmann/ Bauer/ Fischerlehner · Kühlspot Social Club
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:9e05ac61957d9ac9d88c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Dietrich Eichmann (piano)\, Matthias Bauer (bass)\, Rudi Fisch
- erlehner (drums).\nInfo: https://www.echtzeitmusik.de/index.php?page=calen
- dar\nvia echtzeitmusik
+ erlehner (drums)\nInfo: https://www.echtzeitmusik.de/index.php?page=calend
+ ar\nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:GAMUT INC listening session · after berlin
+SUMMARY:GAMUT INC listening session: music for air · after berlin
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T195118Z
-UID:8d33aaa42374d0ac0ee8@kinokalender
+DTSTAMP:20261213T202205Z
+UID:c29f6d6bd3bc44e8dcad@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Listening session of gamut inc's new album 'music for air' pla
- yed by KARLRECORDS.\nDoors 19.00\, start 20.00\, free entrance\nInfo: http
- s://www.field-notes.berlin/index%2ephp/kalender/listening-session-gamut-in
- cs-new-album-music-air\nvia echtzeitmusik
+DESCRIPTION:Listening session of gamut inc's new album 'music for air' (KA
+ RLRECORDS)\, played on computer-controlled pipe organ.\nDoors 19:00\, star
+ t 20:00. Free entrance\nInfo: https://www.echtzeitmusik.de/index.php?page=
+ calendar\nvia echtzeitmusik
 LOCATION:after berlin\, Köpenicker Straße 187-188\, 10997 Berlin (backya
  rd left side)
-URL:https://www.field-notes.berlin/index%2ephp/kalender/listening-session-
- gamut-incs-new-album-music-air
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lukas Traxel / Antoine Pierre / Théo Duboule · YSY Bar
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:54d42f61624c637ca0b3@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Lukas Traxel (double bass)\, Antoine Pierre (drums)\, Théo Du
- boule (guitar).\nBy donation\, suggested 10-20€\nInfo: https://www.echtz
- eitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+ boule (guitar)\nBy donation\, suggested 10-20€\nInfo: https://www.echtze
+ itmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:YSY Bar\, Frankfurter Allee 23\, 10247 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -266,56 +257,57 @@ BEGIN:VEVENT
 SUMMARY:SHUFFLE TIME · Alter Schwede
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:0e1503373135474cd69d@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Ida Eickhoff (vocal)\, Peppa Gocht (trumpet/flugelhorn/vocal)
  \, Luca Voigt (alto sax)\, Sebastian Groh (tenor sax)\, Joshua Lochas (pia
- no)\, Lasse Walther (e-bass)\, Andrii Klochai (drums).\nInfo: https://alte
- rschwedewedding.de/\nvia echtzeitmusik
+ no)\, Lasse Walther (e-bass)\, Andrii Klochai (drums)\nInfo: https://www.e
+ chtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
-URL:https://alterschwedewedding.de/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sigrid Sand Angelsen / Beat Keller / Burkhard Beins / Chloë Sobek
   · RCHTN25
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:1dd770de4b431adf358f@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Sigrid Sand Angelsen (cello)\, Beat Keller (feedback electric 
  guitar)\, Burkhard Beins (percussion)\, Chloë Sobek (violone\, electronic
- s).\nDoors 19:30\, music 20:00 sharp\nInfo: https://richten25.de\nvia echt
- zeitmusik
+ s)\nDoors at 19:30\, music at 20:00 sharp\nInfo: https://www.echtzeitmusik
+ .de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
-URL:https://richten25.de
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Experimentik #99 · Experimentik
+SUMMARY:Experimentik #99: 2 x solo · Experimentik
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261213T195118Z
-UID:e46ed0436b6163a02804@kinokalender
+DTSTAMP:20261213T202205Z
+UID:f47b564fa7ebe734db61@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:2 x solo: Judith Hamann (cello and electronics)\, Fyodor Stepa
- nov (electronics).\nDoors 20:00\, suggested donation 8-15 €\nInfo: https
- ://www.experimentik.com/\nvia echtzeitmusik
+DESCRIPTION:Judith Hamann (cello and electronics)\, Fyodor Stepanov (elect
+ ronics)\nDoors 20:00\, concert 20:30. No entry during sets. Suggested dona
+ tion 8-15 €\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
+ \nvia echtzeitmusik
 LOCATION:Experimentik\, tik - Theater im Kino\, Rigaerstraße 77\, 10247 B
  erlin
-URL:https://www.experimentik.com/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SCHLIPPENBACH / WALSDORFF QUARTETT · PANDA platforma
+SUMMARY:Schlippenbach / Walsdorff Quartett · PANDA platforma
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:30d1971dc8e80ba1e86b@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Alexander von Schlippenbach (piano)\, Henrik Walsdorff (alto s
- axophone)\, Antonio Borghini (double bass)\, Jan Leipnitz (drums).\nDoors 
- 20h\, admission 10€\nInfo: https://panda-platforma.berlin\nvia echtzeitm
- usik
+ ax)\, Antonio Borghini (double bass)\, Jan Leipnitz (drums)\nDoors 20:00 /
+  starts 20:30. Admission 10€\nInfo: https://panda-platforma.berlin\nvia 
+ echtzeitmusik
 LOCATION:PANDA platforma\, Knaackstraße 97 (i.d. Kulturbrauerei\, Gebäud
  e 8) 10435 Berlin
 URL:https://panda-platforma.berlin
@@ -324,43 +316,44 @@ BEGIN:VEVENT
 SUMMARY:TOPO presents… FALTUNG · West Germany
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:fbb67c567fb9a269299d@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Olivia Palmer Baker (bassoon)\, Yorgos Dimitriadis (snare)\, C
  hris Heenan (contrabass clarinet)\, Jung-Jae Kim (tenor sax)\, Vincent Laj
  u (cello)\, Adam Pultz Melbye (contrabass)\, Matthias Müller (trombone)\,
   Nils Ostendorf (trumpet)\, Andreas Voccia (modular synthesizer)\, Céline
-  Voccia (synthesizer)\, Antje Vowinckel (soprano sax).\nDoors 20:00\, 2 se
- ts\nInfo: http://www.westgermany.eu/\nvia echtzeitmusik
+  Voccia (synthesizer)\, Antje Vowinckel (soprano sax)\nDoors 20:00 / Conce
+ rt 21:00\, 2 sets\nInfo: https://www.echtzeitmusik.de/index.php?page=calen
+ dar\nvia echtzeitmusik
 LOCATION:West Germany\, Skalitzer Straße 133 10999 Berlin Kreuzberg (top 
  floor\, above Fahimi Bar)
-URL:http://www.westgermany.eu/
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Truck Rurâl · RCHTN25
 DTSTART:20261217T183000Z
 DTEND:20261217T203000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:63d4fa7e6fcdd74189da@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Håvard Skaset\, acoustic guitar\; Ståle Liavik Solberg\, dru
- ms and percussion\; Khabat Abas\, cello solo\nDoors at 19:30\, music at 20
- :00 sharp\nInfo: https://conradsound.bandcamp.com/album/truck-rur-l\nvia e
- chtzeitmusik
-LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
+DESCRIPTION:Håvard Skaset: acoustic guitar\; Ståle Liavik Solberg: drums
+  and percussion\; Khabat Abas: cello solo\nDoors at 19:30 | music at 20:00
+  sharp\nInfo: https://conradsound.bandcamp.com/album/truck-rur-l\nvia echt
+ zeitmusik
+LOCATION:RCHTN25\, Lenaustraße 7\, 12047 Berlin Neukölln
 URL:https://conradsound.bandcamp.com/album/truck-rur-l
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:G-RAY & THE SHENANIGANS · Rotbart
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:445b451bcc2f0afa669c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Gemma Ray (voice\, guitar)\, Mike Majkowski (bass)\, Steve Hea
- ther (drums).\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
- \nvia echtzeitmusik
+ ther (drums)\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\n
+ via echtzeitmusik
 LOCATION:Rotbart\, Böhmische Straße 43\, 12055 Berlin Neukölln
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -368,11 +361,11 @@ BEGIN:VEVENT
 SUMMARY:Hannes Buder & The Italian Brotherhood · Oblomov
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:84b3be59125fc291fa63@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Hannes Buder (cello)\, Giuseppe Bottiglieri (doublebass)\, Sil
- vio Annese (drums). Record Release Tour // Birds (2026\, Not Two Records).
+ vio Annese (drums). Record Release Tour // Birds (2026\, Not Two Records)
  \nDoors 19:30\, Concert 20:00\nInfo: https://hannesbuder.de/index.php/proj
  ect/brotherhood/\nvia echtzeitmusik
 LOCATION:Oblomov\, Lenaustraße 7\, 12047 Berlin Neukölln
@@ -382,12 +375,12 @@ BEGIN:VEVENT
 SUMMARY:Mechanisches Licht · Kukumu
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:01dce1c713af1c9bb135@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:M. Richter (lap steel)\, M. Schmolling (synthesizer)\, J. Raff
-  (saxophone)\, H. Niepold (percussion).\nInfo: https://www.echtzeitmusik.d
- e/index.php?page=calendar\nvia echtzeitmusik
+  (sax-o-phone)\, H. Niepold (percussion)\nInfo: https://www.echtzeitmusik.
+ de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Kukumu\, Lübecker Straße 43\, 10559 Berlin Moabit
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -395,54 +388,55 @@ BEGIN:VEVENT
 SUMMARY:Truck Rurâl · RCHTN25
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:05919d62eabc15f36886@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Håvard Skaset (acoustic guitar)\, Ståle Liavik Solberg (drum
- s\, percussion)\, Khabat Abas (cello solo).\nDoors 19:30\, music 20:00 sha
- rp\nInfo: https://richten25.de\nvia echtzeitmusik
+ s\, percussion)\, Khabat Abas (cello solo)\nDoors at 19:30\, music at 20:0
+ 0 sharp\nInfo: https://conradsound.bandcamp.com/album/truck-rur-l\nvia ech
+ tzeitmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
-URL:https://richten25.de
+URL:https://conradsound.bandcamp.com/album/truck-rur-l
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:BLACKOUT hosted by Acoustic Neuroma · Neue Zukunft
 DTSTART:20261217T193000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:8a45730db24a6de48cbe@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Line-up: Verónica Mota (Espectra Negra\, sound artist)\, Orin
- oko\, Alienationist.\nDoors 20:00\, shows 20:30. Entrance upon your friend
- ly consideration\nInfo: https://camembertelectrique.bandcamp.com/album/nih
- il\nvia echtzeitmusik
+DESCRIPTION:Verónica Mota (Espectra Negra)\, Orinoko\, Alienationist. Sou
+ nd art\, ambient\, experimental and electronic performances.\nDoors 20:00 
+ / Shows 20:30. Entrance upon your friendly consideration\nInfo: https://ww
+ w.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Neue Zukunft\, Alt-Stralau 68\, 10245 Berlin
-URL:https://camembertelectrique.bandcamp.com/album/nihil
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FINN LOXBO\, solo guitar / RYAN PACKARD\, solo percussion · Sowie
- so
+SUMMARY:FINN LOXBO solo guitar / RYAN PACKARD solo percussion · Sowieso
 DTSTART:20261217T193000Z
 DTEND:20261217T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:c7e72bd771a0d34189ec@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Finn Loxbo solo guitar\, record release of Lummernikt (Fönstr
- et 2026)\; Ryan Packard solo percussion\nDoors 20:00 / Start 20:30\nInfo: 
- https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
-LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
+DESCRIPTION:Finn Loxbo: solo guitar\, record release of Lummernikt (Fönst
+ ret 2026)\; Ryan Packard: solo percussion\nDoors 20:00 / Start 20:30\nInfo
+ : https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Orient Echo Ramal Ensemble · Konzerthaus Berlin Werner-Otto-Saal
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:268f08de9d457055e651@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Elias Aboud (perc)\, Saleh Katbeh (oud)\, Angela Boutros (pian
- o)\, Basilius Alawad (violoncello)\, Yazan Alsabbagh (clarinet)\; guest Hu
- ssein Atfeh (voice)\nInfo: https://www.echtzeitmusik.de/index.php?page=cal
- endar\nvia echtzeitmusik
+ o)\, Basilius Alawad (cello)\, Yazan Alsabbagh (clarinet)\, guest Hussein 
+ Atfeh (voice). Arabic maqams blended with experimental and contemporary mu
+ sic.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echt
+ zeitmusik
 LOCATION:Konzerthaus Berlin Werner-Otto-Saal\, Gendarmenmarkt\, 10117 Berl
  in-Mitte
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -451,12 +445,12 @@ BEGIN:VEVENT
 SUMMARY:LUDWIG HORNUNG & GÄSTE · Alter Schwede
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:574fcffec9bcee8da3d3@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Ludwig Hornung – piano\; Matthias Pichler - bass\; Jan Leipn
- itz - drums\nDonations sliding scale 10-20 Euro\nInfo: https://alterschwed
- ewedding.de/\nvia echtzeitmusik
+DESCRIPTION:Ludwig Hornung (piano)\, Matthias Pichler (bass)\, Jan Leipnit
+ z (drums)\nDonations sliding scale 10-20 Euro\nInfo: https://alterschwedew
+ edding.de/\nvia echtzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
 URL:https://alterschwedewedding.de/
 END:VEVENT
@@ -465,7 +459,7 @@ SUMMARY:Peppi Guggenheim Exil Musikprogramm: Big Shit Posse · Little Stag
  e Club
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:cb70450732422e9a793b@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Paul Engelmann - reeds\; Peer Neumann - e.piano\; Gerry Franke
@@ -479,68 +473,72 @@ BEGIN:VEVENT
 SUMMARY:TOMA CHOCOLATE! #27 · Sowieso
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:c75b52c5ebd33ac97182@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Alexandra Cárdenas\, MOSSWAVE (live coding improvisation)\; L
- ucio Capece\, 7 DA melodies for electric guitar\, tuned field recordings a
- nd pulses\nDoors 20:00 / Start 20:30\nInfo: https://www.echtzeitmusik.de/i
- ndex.php?page=calendar\nvia echtzeitmusik
-LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
+ ucio Capece\, 7 DA (melodies for electric guitar\, tuned field recordings 
+ and pulses)\nDoors 20:00 / Start 20:30\nInfo: https://www.echtzeitmusik.de
+ /index.php?page=calendar\nvia echtzeitmusik
+LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tobias Euler – live performance with robotic instruments (SONIC 
- SHIFT) · Kapelle99
+SUMMARY:SONIC SHIFT: live performance with robotic instruments · Kapelle9
+ 9
 DTSTART:20261219T110000Z
 DTEND:20261219T130000Z
-DTSTAMP:20261213T195118Z
-UID:7533b7da9315158d52c5@kinokalender
+DTSTAMP:20261213T202205Z
+UID:92cb46e0389dfee7c27f@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition Sat a
- nd Sun 19–20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/son
- icshift\nvia echtzeitmusik
+DESCRIPTION:Tobias Euler – live performance with robotic instruments\; w
+ alk-through sound installation SONIC SHIFT\nExhibition Saturday and Sunday
+  19–20 December 2026\, 12:00–20:00\nInfo: https://studioeuler.com/soni
+ cshift\nvia echtzeitmusik
 LOCATION:Kapelle99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hannes Buder & the Italian Brotherhood · dim things
+SUMMARY:Antje Vowinckel\, Birgit Ulher\, Hannes Buder & the Italian Brothe
+ rhood · dim things
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
-DTSTAMP:20261213T195118Z
-UID:389acb8102b89242cd97@kinokalender
+DTSTAMP:20261213T202205Z
+UID:8bcf7257b3ac5c5ed209@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Antje Vowinckel - soprano sax\; Birgit Ulher - trumpet\; Hanne
  s Buder - cello\, gitarre\; Giuseppe Bottiglieri - kontrabass\; Silvio Ann
- ese - schlagzeug\nDoors 19:30\, music 20:00\, entry donation based\nInfo: 
- https://dimthings.de\nvia echtzeitmusik
+ ese - schlagzeug\ndoors 19:30 music 20:00\, entry donation based\nInfo: ht
+ tps://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:dim things\, Mahlowerstraße 7\, 12049 Berlin Neukölln
-URL:https://dimthings.de
+URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ensemble Fincan: Die verschiedenen Farben von Weiß · Fincan
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:bead7e62c37ecb36bbdb@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Kammeroper für improvisierte Musik und Performance von Inga F
- ranke und dem Ensemble Fincan: Petra Woisetschläger\, Dina Hellwig\, Roma
- n Stolyar\, Udo Betz\, Philipp Caspari\, Helmut Bieler-Wendt\nInfo: https:
- //www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Petra Woisetschläger – Klavier\, Gesang\; Dina Hellwig – 
+ Tanz\, Gesang\; Roman Stolyar – Klavier\, Flöten\; Udo Betz – Kontrab
+ ass\; Philipp Caspari – Gesang\; Helmut Bieler-Wendt – Geige. Kammerop
+ er für improvisierte Musik und Performance von Inga Franke und dem Ensemb
+ le Fincan\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia
+  echtzeitmusik
 LOCATION:Fincan\, Altenbraker Straße 26\, 12051 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SONIC SHIFT · Kapelle 99
+SUMMARY:SONIC SHIFT live performance · Kapelle 99
 DTSTART:20261219T190000Z
 DTEND:20261219T210000Z
-DTSTAMP:20261213T195118Z
-UID:986e4c1ee44b122129ff@kinokalender
+DTSTAMP:20261213T202205Z
+UID:9670a5db48f6bea02091@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Tobias Euler – live performance with robotic instruments\; w
- alk-through sound installation\; exhibition 19–20 Dec 2026\, 12:00–20:
- 00\nInfo: https://studioeuler.com/sonicshift\nvia echtzeitmusik
+DESCRIPTION:Tobias Euler – live performance with robotic instruments\; n
+ ew compositions for the automated instruments\nInfo: https://studioeuler.c
+ om/sonicshift\nvia echtzeitmusik
 LOCATION:Kapelle 99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
@@ -548,148 +546,136 @@ BEGIN:VEVENT
 SUMMARY:TAKASE–ERDMANN–KRUSE–OHLMEIER–WANKEL · Sowieso
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:97a8252540bff444e8f2@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Aki Takase (piano)\, Daniel Erdmann (tenor and soprano sax)\, 
- Yuma Kruse (cello)\, Mia Ohlmeier (drums)\, Marius Wankel (drums)\nDoors 2
+DESCRIPTION:Aki Takase (piano)\; Daniel Erdmann (tenor and soprano sax)\; 
+ Yuma Kruse (cello)\; Mia Ohlmeier (drums)\; Marius Wankel (drums)\nDoors 2
  0:00 / Start 20:30\nInfo: https://www.echtzeitmusik.de/index.php?page=cale
  ndar\nvia echtzeitmusik
-LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin Neukölln
+LOCATION:Sowieso\, Weisestraße 24\, 12049 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Berlin Improvisers Orchestra · Kühlspot Social Club
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:85f72ad366d3d575e9a5@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Ber.I.O. conducted improvisation orchestra with numerous music
- ians on strings\, reeds\, brass\, voice and electronics\, including Anna K
- aluza\, Maja von Kriegstein\, Gerhard Gschlößl and Nikolaus Neuser\nInfo
- : https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Ber.I.O. conducted improvising orchestra founded by Anna Kaluz
+ a\; large lineup of saxophones\, strings\, brass\, bass\, drums\, voice an
+ d electronics\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
+ \nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tobias Euler – live performance with robotic instruments (SONIC 
- SHIFT) · Kapelle99
+SUMMARY:Tobias Euler – SONIC SHIFT · Kapelle99
 DTSTART:20261220T110000Z
 DTEND:20261220T130000Z
-DTSTAMP:20261213T195118Z
-UID:756d8fa17cf786cebcc0@kinokalender
+DTSTAMP:20261213T202205Z
+UID:b17b067e9d4ec8f8fd00@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Walk-through sound installation SONIC SHIFT\; exhibition Sat a
- nd Sun 19–20 Dec 2026\, 12:00–20:00\nInfo: https://studioeuler.com/son
- icshift\nvia echtzeitmusik
+DESCRIPTION:Tobias Euler – live performance with robotic instruments\; w
+ alk-through sound installation SONIC SHIFT\nExhibition Saturday and Sunday
+  19–20 December 2026\, 12:00–20:00\nInfo: https://studioeuler.com/soni
+ cshift\nvia echtzeitmusik
 LOCATION:Kapelle99\, Boxhagener Straße 99\, 10245 Berlin
 URL:https://studioeuler.com/sonicshift
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:l o n g w a v e #2 · 90 Mil
-DTSTART:20261220T141500Z
-DTEND:20261220T161500Z
-DTSTAMP:20261213T195118Z
-UID:22beca483d50e55a119d@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Berlintune + Stray Signals long-form ambient event for the win
- ter solstice\; featuring Durand + Kerr\, μ ensemble\, Organza Ray\, Blues
-  for Zam and others\nInfo: https://longwave.live\nvia echtzeitmusik
-LOCATION:90 Mil\, near Janowitzbrücke\, Berlin Mitte
-URL:https://longwave.live
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:l o n g w a v e #2 · Berlintune + Stray Signals
-DTSTART:20261220T141500Z
-DTEND:20261220T161500Z
-DTSTAMP:20261213T195118Z
-UID:15c91226172e38d4c3e5@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Durand + Kerr: Werner Durand\, Dylan Kerr\; μ ensemble\; Orga
- nza Ray\; Blues for Zam\; featuring Alfred Brooks\, Aisling Marnane\, Germ
- án Gabriel García\, Joseph Summers\, Hilary Jeffery\, Eleni Poulou\, Rob
- in Hayward\, Paul Schwingenschlögl\nInfo: https://longwave.live\nvia echt
- zeitmusik
-LOCATION:Berlintune + Stray Signals\, near Janowitzbrücke\, Berlin Mitte
-URL:https://longwave.live
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Phosphors Ensemble - „Alles Unsinn!“ · Industriesalon Schöne
- weide
-DTSTART:20261220T143000Z
-DTEND:20261220T163000Z
-DTSTAMP:20261213T195118Z
-UID:c268726974f5184f3980@kinokalender
+SUMMARY:Phosphors Ensemble - „Alles Unsinn!" · Industriesalon Schönewe
+ ide
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+DTSTAMP:20261213T202205Z
+UID:e7665daef667785abbc4@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Angela Postweiler - sopran\; Uli Pleßmann - Spreaker\, bassba
  riton\; Frank Gratkowski - klarinette\, bassklarinette\; Ulrike Brand - ce
- llo\; Meinrad Kneer - bass\, composition\nDoors 15:00\, start 15:30. Mehr 
- Infos unter www.jazzkeller69.de\nInfo: https://www.echtzeitmusik.de/index.
- php?page=calendar\nvia echtzeitmusik
+ llo\; Meinrad Kneer - bass\, composition\nDoors 15:00\, start 15:30\nInfo:
+  https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Industriesalon Schöneweide\, Reinbeckstraße 9\, 12459 Berlin Sc
  höneweide
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:R25 Xmas Special · RCHTN25
+SUMMARY:Longwave #2 · echtzeitmusik
+DTSTART:20261220T141500Z
+DTEND:20261220T161500Z
+DTSTAMP:20261213T202205Z
+UID:18aebf6a626a2b357026@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Berlintune + Stray Signals present a long form ambient event f
+ or the winter solstice. Durand\, Kerr\, μ ensemble\, Organza Ray\, Blues 
+ for Zam: Werner Durand\, Dylan Kerr\, Alfred Brooks\, Aisling Marnane\, Ge
+ rmán Gabriel García\, Joseph Summers\, Hilary Jeffery\, Eleni Poulou\, R
+ obin Hayward\, Paul Schwingenschlögl.\nInfo: https://longwave.live\nvia e
+ chtzeitmusik
+LOCATION:echtzeitmusik\, near Janowitzbrücke\, Berlin Mitte
+URL:https://longwave.live
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:long wave #2 · 90 Mil
+DTSTART:20261220T141500Z
+DTEND:20261220T161500Z
+DTSTAMP:20261213T202205Z
+UID:197da6f91455a32351c7@kinokalender
+CATEGORIES:echtzeitmusik
+DESCRIPTION:Long-form ambient event for the winter solstice presented by B
+ erlintune and Stray Signals\, featuring Durand + Kerr\, μ ensemble\, Orga
+ nza Ray\, Blues for Zam and others\nInfo: https://longwave.live\nvia echtz
+ eitmusik
+LOCATION:90 Mil\, near Janowitzbrücke\, Berlin Mitte
+URL:https://longwave.live
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:R25 Xmas Special with Kazuhisa Uchihashi · RCHTN25
 DTSTART:20261221T183000Z
 DTEND:20261221T203000Z
-DTSTAMP:20261213T195118Z
-UID:035a2cc08e60947bbb93@kinokalender
+DTSTAMP:20261213T202205Z
+UID:c7e79adeb12bc65a5af5@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Kazuhisa Uchihashi - guitar\, daxophone\; Max Arsava - piano\,
   keyboards\; Dan Peter Sundland - bass\, vocals\; Fabian Jung - drums\, to
- ys\nDoors at 19:30\, music at 20:00 sharp. Glühwein & Plätzchen provided
- \nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeit
- musik
+ ys.\nDoors at 19:30\, music at 20:00 sharp. Glühwein & Plätzchen provide
+ d.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtze
+ itmusik
 LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Jazzkeller 69-Jam * Freebop/No Standards · Kühlspot Social Club
+SUMMARY:Jazzkeller 69-Jam \\* Freebop/No Standards · Kühlspot Social Clu
+ b
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:842a7924bc7f1e16fd37@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Opener: Anna Kaluza – alto sax\; Isabel Anders - piano\; Eli
  a Baioni – bass\; Willi Kellers – drums\, directed by Willi Kellers on
   his birthday\nAdmission 5 €\, door 19:00. Number of participants limite
- d.\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtze
- itmusik
+ d\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzei
+ tmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:R25 Xmas Special with Kazuhisa Uchihashi · RCHTN25
-DTSTART:20261221T190000Z
-DTEND:20261221T210000Z
-DTSTAMP:20261213T195118Z
-UID:1f6cdd14c7fee8ea1014@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Kazuhisa Uchihashi - guitar\, daxophone\; Max Arsava - piano\,
-  keyboards\; Dan Peter Sundland - bass\, vocals\; Fabian Jung - drums\, to
- ys\nDoors 19:30\, music 20:00 sharp. Glühwein & Plätzchen provided\nInfo
- : https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
-LOCATION:RCHTN25\, Gerichtstraße 25\, Laden links\, 13347 Berlin Wedding
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SOLSTICIOS Y EQUINOCCIOS 2026–2027 Action 3 of 5 — Solstice ·
-  Circular Plaza
+SUMMARY:SOLSTICIOS Y EQUINOCCIOS 2026–2027\, Action 3 of 5 — Solstice 
+ · Circular Plaza
 DTSTART:20261221T203800Z
 DTEND:20261221T223800Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:f799741f873a9ed57e1d@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Carina Khorkhordina\, Elena Kakaliagou\, Bryan Eubanks\, Felip
  e Araya (temporal structure). 24-minute improvised sound performance in pu
- blic space\, centred on solstice 21:50\nPerformance 21:38–22:02\; open t
- o the public\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\n
- via echtzeitmusik
+ blic space\, centered on the solstice (21:50)\nPerformance 21:38–22:02\,
+  open to the public\nInfo: https://www.echtzeitmusik.de/index.php?page=cal
+ endar\nvia echtzeitmusik
 LOCATION:Circular Plaza\, Mariannenplatz\, in front of Bethanien\, 10997 B
  erlin Kreuzberg
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
@@ -698,31 +684,14 @@ BEGIN:VEVENT
 SUMMARY:IMLA 004 – Improvisation Laboratory · Art Space in Exile
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:26501e67c11db7d128d4@kinokalender
-CATEGORIES:echtzeitmusik
-DESCRIPTION:Part I electroacoustic solo: Didi Armor – violin\, electroni
- cs. Part II ensemble: Anton Ostrometskyi – drums\; Hennadii Boichenko 
- – keyboards\; Laszlo Haegner – bass\; Mykola Lebed – saxophone\nAdmi
- ssion €5 with prior registration / €7 at the door. Doors 19:00\, start
-  20:00\nInfo: https://www.facebook.com/share/1AEb127SBB/\nvia echtzeitmusi
- k
-LOCATION:Art Space in Exile\, Hotel Continental\, Elsenstraße 87\, 12435 
- Berlin
-URL:https://www.facebook.com/share/1AEb127SBB/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IMLA 004 – Improvisation Laboratory · Art Space in Exile
-DTSTART:20261222T190000Z
-DTEND:20261222T210000Z
-DTSTAMP:20261213T195118Z
-UID:f4203cac5053cfeeb635@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Didi Armor – violin\, electronics\; Anton Ostrometskyi – d
  rums\; Hennadii Boichenko – keyboards\; Laszlo Haegner – bass\; Mykola
-  Lebed – saxophone\nDoors 19:00\, start 20:00. Admission €5 with regis
- tration / €7 at door\nInfo: https://www.facebook.com/share/1AEb127SBB/\n
- via echtzeitmusik
+  Lebed – saxophone\nAdmission €5 with prior registration / €7 at the
+  door. Doors 19:00\, start 20:00\nInfo: https://www.facebook.com/share/1AE
+ b127SBB/\nvia echtzeitmusik
 LOCATION:Art Space in Exile\, Hotel Continental\, Elsenstraße 87\, 12435 
  Berlin
 URL:https://www.facebook.com/share/1AEb127SBB/
@@ -731,12 +700,12 @@ BEGIN:VEVENT
 SUMMARY:Bruno Bode & Jojo Mann · YSY Bar
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:45caa350a390e5228c81@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Bruno Bode (alto sax)\, Jojo Mann (guitar)\nBy donation\, sugg
- ested 10-20 €\nInfo: https://www.echtzeitmusik.de/index.php?page=calenda
- r\nvia echtzeitmusik
+ ested 10-20€\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar
+ \nvia echtzeitmusik
 LOCATION:YSY Bar\, Frankfurter Allee 23\, 10247 Berlin
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -744,16 +713,16 @@ BEGIN:VEVENT
 SUMMARY:SUM · PAS
 DTSTART:20261227T183000Z
 DTEND:20261227T203000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:6c4952fe1aa623417bc9@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Michael Winter - sirens\; Burkhard Beins - bass\; Tony Elieh -
-  bass\; Carina Khorkhordina - trumpet\; Bryan Eubanks - sax\; Samuel Hall 
- - drums\; Joey Gavin - guitar\; Stas Makovsky - electronics\; Axel Dörner
-  - trumpet\; Max Evstropov - voice\, electronics\; Alexander Markvart - po
- livoks\, drums\, bass\, voice\nEntrance in the courtyard\, Aufgang II\, 1O
- G. Doors 19:30\, concert a bit later\nInfo: https://www.echtzeitmusik.de/i
- ndex.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Michael Winter – sirens\; Burkhard Beins – bass\; Tony Eli
+ eh – bass\; Carina Khorkhordina – trumpet\; Bryan Eubanks – sax\; Sa
+ muel Hall – drums\; Joey Gavin – guitar\; Stas Makovsky – electronic
+ s\; Axel Dörner – trumpet\; Max Evstropov – voice\, electronics\; Ale
+ xander Markvart – polivoks\, drums\, bass\, voice.\nDoors 19:30\, concer
+ t a bit later. Entrance in the courtyard\, Aufgang II\, 1OG.\nInfo: https:
+ //www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -762,13 +731,15 @@ SUMMARY:Improvisation and the Reimagining of Classical Traditions · Kühl
  spot Social Club
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:da3a803438e9f63b867d@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Set 1: Isabel Anders - piano\, „24 IMPROVISED PRÉLUDES“ (
- after Scriabin). Set 2: Julia Biłat - cello\, „Absolutely disgraceful X
- XX“\nInfo: https://www.field-notes.berlin/index%2ephp/kalender/improvisa
- tion-and-reimagining-classical-traditions\nvia echtzeitmusik
+DESCRIPTION:Set 1: Isabel Anders – piano solo\, „24 IMPROVISED PRÉLUD
+ ES” (after Scriabin). Set 2: Julia Biłat – cello solo\, „Absolutely
+  disgraceful XXX” (music by Britten\, Penderecki\, Saariaho\, Biłat).\n
+ Project supported by the GEMA Stiftung.\nInfo: https://www.field-notes.ber
+ lin/index%2ephp/kalender/improvisation-and-reimagining-classical-tradition
+ s\nvia echtzeitmusik
 LOCATION:Kühlspot Social Club\, Lehderstraße 74-79\, (HH links)\, 13086 
  Berlin Weißensee
 URL:https://www.field-notes.berlin/index%2ephp/kalender/improvisation-and-
@@ -778,41 +749,41 @@ BEGIN:VEVENT
 SUMMARY:SPATZ · Alter Schwede
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:57f30444549b85a46848@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Tobias Delius - tenor sax\, clarinet\; Declan Forde - piano\; 
- Jonas Westergaard - double bass\; Steve Heather - drums\nDonations sliding
-  scale 10-20 Euro\nInfo: https://www.echtzeitmusik.de/index.php?page=calen
- dar\nvia echtzeitmusik
+DESCRIPTION:Tobias Delius – tenor sax\, clarinet\; Declan Forde – pian
+ o\; Jonas Westergaard – double bass\; Steve Heather – drums.\nDonation
+ s sliding scale 10-20 Euro.\nInfo: https://alterschwedewedding.de/\nvia ec
+ htzeitmusik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
+URL:https://alterschwedewedding.de/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FAUSTROLL 4 · Alter Schwede
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:4aacdb7f40558175a7ca@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Dirk Steglich - Klarinette\; Ruth Schepers - Klarinette\; Rolf
-  Sudmann - Banjo\; Jason John Liebert - Sousaphon\nDonations sliding scale
-  10-20 Euro\nInfo: https://www.echtzeitmusik.de/index.php?page=calendar\nv
- ia echtzeitmusik
+DESCRIPTION:Dirk Steglich – clarinet\; Ruth Schepers – clarinet\; Rolf
+  Sudmann – banjo\; Jason John Liebert – sousaphone.\nDonations sliding
+  scale 10-20 Euro.\nInfo: https://alterschwedewedding.de/\nvia echtzeitmus
+ ik
 LOCATION:Alter Schwede\, Schwedenstraße 11A\, 13357 Berlin Wedding
-URL:https://www.echtzeitmusik.de/index.php?page=calendar
+URL:https://alterschwedewedding.de/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Peppis Jahresabschlusskonzert: SALVO / SCHICK / KNEER / STEIDLE ·
   Little Stage Club
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:3d2d0030b2f9e3542b91@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Ignaz Schick (alto sax)\; Sofia Salvo (baritone sax)\; Meinrad
-  Kneer (double bass)\; Oliver Steidle (drums)\nInfo: https://www.echtzeitm
- usik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Ignaz Schick (alto sax)\, Sofia Salvo (baritone sax)\, Meinrad
+  Kneer (double bass)\, Oliver Steidle (drums).\nInfo: https://www.echtzeit
+ musik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Little Stage Club\, Jonasstraße 1\, 12053 Berlin Neukölln
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
@@ -820,57 +791,62 @@ BEGIN:VEVENT
 SUMMARY:Silvester 2027 at PAS · PAS
 DTSTART:20261231T160000Z
 DTEND:20261231T180000Z
-DTSTAMP:20261213T195118Z
+DTSTAMP:20261213T202205Z
 UID:0f8eda7f2b0c230d012c@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Dog Plug + Mazen Kerbaj\; Maurice Louca\; Tony Elieh\; Samuel 
- Hall\; Polivoks trio plays live dance music\; DJs TBA. Full program soon\n
- Doors 17:00. Three locations in PAS\nInfo: https://www.echtzeitmusik.de/in
- dex.php?page=calendar\nvia echtzeitmusik
+ Hall\; PAS Cover Band (line-up soon)\; Polivoks trio: Samuel Hall\, Adam A
+ snan\, Alexander Markvart\; DJs TBA. Full program very soon.\nDoors 17:00.
+  Entrance in the courtyard\, Aufgang II\, 1OG. Three locations in PAS.\nIn
+ fo: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusi
+ k
 LOCATION:PAS\, Kaiserin-Augusta-Allee 101\, 10553 Berlin\, HH Aufgang II
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LUISEN105 concerts · Luisen105
+SUMMARY:Concerts at: LUISEN105 · Luisen105
 DTSTART:20270106T191500Z
 DTEND:20270106T211500Z
-DTSTAMP:20261213T195118Z
-UID:068a98bdb2d067819131@kinokalender
+DTSTAMP:20261213T202205Z
+UID:3d8b884c3544611ef55b@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Chris Pitsiokos - solo saxophone\; Dan Peter Sunderland (bass)
-  and Joss Turnball (percussion)\nDoors 8.15pm / Concert 8:30\nInfo: https:
- //www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:First set: Chris Pitsiokos – solo saxophone. Second set: Dan
+  Peter Sunderland (bass) and Joss Turnball (percussion).\nDoors 8.15pm / C
+ oncert 8:30. Monthly series for improvised music.\nInfo: https://www.echtz
+ eitmusik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Luisen105\, Gierkeplatz\, 10585 Berlin Charlottenburg
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LAUREN NEWTON / JOËLLE LÉANDRE · exploratorium berlin
+SUMMARY:Concert Series "Improvisation International": Lauren Newton / Joë
+ lle Léandre · exploratorium berlin
 DTSTART:20270107T190000Z
 DTEND:20270107T210000Z
-DTSTAMP:20261213T195118Z
-UID:461b3daedb4eb6016769@kinokalender
+DTSTAMP:20261213T202205Z
+UID:27894602a41c7f7bcd4b@kinokalender
 CATEGORIES:echtzeitmusik
 DESCRIPTION:Lauren Newton (US/DE): voice\; Joëlle Léandre (FR): double b
- ass\nConcert Series "Improvisation International". 19:00–19:45 soundwalk
-  with Thomas Gerwin. Admission 15/12/6 €. Box office opens 19:30\nInfo: 
- https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joel
- le-leandre/\nvia echtzeitmusik
+ ass. 19:00–19:45 soundwalk with Thomas Gerwin.\nAdmission 15/12/6 €. B
+ ox office opens 19:30\, cash only.\nInfo: https://exploratorium-berlin.de/
+ en/events/stage/concert-lauren-newton-joelle-leandre/\nvia echtzeitmusik
 LOCATION:exploratorium berlin\, Zossener Straße 24 10961 Berlin Kreuzberg
 URL:https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-
  joelle-leandre/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sherlock Jr. · Dorfkirche Heiligensee
+SUMMARY:Jack Day: Sherlock Jr. (live improvised organ) · Dorfkirche Heili
+ gensee
 DTSTART:20270109T160000Z
 DTEND:20270109T180000Z
-DTSTAMP:20261213T195118Z
-UID:581183b14f309554d597@kinokalender
+DTSTAMP:20261213T202205Z
+UID:fa207a3598b686c6ee8b@kinokalender
 CATEGORIES:echtzeitmusik
-DESCRIPTION:Jack Day (organ\, improvised) accompanying Buster Keaton's sil
- ent comedy "Sherlock Jr." (1924)\nFree entry\, collection at the exit\nInf
- o: https://www.echtzeitmusik.de/index.php?page=calendar\nvia echtzeitmusik
+DESCRIPTION:Jack Day (organ\, improvised)\, accompanying Buster Keaton's s
+ ilent comedy "Sherlock Jr." (1924)\, in the series Heiligenseer Kirchenmus
+ iken.\nFree entry\, collection at the exit.\nInfo: https://www.echtzeitmus
+ ik.de/index.php?page=calendar\nvia echtzeitmusik
 LOCATION:Dorfkirche Heiligensee\, Alt-Heiligensee 45/47\, 13503 Berlin Hei
- ligensee
+ ligensee (on the village green)
 URL:https://www.echtzeitmusik.de/index.php?page=calendar
 END:VEVENT
 END:VCALENDAR
