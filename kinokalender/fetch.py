@@ -44,11 +44,17 @@ def _settle(page, ms: int = 1500) -> None:
     page.wait_for_timeout(ms)
 
 
-def fetch_html(context, url: str, load_more: str | None = None, max_clicks: int = 20) -> str:
+def fetch_html(context, url: str, load_more: str | None = None, max_clicks: int = 20,
+               expand: str | None = None) -> str:
     page = context.new_page()
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=60_000)
         _settle(page)
+        if expand:
+            # Open folded sections (accordions) so their text is on the page.
+            n = page.locator(expand).evaluate_all("els => { els.forEach(e => e.click()); return els.length; }")
+            log.info("  expanded %d section(s)", n)
+            _settle(page, 1000)
         if load_more:
             clicks = 0
             while clicks < max_clicks:

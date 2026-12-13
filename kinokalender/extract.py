@@ -173,6 +173,11 @@ def normalize(raw: dict, source: dict, page_url: str, today: date, tz: ZoneInfo,
 
     multi = bool(source.get("multi_venue"))
     venue = _clean(raw.get("venue")) if multi else None
+    if venue:
+        excluded = [_norm_title(v) for v in source.get("exclude_venues") or []]
+        nv = _norm_title(venue)
+        if any(x and (x == nv or x in nv.split() or nv.startswith(x + " ")) for x in excluded):
+            return None  # this venue has its own source; avoid duplicates
     description = _clean(raw.get("description"))
     if description and len(description) > 400:
         description = description[:397].rsplit(" ", 1)[0] + "…"
