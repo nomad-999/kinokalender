@@ -82,10 +82,16 @@ def main(argv=None) -> int:
                                 (args.save_html / f"{src['id']}{suffix}.html").write_text(html, encoding="utf-8")
                         texts.append((url, html_to_text(html, url)))
 
+                    # Keep the exact text the AI reads, for checking results: data/pages/<id>.md
+                    pages_dir = args.data / "pages"
+                    pages_dir.mkdir(parents=True, exist_ok=True)
+                    (pages_dir / f"{src['id']}.md").write_text(
+                        "\n\n".join(f"<!-- {u} -->\n{t}" for u, t in texts), encoding="utf-8")
+
                     digest = hashlib.sha256(
                         (repr(src) + "".join(t for _, t in texts)).encode()).hexdigest()
                     cached = cache.get(src["id"])
-                    if cached and cached.get("hash") == digest and not args.force:
+                    if cached and cached.get("events") and cached.get("hash") == digest and not args.force:
                         log.info("  page unchanged, reusing %d events", len(cached["events"]))
                         events = cached["events"]
                     else:
@@ -93,8 +99,14 @@ def main(argv=None) -> int:
                         for url, text in texts:
                             log.info("  %d characters of text -> AI", len(text))
                             events += extractor.extract(text, src, url, today, tz, default_minutes)
-                        cache[src["id"]] = {"hash": digest, "updated": now.isoformat(), "events": events}
+                        if events:  # an empty result is retried next run instead of cached
+                            cache[src["id"]] = {"hash": digest, "updated": now.isoformat(), "events": events}
+                        else:
+                            cache.pop(src["id"], None)
                     log.info("  %d events", len(events))
+                    if not events:
+                        log.warning("  NO EVENTS found for %s - see data/pages/%s.md for what the AI read",
+                                    src["name"], src["id"])
 
                     if looks_broken(src["id"], events, stored, now):
                         raise RuntimeError("no events found, but upcoming ones were known; keeping old data")

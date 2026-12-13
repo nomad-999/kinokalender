@@ -45,7 +45,8 @@ def merge(stored: list[dict], fresh_by_source: dict[str, list[dict]], now: datet
         out[ev["uid"]] = ev
     for events in fresh_by_source.values():
         for ev in events:
-            out[ev["uid"]] = ev
+            if datetime.fromisoformat(ev["start"]) >= cutoff:
+                out[ev["uid"]] = ev
     return sorted(out.values(), key=lambda e: (e["start"], e["source"], e["title"]))
 
 

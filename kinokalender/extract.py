@@ -100,13 +100,15 @@ def _fix_year(d: date, today: date, weekday_text: str | None) -> date:
             pass
     # 1) the printed weekday must match; 2) the date must be plausible (from a month
     #    ago to ~13 months ahead). The model's own answer wins if it passes both.
-    wd = WEEKDAYS.get((weekday_text or "").strip().lower()[:2])
-    if wd is not None and d.weekday() != wd:
-        matching = [c for c in candidates if c.weekday() == wd]
-        if matching:
-            candidates = matching
     lo, hi = today - timedelta(days=30), today + timedelta(days=400)
     plausible = [c for c in candidates if lo <= c <= hi]
+    wd = WEEKDAYS.get((weekday_text or "").strip().lower()[:2])
+    if wd is not None:
+        matching = [c for c in plausible if c.weekday() == wd]
+        if matching:
+            return matching[0]
+    # Weekday didn't help (or the model already moved "24:00" to the next day):
+    # plausibility decides.
     if plausible:
         return plausible[0]
     return min(candidates, key=lambda c: abs((c - today).days))
