@@ -1,11 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### So., 13. 12.
-
-* [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 19:45
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:15
-
 ### Mo., 14. 12.
 
 * [Music Is A Frame – mit Gast](https://fsk-kino.peripherfilm.de/music-is-a-frame/ "Zur Filmseite: Music Is A Frame – mit Gast") 18:00

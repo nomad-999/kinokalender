@@ -7,11 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 13. | 12. | 26 | | | Planufer 84, 10967 Berlin Kreuzberg | | |
-| | | | | | --- | --- | | Sunday | 18.30 | | | | | | |
-| Melanchthon Church | | | | | | \*\* THIS CONCERT HAS BEEN CANCELED \*\* Juliana Venter : Release tour of Home Galactic. Solo vocal. Released on Sonic transmissions. Recorded in a water tower in Norway. Purely voice with no effects. Sung in 8 languages. Accompanied by traditional South African instruments. Experimental, extended techniques, Vocal instrumentation, folke musikk. https://julianaventer.com/ Tickets 15 euro at the door. Doors open at 18:30 Concert starts 19:00. Funded by Norsk Jazz forum, FFUK , Kulturrådet. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 13. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Sunday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Hard to Talk! December Edition updated line up Exhibition / music / performances and more joy lee seko Rowan Farabi Toshiyuki Suzuki Werner Levant mirettte pani smuta Entrance in the courtyard, Aufgang II, 1OG Doors 19:00, start 20:00 | | |
