@@ -1,8 +1,8 @@
 name: Update calendar
- 
+
 on:
   schedule:
-        - cron: "17 5 * * *"      # once a day, 05:17 UTC = 06:17 Berlin (07:17 in summer)
+    - cron: "17 5 * * *"      # once a day, 05:17 UTC = 06:17 Berlin (07:17 in summer)
   workflow_dispatch:           # "Run workflow" button in the Actions tab
     inputs:
       force:
@@ -12,20 +12,20 @@ on:
   push:
     branches: [main]
     paths: ["site/index.html", "config.yaml", "sources/**", "kinokalender/**"]
- 
+
 permissions:
   contents: write
   pages: write
   id-token: write
- 
+
 concurrency:
   group: update-calendar
   cancel-in-progress: false
- 
+
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -34,31 +34,37 @@ jobs:
         with:
           ref: main            # always the newest version, even if this run was queued
           fetch-depth: 0
- 
+
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
- 
+
       - name: Install
         run: |
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
- 
+
       - name: Scrape and build
+        id: scrape
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python -m kinokalender ${{ inputs.force && '--force' || '' }}
- 
-      # Publish first, so the page goes live even if saving state below has a problem.
+
+      # Publishing and saving are independent: if GitHub Pages is slow or fails,
+      # the results are still saved (and published by the next run), and vice versa.
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
       - id: deploy
         uses: actions/deploy-pages@v4
- 
+        continue-on-error: true      # a slow GitHub Pages must not stop "Save state"
+        with:
+          timeout: 1800000           # wait up to 30 min (default 10) when Pages is busy
+
       - name: Save state
+        if: ${{ !cancelled() && steps.scrape.outcome == 'success' }}
         run: |
           git config user.name "kinokalender-bot"
           git config user.email "kinokalender-bot@users.noreply.github.com"
@@ -72,4 +78,9 @@ jobs:
           done
           echo "::error::Could not save state. Check Settings → Actions → General → Workflow permissions = Read and write."
           exit 1
- 
+
+      - name: Report publishing problem
+        if: ${{ steps.deploy.outcome == 'failure' }}
+        run: |
+          echo "::error::Publishing to GitHub Pages failed (results were saved). Re-run this job, or wait for the next scheduled run."
+          exit 1
