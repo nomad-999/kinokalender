@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[zeittechmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

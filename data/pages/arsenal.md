@@ -54,25 +54,8 @@ Next month
 
 Reset filters
 
-## Found 27 results
+## Found 26 results
 
-* Sun 13.12. 20:00
-+ Fri 18.12. 20:00
-
-[Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
-
-### [Mossane](https://www.arsenal-berlin.de/en/cinema/film-screening/mossane-6092/)
-
-Safi Faye Senegal, Germany 1996
-
-Jürgen Jürges (DOP) in person;
-Conversation with Aboubakar Sanogo about the restoration of the film (per Video)
-
-35 mm Original version with German subtitles 106 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9820)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/mossane-6092/calendar.ics)
 * Mon 14.12. 20:00
 
 [Condition Report #18: HEAVEN-6-BOX](https://www.arsenal-berlin.de/en/cinema/film-series/condition-report-18-heaven-6-box/)

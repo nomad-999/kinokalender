@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261213T160000Z
 DTEND:20261213T175900Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:c0c2a03afab8fe7064ad@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261213T181000Z
 DTEND:20261213T193600Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:c6ca21562e72df5e7be1@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -36,11 +36,11 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261213T194500Z
 DTEND:20261213T211800Z
-DTSTAMP:20261213T185510Z
-UID:f35e14f3e21ba029ec50@kinokalender
+DTSTAMP:20261213T190501Z
+UID:4dc3eca6523ab2421190@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
  hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261214T161000Z
 DTEND:20261214T173600Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:eb0fe31a7ac380059c8f@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -68,7 +68,7 @@ SUMMARY:DEFA-Stiftung präsentiert | Wiederentdeckt: So viele Träume · K
  ino Krokodil
 DTSTART:20261214T180000Z
 DTEND:20261214T192600Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:be37dc5fb5d6d9b14e98@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Heiner Carow\, DDR 1986\ndeutsche Originalfassung\nEinführung
@@ -81,11 +81,11 @@ URL:https://kino-krokodil.de/film/defa-stiftung-praesentiert-wiederentdeck
  t-so-viele-traeume/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261214T200000Z
 DTEND:20261214T213300Z
-DTSTAMP:20261213T185510Z
-UID:31429e3ea7ef85e90dbe@kinokalender
+DTSTAMP:20261213T190501Z
+UID:9a66eea483a9a44bf72b@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
  hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
@@ -98,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261215T160000Z
 DTEND:20261215T172600Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:3dfba43cfae21db07aaa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -109,11 +109,11 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261215T174500Z
 DTEND:20261215T191800Z
-DTSTAMP:20261213T185510Z
-UID:2e84f5a0467f6209765a@kinokalender
+DTSTAMP:20261213T190501Z
+UID:405cdab670dbc648e491@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
  hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
@@ -126,25 +126,21 @@ BEGIN:VEVENT
 SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261215T193000Z
-DTEND:20261215T204200Z
-DTSTAMP:20261213T185510Z
+DTEND:20261215T213000Z
+DTSTAMP:20261213T190501Z
 UID:b768b938227f5db5fc13@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nz
- u Gast: Manos Tsangaris\nInfo: https://kino-krokodil.de/film/music-is-a-fr
- ame-ein-dokumentarfilm-ueber-den-komponisten-manos-tsangaris/\nTickets: ht
- tps://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3716236543?mod
- e=widget
+DESCRIPTION:Barbara Lubich\nzu Gast: Manos Tsangaris\nInfo: https://kino-k
+ rokodil.de/programm/
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
-URL:https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-uebe
- r-den-komponisten-manos-tsangaris/
+URL:https://kino-krokodil.de/programm/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261216T170000Z
 DTEND:20261216T183300Z
-DTSTAMP:20261213T185510Z
-UID:c409e2f51624227dfa78@kinokalender
+DTSTAMP:20261213T190501Z
+UID:1a15456ef7886cd1c73b@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
  hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
@@ -158,15 +154,14 @@ SUMMARY:Ein weites Feld oder Wer einmal hat vom Zelluloid geleckt… · Ki
  no Krokodil
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:5bd10c73c703be0c69d6@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Öffentliche Kinobetriebsfeier zur Thomasnacht\; Präsentation
-  mit Hermann Wagenbreth\, anschließend Vorführung von BAUERNREGEL (DDR 1
- 972\, 35mm\, 19 min\, R: Christian Lehmann).\nThomasnacht-Feier\, Gast: He
- rmann Wagenbreth (eingeladen)\nInfo: https://kino-krokodil.de/film/ein-wei
- tes-feld-oder-wer-einmal-hat-vom-zelluloid-geleckt/\nTickets: https://www.
- kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3747297886?mode=widget
+DESCRIPTION:Öffentliche Kinobetriebsfeier zur Thomasnacht - Wir feiern da
+ s Kino! Mit BAUERNREGEL (DDR 1972\, 35mm\, 19 min\, R: Christian Lehmann)
+ \nInfo: https://kino-krokodil.de/film/ein-weites-feld-oder-wer-einmal-hat-
+ vom-zelluloid-geleckt/\nTickets: https://www.kinoheld.de/kino/berlin/kino-
+ krokodil/vorstellung/3747297886?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/ein-weites-feld-oder-wer-einmal-hat-vom-
  zelluloid-geleckt/
@@ -176,13 +171,13 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261217T160000Z
 DTEND:20261217T171200Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:6d6f05225a31e6e832d5@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
- nfo: https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-ueb
- er-den-komponisten-manos-tsangaris/\nTickets: https://www.kinoheld.de/kino
- /berlin/kino-krokodil/vorstellung/3737029544?mode=widget
+DESCRIPTION:Barbara Lubich\, Deutschland 2025\nInfo: https://kino-krokodil
+ .de/film/music-is-a-frame-ein-dokumentarfilm-ueber-den-komponisten-manos-t
+ sangaris/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krokodil/vors
+ tellung/3737029544?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-uebe
  r-den-komponisten-manos-tsangaris/
@@ -191,27 +186,26 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261217T173000Z
 DTEND:20261217T192900Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:6ba6102c88638103b81e@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
- alfassung\nRegie-Angabe: nach einer Idee von Thomas Heise\nInfo: https://k
+DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\nInfo: https://k
  ino-krokodil.de/film/uebergang/\nTickets: https://www.kinoheld.de/kino/ber
  lin/kino-krokodil/vorstellung/3737029566?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/uebergang/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261217T194500Z
 DTEND:20261217T211800Z
-DTSTAMP:20261213T185510Z
-UID:3c029958747dfb0b556c@kinokalender
+DTSTAMP:20261213T190501Z
+UID:642f7ee983c4b17f329d@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
- hweden 2026\nOmdU (Finnisch mit deutschen UT)\nInfo: https://kino-krokodil
- .de/film/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoh
- eld.de/kino/berlin/kino-krokodil/vorstellung/3737029599?mode=widget
+ hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
+ rava-the-squirrel/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krok
+ odil/vorstellung/3737029599?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
@@ -220,13 +214,13 @@ SUMMARY:Music Is A Frame – Ein Dokumentarfilm über den Komponisten Mano
  s Tsangaris · Kino Krokodil
 DTSTART:20261218T160000Z
 DTEND:20261218T171200Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:19ff38dd28a0b7495168@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Barbara Lubich\, Deutschland 2025\ndeutsche Originalfassung\nI
- nfo: https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-ueb
- er-den-komponisten-manos-tsangaris/\nTickets: https://www.kinoheld.de/kino
- /berlin/kino-krokodil/vorstellung/3737029555?mode=widget
+DESCRIPTION:Barbara Lubich\, Deutschland 2025\nInfo: https://kino-krokodil
+ .de/film/music-is-a-frame-ein-dokumentarfilm-ueber-den-komponisten-manos-t
+ sangaris/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krokodil/vors
+ tellung/3737029555?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/music-is-a-frame-ein-dokumentarfilm-uebe
  r-den-komponisten-manos-tsangaris/
@@ -234,28 +228,27 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261218T173000Z
-DTEND:20261218T192900Z
-DTSTAMP:20261213T185510Z
+DTEND:20261218T193000Z
+DTSTAMP:20261213T190501Z
 UID:4dc105388a74b0c2a1e5@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
- alfassung\nInfo: https://kino-krokodil.de/film/uebergang/\nTickets: https:
- //www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737029577?mode=wi
- dget
+DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\nInfo: https://k
+ ino-krokodil.de/programm/\nTickets: https://www.kinoheld.de/kino/berlin/ki
+ no-krokodil/vorstellung/3737029577?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
-URL:https://kino-krokodil.de/film/uebergang/
+URL:https://kino-krokodil.de/programm/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261218T194500Z
 DTEND:20261218T211800Z
-DTSTAMP:20261213T185510Z
-UID:a40029eceb80f4f6ef97@kinokalender
+DTSTAMP:20261213T190501Z
+UID:d8caedef9e7f50edd0c7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
- hweden 2026\nOmdU (Finnisch mit deutschen UT)\nInfo: https://kino-krokodil
- .de/film/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoh
- eld.de/kino/berlin/kino-krokodil/vorstellung/3737029610?mode=widget
+ hweden 2026\nOmdU\nInfo: https://kino-krokodil.de/film/das-eichhoernchen-o
+ rava-the-squirrel/\nTickets: https://www.kinoheld.de/kino/berlin/kino-krok
+ odil/vorstellung/3737029610?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
@@ -263,14 +256,13 @@ BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261219T133000Z
 DTEND:20261219T155100Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:977959af874ea83b6daa@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Andrey Zvyagintsev\, Frankreich / Deutschland / Lettland 2026
- \nOmdU (russisch mit deutschen UT)\nInfo: https://kino-krokodil.de/film/%d
- 0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/\nTickets: https
- ://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737029689?mode=w
- idget
+ \nOmdU\nInfo: https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82
+ %d0%b0%d0%b2%d1%80-minotaurus/\nTickets: https://www.kinoheld.de/kino/berl
+ in/kino-krokodil/vorstellung/3737029689?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%
  b2%d1%80-minotaurus/
@@ -279,7 +271,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Kino Krokodil
 DTSTART:20261219T160000Z
 DTEND:20261219T175900Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:a15bb534a8e22fa3b4db@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Ulrike Ottinger\, Österreich / Luxemburg / Deutschland 2026\n
@@ -293,7 +285,7 @@ BEGIN:VEVENT
 SUMMARY:Wiener Blues – The Loneliest Man in Town · Kino Krokodil
 DTSTART:20261219T181000Z
 DTEND:20261219T193600Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:ccb04a31a4711810a1f9@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Tizza Covi\, Rainer Frimmel\, Österreich 2026\ndeutsche Origi
@@ -304,16 +296,16 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
+SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261219T194500Z
 DTEND:20261219T211800Z
-DTSTAMP:20261213T185510Z
-UID:c3722a2bd730a63dab14@kinokalender
+DTSTAMP:20261213T190501Z
+UID:fa61fa3b1cd0b0258acc@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
- hweden 2026\nOmdU (Finnisch mit deutschen UT)\nInfo: https://kino-krokodil
- .de/film/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoh
- eld.de/kino/berlin/kino-krokodil/vorstellung/3737029621?mode=widget
+ hweden 2026\nFinnisch mit deutschen UT\nInfo: https://kino-krokodil.de/fil
+ m/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoheld.de/
+ kino/berlin/kino-krokodil/vorstellung/3737029621?mode=widget
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
@@ -321,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:Das Eichhörnchen (Orava / The Squirrel) · Kino Krokodil
 DTSTART:20261220T134500Z
 DTEND:20261220T151800Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:ff9412761157ccb135c2@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
@@ -332,24 +324,10 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das Eichhörnchen (Oravan / The Squirrel) · Kino Krokodil
-DTSTART:20261220T134500Z
-DTEND:20261220T151800Z
-DTSTAMP:20261213T185510Z
-UID:16bb4b226f5e99b1282a@kinokalender
-CATEGORIES:Kino Krokodil
-DESCRIPTION:Markus Lehmusruusu\, Finnland / Deutschland / Niederlande / Sc
- hweden 2026\nOmdU (Finnisch mit deutschen UT)\nInfo: https://kino-krokodil
- .de/film/das-eichhoernchen-orava-the-squirrel/\nTickets: https://www.kinoh
- eld.de/kino/berlin/kino-krokodil/vorstellung/3737029632?mode=widget
-LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
-URL:https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Минотавр (Minotaurus) · Kino Krokodil
 DTSTART:20261220T153000Z
 DTEND:20261220T175100Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:4ac7013cbf235315cd80@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Andrey Zvyagintsev\, Frankreich / Deutschland / Lettland 2026
@@ -364,7 +342,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang · Kino Krokodil
 DTSTART:20261220T180000Z
 DTEND:20261220T195900Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:c214ca3d8d23bb509ad3@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Peter Badel\, Chris Wright\, Deutschland 2026\ndeutsche Origin
@@ -378,7 +356,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura (Eine letzte Runde) · Kino Krokodil
 DTSTART:20261220T201500Z
 DTEND:20261220T215300Z
-DTSTAMP:20261213T185510Z
+DTSTAMP:20261213T190501Z
 UID:9ca6000a56bbb07990f7@kinokalender
 CATEGORIES:Kino Krokodil
 DESCRIPTION:Francesco Sossai\, Italien / Deutschland 2025\nOmdU\nInfo: htt
@@ -389,47 +367,27 @@ LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spatzenkino – Winterzauber · Kino Krokodil
+SUMMARY:Zugvögel · Kino Krokodil
 DTSTART:20270113T090000Z
 DTEND:20270113T110000Z
-DTSTAMP:20261213T185510Z
-UID:b373f9d9282dec446bf8@kinokalender
+DTSTAMP:20261213T190501Z
+UID:b4f79b69dd2c93b99c83@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Zugvögel (D 1997\, 7 Min.)\; Lolek und Bolek als Tierpfleger 
- (PL 1976\, 9 Min.)\; Trudes Tier – Schneemann (D 2016\, 7 Min.)\nSeries:
-  Spatzenkino\nNur mit Voranmeldung! reservierung@spatzenkino.de\, Tel. 449
-  47 50\nInfo: https://kino-krokodil.de/film/spatzenkino-winterzauber/
+DESCRIPTION:Series: Spatzenkino – Winterzauber\nnur mit Voranmeldung\nIn
+ fo: https://kino-krokodil.de/film/spatzenkino-winterzauber/
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/spatzenkino-winterzauber/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Spatzenkino – Schneevergnügen · Kino Krokodil
-DTSTART:20270210T090000Z
-DTEND:20270210T110000Z
-DTSTAMP:20261213T185510Z
-UID:1846c648d07665bcf88e@kinokalender
-CATEGORIES:Kino Krokodil
-DESCRIPTION:Ringelgasse 19 – Als Svenja einen Schneemann wollte (D 2012
- \, 7 Min.)\; Rex als Schlittschuhläufer (PL 1981\, 9 Min.)\; Kleine Prinz
- essin – Ich will einen Schlitten (GB 2007\, 12 Min.)\nSeries: Spatzenkin
- o\nNur mit Voranmeldung! reservierung@spatzenkino.de\, Tel. 449 47 50\nInf
- o: https://kino-krokodil.de/film/spatzenkino-schneevergnuegen/
-LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
-URL:https://kino-krokodil.de/film/spatzenkino-schneevergnuegen/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Spatzenkino – Frühlingsgefühle · Kino Krokodil
+SUMMARY:Weißt du eigentlich\, wie lieb ich dich hab? – Blauvogels Nest 
+ · Kino Krokodil
 DTSTART:20270303T090000Z
 DTEND:20270303T110000Z
-DTSTAMP:20261213T185510Z
-UID:e7243f54f83200cb474a@kinokalender
+DTSTAMP:20261213T190501Z
+UID:ce0c92e2c4be36dde1e1@kinokalender
 CATEGORIES:Kino Krokodil
-DESCRIPTION:Weißt du eigentlich\, wie lieb ich dich hab? – Blauvogels N
- est (AUS/D 2014\, 11 Min.)\; Der Zaunkönig (Sendung mit der Maus\, 2025\,
-  7 Min.)\; Du iz Tak (USA 2018\, 10 Min.)\; Der Geräuschesammler – Wund
- ersame Samen (GB 2023\, 5 Min.)\nSeries: Spatzenkino\nNur mit Voranmeldung
- ! reservierung@spatzenkino.de\, Tel. 449 47 50\nInfo: https://kino-krokodi
- l.de/film/spatzenkino-fruehlingsgefuehle/
+DESCRIPTION:Series: Spatzenkino – Frühlingsgefühle\nnur mit Voranmeldu
+ ng\nInfo: https://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/
 LOCATION:Kino Krokodil\, Greifenhagener Str. 32\, 10437 Berlin
 URL:https://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/
 END:VEVENT
