@@ -1,0 +1,63 @@
+name: Update calendar
+
+on:
+  schedule:
+    - cron: "17 5,15 * * *"   # twice a day (UTC): ~06:17 and ~16:17 Berlin time in winter
+  workflow_dispatch:           # "Run workflow" button in the Actions tab
+    inputs:
+      force:
+        description: "Re-run the AI on every page, even unchanged ones"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["site/index.html", "sources.yaml", "kinokalender/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Scrape and build
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m kinokalender ${{ inputs.force && '--force' || '' }}
+
+      - name: Save state
+        run: |
+          git config user.name "kinokalender-bot"
+          git config user.email "kinokalender-bot@users.noreply.github.com"
+          git add data site
+          git diff --cached --quiet || git commit -m "Update events $(date -u +'%Y-%m-%d %H:%M')"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
