@@ -5,15 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinokalender Berlin</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎞</text></svg>">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = JSON.parse(localStorage.getItem("kk-theme")); } catch (e) {}
+    var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+  })();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
 <style>
   :root {
     --bg: #f6f3ee; --paper: #fffdf9; --ink: #1c1917; --muted: #78716c;
     --line: #e7e1d8; --accent: #1c1917; --radius: 10px;
-    --fc-border-color: var(--line); --fc-today-bg-color: #fdf4e3;
-    --fc-page-bg-color: var(--paper); --fc-neutral-bg-color: #f3efe8;
-    --fc-list-event-hover-bg-color: #f6f1e8;
+    --on-ink: #fff; --hover: #f3efe8; --soft: #f6f1e8; --today: #fdf4e3;
+    --badge: #b91c1c; --badge-line: #fca5a5; --backdrop: rgba(28,25,23,.45); --shadow: rgba(0,0,0,.25);
+    --fc-border-color: var(--line); --fc-today-bg-color: var(--today);
+    --fc-page-bg-color: var(--paper); --fc-neutral-bg-color: var(--hover);
+    --fc-list-event-hover-bg-color: var(--soft);
+    color-scheme: light;
   }
+  /* ... and dark */
+  :root[data-theme="dark"] {
+    --bg: #12110f; --paper: #1b1916; --ink: #ece7df; --muted: #a29a8f;
+    --line: #34302a; --accent: #ece7df;
+    --on-ink: #1b1916; --hover: #27241f; --soft: #221f1b; --today: #2a2317;
+    --badge: #f87171; --badge-line: #7f1d1d; --backdrop: rgba(0,0,0,.6); --shadow: rgba(0,0,0,.6);
+    color-scheme: dark;
+  }
+  /* venue names: the source colour, lightened in dark mode so it stays readable */
+  .vname { color: var(--c); }
+  :root[data-theme="dark"] .vname { color: color-mix(in srgb, var(--c) 55%, white); }
+  .theme-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px;
+    border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer; }
+  .theme-btn:hover { background: var(--hover); }
+  .header-actions { display: flex; gap: 8px; align-items: center; }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink);
     font: 15px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -33,26 +59,28 @@
   input[type=search] { font: inherit; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px;
     background: var(--paper); min-width: 220px; flex: 0 1 260px; }
   .btn { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--ink);
-    background: var(--ink); color: #fff; cursor: pointer; }
+    background: var(--ink); color: var(--on-ink); cursor: pointer; }
   .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
   #calendar { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
   .fc .fc-toolbar-title { font: 600 20px/1.2 ui-serif, Georgia, serif; }
   .fc .fc-button { background: transparent; color: var(--ink); border: 1px solid var(--line); box-shadow: none !important;
     text-transform: none; font-size: 14px; }
-  .fc .fc-button:hover { background: #f3efe8; color: var(--ink); border-color: var(--line); }
+  .fc .fc-button:hover { background: var(--hover); color: var(--ink); border-color: var(--line); }
   .fc .fc-button:disabled { opacity: .4; background: transparent; color: var(--ink); border-color: var(--line); }
-  .fc .fc-button-primary:not(:disabled).fc-button-active { background: var(--ink); color: #fff; border-color: var(--ink); }
-  .fc .fc-list-day-cushion { background: #f3efe8; }
+  .fc .fc-button-primary:not(:disabled).fc-button-active { background: var(--ink); color: var(--on-ink); border-color: var(--ink); }
+  .fc .fc-list-day-cushion { background: var(--hover); }
+  .fc .fc-list-day-text, .fc .fc-list-day-side-text, .fc .fc-col-header-cell-cushion,
+  .fc .fc-daygrid-day-number, .fc .fc-timegrid-slot-label-cushion, .fc .fc-list-event-time { color: var(--ink); }
   .fc-list-event-title .meta { color: var(--muted); font-size: 13px; margin-left: 6px; }
   .fc-list-event-title .venue { font-size: 12px; font-weight: 600; margin-right: 8px; white-space: nowrap; }
   .row { display: flex; align-items: flex-start; gap: 10px; }
   .row .txt { flex: 1 1 auto; min-width: 0; }
   .ics-btn { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px;
     margin: -6px -4px -6px 0; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
-  .ics-btn:hover, .ics-btn:focus-visible { background: #f0ebe2; color: var(--ink); outline: none; }
+  .ics-btn:hover, .ics-btn:focus-visible { background: var(--hover); color: var(--ink); outline: none; }
   .fc-event { cursor: pointer; }
   .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
-    color: #b91c1c; border: 1px solid #fca5a5; border-radius: 4px; padding: 0 5px; margin-right: 8px; }
+    color: var(--badge); border: 1px solid var(--badge-line); border-radius: 4px; padding: 0 5px; margin-right: 8px; }
   .fc-list-event.cancelled b, .fc-list-event.cancelled .meta { text-decoration: line-through; color: var(--muted); }
   .fc-event.cancelled:not(.fc-list-event) { opacity: .45; }
   .dlg .desc { margin: 0 0 12px; font-size: 14px; white-space: pre-line; }
@@ -61,8 +89,9 @@
   .fc-timegrid-event .fc-event-title { font-size: 11px; line-height: 1.2; }
   .fc-daygrid-event { font-size: 12px; }
   dialog { border: 0; border-radius: 14px; padding: 0; width: min(520px, 92vw); color: var(--ink);
-    box-shadow: 0 20px 60px rgba(0,0,0,.25); }
-  dialog::backdrop { background: rgba(28,25,23,.45); }
+    background: var(--paper); box-shadow: 0 20px 60px var(--shadow); }
+  dialog::backdrop { background: var(--backdrop); }
+  .dlg a:not(.btn) { color: inherit; }
   .dlg { padding: 22px 24px 20px; }
   .dlg .venue { font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: center; }
   .dlg .venue .dot { width: 10px; height: 10px; border-radius: 50%; }
@@ -99,7 +128,10 @@
     <h1 id="title">Kinokalender</h1>
     <div class="updated" id="updated"></div>
   </div>
-  <button class="btn" id="subscribeBtn">Subscribe / .ics</button>
+  <div class="header-actions">
+    <button class="theme-btn" id="themeBtn" type="button"></button>
+    <button class="btn" id="subscribeBtn">Subscribe / .ics</button>
+  </div>
 </header>
 <main>
   <div class="toolbar">
@@ -219,7 +251,7 @@ function listContent(arg) {
   const ev = arg.event.extendedProps, src = sourceMap[ev.source] || {};
   const meta = [ev.language_version, ev.note].filter(Boolean).join(" · ");
   return { html: `<div class="row"><div class="txt">`
-    + `<span class="venue" style="color:${esc(src.color)}">${esc(ev.venue || src.name)}</span>`
+    + `<span class="venue vname" style="--c:${esc(src.color)}">${esc(ev.venue || src.name)}</span>`
     + (ev.cancelled ? `<span class="badge">Cancelled</span>` : "")
     + `<b>${esc(ev.title)}</b>${meta ? `<span class="meta">${esc(meta)}</span>` : ""}</div>`
     + `<button class="ics-btn" type="button" title="Download .ics for this event" `
@@ -273,6 +305,24 @@ function downloadIcs(ev) {
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+// ---- light / dark switch ----
+const ICON_SUN = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>', ICON_MOON = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 7.5 7.5 0 1 0 20 14.5z"/></svg>';
+function setTheme(theme, remember) {
+  document.documentElement.dataset.theme = theme;
+  if (remember) store.set("kk-theme", theme);
+  const btn = document.getElementById("themeBtn");
+  const next = theme === "dark" ? "light" : "dark";
+  btn.innerHTML = theme === "dark" ? ICON_SUN : ICON_MOON;
+  btn.title = btn.ariaLabel = `Switch to ${next} mode`;
+}
+setTheme(document.documentElement.dataset.theme || "light", false);
+document.getElementById("themeBtn").onclick = () =>
+  setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark", true);
+// follow the device setting until the visitor picks a mode
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", e => {
+  if (!store.get("kk-theme", null)) setTheme(e.matches ? "dark" : "light", false);
+});
 
 async function init() {
   try {
