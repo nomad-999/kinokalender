@@ -1,0 +1,14 @@
+name: field notes
+url: https://www.field-notes.berlin/kalender?date=01.%m.%Y   # one page per month
+months: 2                # this month and next month
+color: "#c026d3"
+multi_venue: true
+days_ahead: 28
+hints: >
+  Calendar of contemporary music events at many Berlin venues, one month per page.
+  A date heading like "Dienstag, 01.12.26" (weekday, day.month.two-digit year)
+  applies to all entries below it until the next date heading. Each entry is
+  "17:00 Uhr | Venue name" (the venue is sometimes missing), then the title (a link
+  to the event page: use it as url), then an optional subtitle (use it as
+  description). No street addresses are given: leave address out. Filter menus
+  (Genres, Format, Bezirk) and the month navigation are not events.
