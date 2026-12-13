@@ -7,11 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 13. | 12. | 26 | | | Ackerstraße 169/170 10115 Berlin Mitte | | |
-| | | | | | --- | --- | | Sunday | 17.30 | | | | | | [*web\_asset*](https://ackerstadtpalast.de/) [*place*](https://www.google.com/maps/place/Ackerstra%C3%9Fe+169-170,+10115+Berlin/@52.5297417,13.3940064,17z/data=!3m1!4b1!4m6!3m5!1s0x47a851e58ffc33d9:0x4bf59ec140f1b7f!8m2!3d52.5297385!4d13.3965813!16s%2Fg%2F11c5dyd2v8?entry=ttu) |
-| [Acker Stadt Palast](https://ackerstadtpalast.de/) | | | | | | EMPTY Composition, Video & Light by Matthias Erian https://ackerstadtpalast.de/empty-matthias-erian Doors open: 17:30 / Start 18:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 13. | 12. | 26 | | | Planufer 84, 10967 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Sunday | 18.30 | | | | | | |
 | Melanchthon Church | | | | | | \*\* THIS CONCERT HAS BEEN CANCELED \*\* Juliana Venter : Release tour of Home Galactic. Solo vocal. Released on Sonic transmissions. Recorded in a water tower in Norway. Purely voice with no effects. Sung in 8 languages. Accompanied by traditional South African instruments. Experimental, extended techniques, Vocal instrumentation, folke musikk. https://julianaventer.com/ Tickets 15 euro at the door. Doors open at 18:30 Concert starts 19:00. Funded by Norsk Jazz forum, FFUK , Kulturrådet. | | |

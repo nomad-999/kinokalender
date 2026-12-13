@@ -1,0 +1,729 @@
+<!-- https://spore-initiative.org/en/programming/participate/?tab=calendar -->
+# participate and visit
+
+In Berlin, the Spore House is a space for knowledge sharing. Situated at the intersection of climate justice, ecological regeneration, and learning, Spore welcomes participation in exhibitions, workshops, film screenings, panels, readings, concerts, performances, and many other activities. We engage in activating and sharing marginalized ecological knowledges while fostering open dialogues that cross perspectives, generations, and backgrounds.
+
+**All programs and exhibitions are free of charge.**
+
+Most of our events are open to the public, and few are available by registration only.
+
+Spore Initiative, **[Hermannstraße 86, 12051 Berlin](https://spore-initiative.org/de/ueber-spore/kontakt/)**
+
+**Opening Hours:**
+
+Tuesday – Friday: 3:00 pm – 7:00 pm
+
+Saturday & Sunday: 12:00 pm – 7:00 pm
+
+**Spore Library**
+
+Thursday & Friday: 3:00 pm – 7:00 pm
+
+Saturday & Sunday: 12:00 pm – 7:00 pm
+
+* Calendar
+* Activities and Exhibitions
+
+Filter by
+
+Date
+
+activity
+
+exhibition
+
+2026
+
+December
+
+Mon
+
+Tue
+
+Wed
+
+Thu
+
+Fri
+
+Sat
+
+Sun
+
+**December**2026
+
+Mon
+
+Tue
+
+Wed
+
+Thu
+
+Fri
+
+Sat
+
+Sun
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+24
+
+25
+
+26
+
+27
+
+28
+
+29
+
+30
+
+31
+
+## Sunday, 13. December 2026
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sun 13.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sun 13.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sun 13.12.26 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Udi Raz: JEW. DESPITE GERMANY.
+
+Book Launch and Conversation
+
+Sun 13.12.26 16:00-19:00
+
+Spore hosts
+For free
+For Youths and Adults
+in English
+public](https://spore-initiative.org/en/programming/participate/udi-raz-jew-despite-germany)
+
+## Tuesday, 15. December 2026
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Tue 15.12.26 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Tue 15.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Tue 15.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Tue 15.12.26 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[The Right to Be Us: The fight for Indigenous Rights in the Amazon
+
+Film screening and discussion with Indigenous human rights defender Olivia Bisa
+
+Tue 15.12.26 18:00-20:00
+
+Spore hosts
+For free
+All ages welcome
+in Spanish,With live translation
+public](https://spore-initiative.org/en/programming/participate/the-right-to-be-us-the-fight-for-indigenous-rights-in-the-amazon)
+
+## Wednesday, 16. December 2026
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Wed 16.12.26 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Wed 16.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Wed 16.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Wed 16.12.26 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Thursday, 17. December 2026
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Thu 17.12.26 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Thu 17.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Thu 17.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Thu 17.12.26 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Friday, 18. December 2026
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Fri 18.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Fri 18.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Fri 18.12.26 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Embodied Resistance
+
+Healing Through Movement
+
+Fri 18.12.26 17:30-19:30
+
+Spore hosts
+For free
+For adults
+in English
+open for registration](https://spore-initiative.org/en/programming/participate/embodied-resistance)[An Evening for Children – a Closing Celebration with Rojavida
+
+Panel Discussion, Film Screening, Bazaar, and Concert
+
+Fri 18.12.26 17:30-21:00
+
+Spore hosts
+For free
+All ages welcome
+in German,Kurdish
+public](https://spore-initiative.org/en/programming/participate/an-evening-for-children-a-closing-celebration-by-rojavida)
+
+## Saturday, 19. December 2026
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sat 19.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sat 19.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sat 19.12.26 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Sunday, 20. December 2026
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sun 20.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sun 20.12.26 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sun 20.12.26 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Tuesday, 22. December 2026
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Tue 22.12.26 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Tue 22.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Tue 22.12.26 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Tue 22.12.26 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## 23. December 2026 – 04. January 2027
+
+Winter break
+
+The Spore House is closed over the holidays. Exhibitions and programming resume on Tuesday, January 5, 2027
+
+## Tuesday, 05. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Tue 05.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Tue 05.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Tue 05.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Tue 05.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Wednesday, 06. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Wed 06.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Wed 06.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Wed 06.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Wed 06.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Thursday, 07. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Thu 07.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Thu 07.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Thu 07.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Thu 07.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Friday, 08. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Fri 08.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Fri 08.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Fri 08.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Saturday, 09. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sat 09.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sat 09.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sat 09.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Sunday, 10. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sun 10.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sun 10.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sun 10.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Tuesday, 12. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Tue 12.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Tue 12.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Tue 12.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Tue 12.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+undefined
