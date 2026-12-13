@@ -1,1 +1,264 @@
-x
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinokalender Berlin</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎞</text></svg>">
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
+<style>
+  :root {
+    --bg: #f6f3ee; --paper: #fffdf9; --ink: #1c1917; --muted: #78716c;
+    --line: #e7e1d8; --accent: #1c1917; --radius: 10px;
+    --fc-border-color: var(--line); --fc-today-bg-color: #fdf4e3;
+    --fc-page-bg-color: var(--paper); --fc-neutral-bg-color: #f3efe8;
+    --fc-list-event-hover-bg-color: #f6f1e8;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { max-width: 1180px; margin: 0 auto; padding: 28px 20px 8px; display: flex;
+    flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+  h1 { margin: 0; font: 700 30px/1.1 ui-serif, Georgia, "Times New Roman", serif; letter-spacing: -.01em; }
+  .updated { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  main { max-width: 1180px; margin: 0 auto; padding: 0 20px 40px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 16px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; flex: 1 1 auto; }
+  .chip { display: inline-flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--paper); cursor: pointer; font: inherit; font-size: 14px;
+    color: var(--ink); user-select: none; }
+  .chip .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
+  .chip[aria-pressed="false"] { color: var(--muted); background: transparent; }
+  .chip[aria-pressed="false"] .dot { background: transparent; box-shadow: inset 0 0 0 2px var(--c); }
+  input[type=search] { font: inherit; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--paper); min-width: 220px; flex: 0 1 260px; }
+  .btn { font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--ink);
+    background: var(--ink); color: #fff; cursor: pointer; }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  #calendar { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+  .fc .fc-toolbar-title { font: 600 20px/1.2 ui-serif, Georgia, serif; }
+  .fc .fc-button { background: transparent; color: var(--ink); border: 1px solid var(--line); box-shadow: none !important;
+    text-transform: none; font-size: 14px; }
+  .fc .fc-button:hover { background: #f3efe8; color: var(--ink); border-color: var(--line); }
+  .fc .fc-button:disabled { opacity: .4; background: transparent; color: var(--ink); border-color: var(--line); }
+  .fc .fc-button-primary:not(:disabled).fc-button-active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .fc .fc-list-day-cushion { background: #f3efe8; }
+  .fc-list-event-title .meta { color: var(--muted); font-size: 13px; margin-left: 6px; }
+  .fc-list-event-title .venue { font-size: 12px; font-weight: 600; margin-right: 8px; white-space: nowrap; }
+  .fc-event { cursor: pointer; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+    color: #b91c1c; border: 1px solid #fca5a5; border-radius: 4px; padding: 0 5px; margin-right: 8px; }
+  .fc-list-event.cancelled b, .fc-list-event.cancelled .meta { text-decoration: line-through; color: var(--muted); }
+  .fc-event.cancelled:not(.fc-list-event) { opacity: .45; }
+  .dlg .desc { margin: 0 0 12px; font-size: 14px; white-space: pre-line; }
+  .fc .fc-list-event-title { white-space: normal; overflow-wrap: anywhere; }
+  .fc .fc-list-event-time { white-space: nowrap; width: 1%; }
+  .fc-timegrid-event .fc-event-title { font-size: 11px; line-height: 1.2; }
+  .fc-daygrid-event { font-size: 12px; }
+  dialog { border: 0; border-radius: 14px; padding: 0; width: min(520px, 92vw); color: var(--ink);
+    box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  dialog::backdrop { background: rgba(28,25,23,.45); }
+  .dlg { padding: 22px 24px 20px; }
+  .dlg .venue { font-size: 13px; font-weight: 600; display: flex; gap: 8px; align-items: center; }
+  .dlg .venue .dot { width: 10px; height: 10px; border-radius: 50%; }
+  .dlg h2 { font: 700 22px/1.2 ui-serif, Georgia, serif; margin: 8px 0 4px; }
+  .dlg .when { font-weight: 600; margin-bottom: 12px; }
+  .dlg dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0 0 16px; font-size: 14px; }
+  .dlg dt { color: var(--muted); }
+  .dlg dd { margin: 0; }
+  .dlg .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .dlg a.btn { text-decoration: none; }
+  .sub-list { display: grid; gap: 8px; margin: 10px 0 14px; }
+  .sub-row { display: flex; gap: 8px; align-items: center; justify-content: space-between;
+    padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 14px; }
+  .sub-row .acts { display: flex; gap: 6px; }
+  .sub-row .acts a, .sub-row .acts button { font-size: 13px; padding: 4px 10px; }
+  .hint { color: var(--muted); font-size: 13px; }
+  .empty { padding: 40px; text-align: center; color: var(--muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 24px; }
+    #calendar { padding: 8px; }
+    .fc .fc-toolbar { flex-direction: column; gap: 8px; }
+    input[type=search] { flex: 1 1 100%; }
+    main, header { padding-left: 12px; padding-right: 12px; }
+    .fc .fc-list-event-graphic { display: none; }
+    .fc .fc-list-event td { padding: 8px 10px; }
+    .fc-list-event-title .venue { display: block; margin: 0 0 1px; }
+    .fc-list-event-title .meta { display: block; margin: 2px 0 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">Kinokalender</h1>
+    <div class="updated" id="updated"></div>
+  </div>
+  <button class="btn" id="subscribeBtn">Subscribe / .ics</button>
+</header>
+<main>
+  <div class="toolbar">
+    <div class="chips" id="chips" role="group" aria-label="Cinemas"></div>
+    <input type="search" id="search" placeholder="Search title, series, director…" aria-label="Search">
+  </div>
+  <div id="calendar"></div>
+</main>
+
+<dialog id="eventDlg"><div class="dlg" id="eventBody"></div></dialog>
+<dialog id="subDlg"><div class="dlg">
+  <h2>Add to your calendar</h2>
+  <p class="hint">Subscribing keeps your calendar up to date automatically. In Google Calendar use
+    “Other calendars → + → From URL” and paste the link.</p>
+  <div class="sub-list" id="subList"></div>
+  <div class="actions"><button class="btn ghost" onclick="this.closest('dialog').close()">Close</button></div>
+</div></dialog>
+
+<script>
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const fmtWhen = (s, e, allDay) => {
+  const d = new Date(s), end = new Date(e);
+  const day = d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  if (allDay) return day;
+  const t = x => x.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+  return `${day}, ${t(d)}–${t(end)}`;
+};
+
+let data, calendar, sourceMap = {};
+let hidden = new Set(store.get("kk-hidden", []));
+let query = "";
+
+function matches(ev) {
+  if (hidden.has(ev.source)) return false;
+  if (!query) return true;
+  const hay = [ev.title, ev.series, ev.director, ev.note, ev.language_version, ev.description, ev.venue]
+    .join(" ").toLowerCase();
+  return query.split(/\s+/).every(q => hay.includes(q));
+}
+
+function toFc(ev) {
+  const src = sourceMap[ev.source] || {};
+  return { id: ev.uid, title: (ev.cancelled ? "✕ " : "") + ev.title, start: ev.start, end: ev.end, allDay: ev.all_day,
+    backgroundColor: src.color, borderColor: src.color, classNames: ev.cancelled ? ["cancelled"] : [],
+    extendedProps: ev };
+}
+
+function refresh() {
+  calendar.removeAllEvents();
+  calendar.addEventSource(data.events.filter(matches).map(toFc));
+}
+
+function renderChips() {
+  const el = document.getElementById("chips");
+  el.innerHTML = data.sources.map(s => `<button class="chip" style="--c:${esc(s.color)}" data-id="${esc(s.id)}"
+      aria-pressed="${!hidden.has(s.id)}"><span class="dot"></span>${esc(s.name)}</button>`).join("");
+  el.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    const id = b.dataset.id;
+    hidden.has(id) ? hidden.delete(id) : hidden.add(id);
+    b.setAttribute("aria-pressed", !hidden.has(id));
+    store.set("kk-hidden", [...hidden]);
+    refresh();
+  }));
+}
+
+function showEvent(ev) {
+  const src = sourceMap[ev.source] || {};
+  const where = ev.venue ? [ev.venue, ev.address] : [src.name, src.address];
+  const rows = [["Series", ev.series], ["Director", ev.director], ["Country / year", ev.country_year],
+    ["Version", ev.language_version], ["Note", ev.note], ["Where", where.filter(Boolean).join(", ")],
+    ["Listed by", ev.venue ? src.name : null]]
+    .filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("");
+  document.getElementById("eventBody").innerHTML = `
+    <div class="venue"><span class="dot" style="background:${esc(src.color)}"></span>${esc(ev.venue || src.name)}</div>
+    <h2>${esc(ev.title)}</h2>
+    ${ev.cancelled ? `<div class="badge">Cancelled</div>` : ""}
+    <div class="when">${esc(fmtWhen(ev.start, ev.end, ev.all_day))}</div>
+    ${ev.description ? `<p class="desc">${esc(ev.description)}</p>` : ""}
+    <dl>${rows}</dl>
+    <div class="actions">
+      ${ev.ticket_url ? `<a class="btn" href="${esc(ev.ticket_url)}" target="_blank" rel="noopener">Tickets</a>` : ""}
+      ${ev.url ? `<a class="btn ghost" href="${esc(ev.url)}" target="_blank" rel="noopener">Details</a>` : ""}
+      <button class="btn ghost" id="dlgClose">Close</button>
+    </div>`;
+  const dlg = document.getElementById("eventDlg");
+  document.getElementById("dlgClose").onclick = () => dlg.close();
+  dlg.showModal();
+}
+
+function renderSubscribe() {
+  const base = new URL(".", location.href);
+  const feeds = [{ name: "All cinemas", path: "calendar.ics" },
+    ...data.sources.map(s => ({ name: s.name, path: `ics/${s.id}.ics` }))];
+  document.getElementById("subList").innerHTML = feeds.map(f => {
+    const https = new URL(f.path, base).href;
+    const webcal = https.replace(/^https?:/, "webcal:");
+    return `<div class="sub-row"><span>${esc(f.name)}</span><span class="acts">
+      <a class="btn" href="${esc(webcal)}">Subscribe</a>
+      <button class="btn ghost" data-copy="${esc(https)}">Copy link</button>
+      <a class="btn ghost" href="${esc(https)}" download>Download</a></span></div>`;
+  }).join("");
+  document.querySelectorAll("[data-copy]").forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; }
+    catch { prompt("Copy this link:", b.dataset.copy); }
+  });
+}
+
+function listContent(arg) {
+  const ev = arg.event.extendedProps, src = sourceMap[ev.source] || {};
+  const meta = [ev.language_version, ev.note].filter(Boolean).join(" · ");
+  return { html: `<span class="venue" style="color:${esc(src.color)}">${esc(ev.venue || src.name)}</span>`
+    + (ev.cancelled ? `<span class="badge">Cancelled</span>` : "")
+    + `<b>${esc(ev.title)}</b>${meta ? `<span class="meta">${esc(meta)}</span>` : ""}` };
+}
+
+async function init() {
+  try {
+    const res = await fetch("events.json", { cache: "no-cache" });
+    data = await res.json();
+  } catch (e) {
+    document.getElementById("calendar").innerHTML = `<div class="empty">Couldn't load events.json.</div>`;
+    return;
+  }
+  data.sources.forEach(s => sourceMap[s.id] = s);
+  document.title = data.title;
+  document.getElementById("title").textContent = data.title;
+  const gen = new Date(data.generated);
+  document.getElementById("updated").textContent =
+    `${data.events.length} events · updated ${gen.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
+  renderChips();
+  renderSubscribe();
+
+  const narrow = matchMedia("(max-width: 640px)").matches;
+  calendar = new FullCalendar.Calendar(document.getElementById("calendar"), {
+    initialView: store.get("kk-view", "listTwoWeeks"),
+    locale: "en-gb", firstDay: 1, height: "auto", nowIndicator: true,
+    eventTimeFormat: { hour: "2-digit", minute: "2-digit", hour12: false },
+    slotLabelFormat: { hour: "2-digit", minute: "2-digit", hour12: false },
+    slotMinTime: "10:00:00", slotMaxTime: "26:00:00", dayMaxEvents: 4,
+    headerToolbar: narrow
+      ? { left: "prev,next today", center: "", right: "listTwoWeeks,dayGridMonth" }
+      : { left: "prev,next today", center: "title", right: "listTwoWeeks,timeGridWeek,dayGridMonth" },
+    views: { listTwoWeeks: { type: "list", duration: { days: 14 }, dateAlignment: "day", buttonText: "Programme",
+      displayEventEnd: !narrow, eventContent: listContent } },
+    nextDayThreshold: "06:00:00",   // a 22:15 screening ending after midnight stays on its own day
+    buttonText: { today: "Today", week: "Week", month: "Month" },
+    noEventsContent: "No screenings match your filters.",
+    datesSet: info => store.set("kk-view", info.view.type),
+    eventClick: info => { info.jsEvent.preventDefault(); showEvent(info.event.extendedProps); },
+  });
+  calendar.render();
+  refresh();
+
+  let t;
+  document.getElementById("search").addEventListener("input", e => {
+    clearTimeout(t); t = setTimeout(() => { query = e.target.value.trim().toLowerCase(); refresh(); }, 150);
+  });
+  document.getElementById("subscribeBtn").onclick = () => document.getElementById("subDlg").showModal();
+}
+init();
+</script>
+</body>
+</html>
