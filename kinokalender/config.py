@@ -75,6 +75,11 @@ def load(root: Path) -> tuple[dict, list[dict]]:
     return settings, result
 
 
+# Date codes allowed in a source URL: %Y (2027), %y (27), %m (01), %d (01).
+# "%d" followed by a hex digit is percent-encoding (%D0...), not a date code.
+DATE_CODE = re.compile(r"%(?:[Yym]|d(?![0-9A-Fa-f]))")
+
+
 def source_urls(src: dict, today: date) -> list[str]:
     """The page(s) to read for a source. A URL containing date codes like
     %d.%m.%Y is filled in for the 1st of this month and, with `months: N`,
@@ -83,11 +88,14 @@ def source_urls(src: dict, today: date) -> list[str]:
     months = int(src.get("months", 1))
     out = []
     for url in urls:
-        if "%" not in url:
+        if not DATE_CODE.search(url):
             out.append(url)
             continue
         y, m = today.year, today.month
         for _ in range(max(months, 1)):
-            out.append(date(y, m, 1).strftime(url))
+            first = date(y, m, 1)
+            # Only the date codes are filled in, so percent-encoded parts of a
+            # URL (%20, %C3%BC) stay as they are.
+            out.append(DATE_CODE.sub(lambda c: first.strftime(c.group(0)), url))
             y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     return out
