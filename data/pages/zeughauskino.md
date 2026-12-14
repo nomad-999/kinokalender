@@ -81,30 +81,8 @@ Heute
 
 Filter zurücksetzen
 
-96 Ergebnisse
+94 Ergebnisse
 
-* Sonntag
-
-13.
-
-Dezember
-
-16.00 Uhr
-
-Heim Weh
-
-## [Die Martinsklause](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14897/)
-
-+ **Land und Jahr:** BRD 1951
-+ **Format:** 35mm
-* 18.30 Uhr
-
-Heim Weh
-
-## [Das Schweigen im Walde](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14899/)
-
-+ **Land und Jahr:** BRD 1976
-+ **Format:** 35mm
 * Montag
 
 14.
@@ -322,13 +300,7 @@ Berlin.Dokument
 ## [Der Platz](https://www.dhm.de/zeughauskino/vorfuehrung/der-platz-15022/)
 
 Mit Vorprogramm
-* Sonntag
-
-17.
-
-Januar
-
-18.00 Uhr
+* 18.00 Uhr
 
 Ich gehöre niemand
 
@@ -564,13 +536,7 @@ Wiederentdeckt
 
 + **Land und Jahr:** D 1919
 + **Format:** DCP
-* Freitag
-
-05.
-
-Februar
-
-20.00 Uhr
+* 20.00 Uhr
 
 Im Verborgenen
 
@@ -590,7 +556,13 @@ Im Verborgenen
 ## [Taivasta vasten](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14925/)
 
 Mit Vorprogramm
-* 20.00 Uhr
+* Samstag
+
+06.
+
+Februar
+
+20.00 Uhr
 
 Im Verborgenen
 
@@ -828,13 +800,7 @@ Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
 + **Land und Jahr:** BRD 1989
 + **Format:** DCP
-* Samstag
-
-27.
-
-Februar
-
-20.00 Uhr
+* 20.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -857,7 +823,13 @@ Umstrittene Verwandtschaft
 + **Land und Jahr:** D 2007
 + **Sprachfassung:** OmU
 + **Format:** DCP
-* 18.00 Uhr
+* Sonntag
+
+28.
+
+Februar
+
+18.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -954,13 +926,7 @@ Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 + **Format:** Digital SDDokumentarisch Arbeiten: Herz Frank – Am Anfang war das Chaos
 /
 Dokumentarisch Arbeiten: Johan van der Keuken – Wirklichkeit für einen Augenblick
-* Sonntag
-
-07.
-
-März
-
-18.00 Uhr
+* 18.00 Uhr
 
 moving history
 
@@ -1203,13 +1169,7 @@ moving history
 
 + **Land und Jahr:** 2025 D
 + **Format:** DCP
-* Samstag
-
-27.
-
-März
-
-20.00 Uhr
+* 20.00 Uhr
 
 moving history
 
@@ -1231,7 +1191,13 @@ moving history
 
 + **Land und Jahr:** D 2025
 + **Format:** DCP
-* 20.00 Uhr
+* Sonntag
+
+28.
+
+März
+
+20.00 Uhr
 
 moving history
 

@@ -43,19 +43,19 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 ### Spielfilm
 
-[Ulrike Ottinger:
-
-#### Die Blutgräfin (OmU)](https://lichtblick-kino.org/die-blutgraefin/)
-
-[#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
-
 [#### Barrio Triste (OmU)](https://lichtblick-kino.org/barrio-triste/)
 
 [#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
 
+[#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
+
 [Mike Leigh:
 
 #### Career Girls (OmU)](https://lichtblick-kino.org/career-girls/)
+
+[Ulrike Ottinger:
+
+#### Die Blutgräfin](https://lichtblick-kino.org/die-blutgraefin/)
 
 [#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
 
@@ -65,7 +65,7 @@ Wim Wenders:
 
 #### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
 
-[#### La bola negra (OmeU)](https://lichtblick-kino.org/la-bola-negra/)
+[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [#### Grandfilm RE:VISITED
 
@@ -93,11 +93,9 @@ David Lynch:
 
 #### Mulholland Drive (OmU)](https://lichtblick-kino.org/mulholland-drive-wa/)
 
+[#### The Fence (OmU)](https://lichtblick-kino.org/the-fence/)
+
 ### Dokumentarfilm
-
-[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-
-[#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
 
 [#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
 
@@ -119,7 +117,11 @@ The Story of Reality Asylum](https://lichtblick-kino.org/special/26-12-14-sw-bt-
 
 [#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
 
+[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
+
 [#### Biermann](https://lichtblick-kino.org/biermann/)
+
+[#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
 
 [Florentina Holzinger:
 
@@ -163,59 +165,23 @@ Das achtung berlin filmfestival präsentiert:
 
 ### Kinderfilm
 
-[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
-
 [Animationsfilm für die ganze Familie
 
 #### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
+
+[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
 ### Animationsfilm
 
-[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
-
 [Animationsfilm für die ganze Familie
 
 #### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
+
+[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
 ---
 
 heute:
-
-#### So 13.12.
-
-[13:30
-
-Animationsfilm für die ganze Familie
-
-Papayas große Reise
-
-Tickets](https://lichtblick-kino.org/papayas-grosse-reise/)
-[15:00
-
-Berlin – Filme der Stadt
-
-Übergang – Ein Film für Thomas Heise
-
-Tickets](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-[17:15
-
-Einar Schleef – Ich habe kein Deutschland gefunden
-
-Tickets](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
-[19:00
-
-Die Blutgräfin (OmU)
-
-in Anwesenheit der Filmemacherin Ulrike Ottinger
-
-Tickets](https://lichtblick-kino.org/die-blutgraefin/)
-[21:30
-
-Le città di pianura – Eine letzte Runde (OmU)
-
-Tickets](https://lichtblick-kino.org/le-citta-di-pianura/)
-
----
 
 #### Mo 14.12.
 
@@ -720,6 +686,65 @@ Grandfilm Re:visited
 Lebewohl, meine Konkubine (OmU)
 
 Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
+
+---
+
+#### Mo 04.01.
+
+[18:00
+
+Vaterland (OmeU)
+
+Tickets](https://lichtblick-kino.org/vaterland/)
+[19:30
+
+The Fence (OmU)
+
+Tickets](https://lichtblick-kino.org/the-fence/)
+[21:30
+
+La bola negra (OmU)
+
+Tickets](https://lichtblick-kino.org/la-bola-negra/)
+
+---
+
+#### Di 05.01.
+
+[17:30
+
+Biermann
+
+Tickets](https://lichtblick-kino.org/biermann/)
+[19:30
+
+The Fence (OmU)
+
+Tickets](https://lichtblick-kino.org/the-fence/)
+
+---
+
+#### Mi 06.01.
+
+[18:00
+
+Helene Weigel – Revolutionärin im Rampenlicht
+
+Tickets](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
+[20:00
+
+The Fence (OmU)
+
+Tickets](https://lichtblick-kino.org/the-fence/)
+[22:00
+
+Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
+
+*Wim Wenders:*
+
+Der Himmel über Berlin (OmeU)
+
+Tickets](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
 
 ---
 

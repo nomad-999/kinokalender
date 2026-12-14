@@ -128,7 +128,6 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9825)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/die-klage-der-kaiserin-6102/calendar.ics)
 * Fri 18.12. 20:00
-+ Sun 13.12. 20:00
 
 [Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
 

@@ -6,32 +6,6 @@ Titel, Sprache
 
 Regisseur\*in
 
-So. 13.12.
-
-20:45 Uhr
-
-## Das Eich­hörn­chen (Ora­va / The Squirrel)
-
-, OmdU
-
-Mar­kus Lehmusruusu
-
-[Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737025245?mode=widget)
-Mehr Infos
-
-[zu den Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737025245?mode=widget)
-[Alle Termine](https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/)
-
-Finn­land / Deutsch­land / Nie­der­lan­de / Schwe­den 2026, 93 min, Fin­nisch mit deut­schen UT
-
-Regie: Mar­kus Leh­mus­ru­usu *Finn­lands offi­zi­el­ler Bei­trag für die Aca­de­my Awards® – Bes­ter inter­na­tio­na­ler Spielfilm*
-
-In einer Zukunft ohne Natur und Tie­re ent­deckt Pasi, ein ein­sa­mer, gut­her­zi­ger Desi­gner von syn­the­ti­schen Tie­ren, zufäl­lig das letz­te leben­de Eich­hörn­chen der Welt. Pasi beschließt, sich über die Regeln hin­weg­zu­set­zen und dem Eich­hörn­chen zu hel­fen, aber die Din­ge lau­fen nicht ganz so, wie Pasi es geplant hat­te – das Eich­hörn­chen wird depres­siv, und Pasi ver­liebt sich.
-
-*„Leh­mus­ru­usu erschafft eine fas­zi­nie­ren­de Welt, indem er eine durch­ge­styl­te Zukunft mit einer ver­trau­ten Par­al­lel­rea­li­tät ver­knüpft. Der Film bewegt sich zwi­schen bis­si­ger Sati­re, dem Por­trät einer auto­ri­tä­ren Dys­to­pie und einer zar­ten Roman­ze – wobei das Eich­hörn­chen selbst am Ende kaum noch eine Rol­le spielt. Trotz sei­nes Titels ist THE SQUIR­REL eher eine Natur­do­ku­men­ta­ti­on über das mensch­li­che Dasein.”* *(Kai­su Ter­vo­nen, Mid­night Sun Film Fes­ti­val 2026)*
-
-*„Trotz zahl­rei­cher War­nun­gen fiel die Wahl für die drit­te Haupt­fi­gur des Films auf ein Eich­hörn­chen. Nach­dem der ers­te Tier­trai­ner sich auf­grund der schwie­ri­gen Trai­nier­bar­keit der Eich­hörn­chen gewei­gert hat­te, mit ihnen zu arbei­ten, fan­den wir schließ­lich über unse­ren deut­schen Kopro­du­zen­ten den erfah­re­nen unga­ri­schen Tier­trai­ner Árpád Halá­sz. Bald dar­auf hat­te er bereits drei geeig­ne­te Ret­tungs­eich­hörn­chen aus Ita­li­en gefun­den, die er für die Rol­le zu trai­nie­ren begann. Die Dreh­ar­bei­ten mit den Eich­hörn­chen waren vol­ler über­ra­schen­der Wen­dun­gen und erfor­der­ten von der gesam­ten Film­crew viel Geduld. Zu unse­rem Glück bau­te das Eich­hörn­chen vom ers­ten Tref­fen an gera­de zu Miro Lop­per, dem Dar­stel­ler der Haupt­rol­le, die stärks­te Bin­dung auf. Gleich­zei­tig ver­deut­lich­te die Arbeit mit die­sen sen­si­blen und instinkt­ge­steu­er­ten Wild­tie­ren eine der Kern­ideen des Films: Der Mensch kann und soll nicht alles kon­trol­lie­ren.“* *(Mar­kus Lehmusruusu)*
-
 Mo. 14.12.
 
 17:10 Uhr

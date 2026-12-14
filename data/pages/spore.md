@@ -128,48 +128,6 @@ Sun
 
 31
 
-## Sunday, 13. December 2026
-
-[Fractured Lifeworlds
-
-Ovaherero and Nama Claims for Intergenerational Justice
-
-Sun 13.12.26 12:00-19:00
-
-For free
-All ages welcome
-in German,in English
-public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
-
-Shaping Spaces for Gathering and Learning
-
-Sun 13.12.26 12:00-19:00
-
-For free
-All ages welcome
-in German,multilingual
-public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
-
-Songs of Refusal, Thread Returnings |
-نسيج ألحان العصيان والعودة
-
-Sun 13.12.26 12:00-19:00
-
-For free
-All ages welcome
-in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Udi Raz: JEW. DESPITE GERMANY.
-
-Book Launch and Conversation
-
-Sun 13.12.26 16:00-19:00
-
-Spore hosts
-For free
-For Youths and Adults
-in English
-public](https://spore-initiative.org/en/programming/participate/udi-raz-jew-despite-germany)
-
 ## Tuesday, 15. December 2026
 
 [BEWEGUNGSBAUSTELLE
@@ -720,6 +678,47 @@ Songs of Refusal, Thread Returnings |
 نسيج ألحان العصيان والعودة
 
 Tue 12.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Wednesday, 13. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Wed 13.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Wed 13.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Wed 13.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Wed 13.01.27 15:00-19:00
 
 For free
 All ages welcome

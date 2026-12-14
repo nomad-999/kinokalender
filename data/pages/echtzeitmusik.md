@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[techzsikeitmu](https://www.echtzeitmusik.de/index.php)
+[zechteitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,21 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 13. | 12. | 26 | | | Richardstraße 31, 12043 Berlin Neukölln | | |
-| | | | | | --- | --- | | Sunday | 20.00 | | | | | | |
-| Alter Roter Löwe | | | | | | Hannes Buder & The Italian Brotherhood Hannes Buder - cello Giuseppe Bottiglieri - doublebass Silvio Annese - drums Record Release Tour // Birds (2026, Not Two Records) https://hannesbuder.de/index.php/project/brotherhood/ https://nottworecords.org/mw2001.html Doors 19:30, Concert 20:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 13. | 12. | 26 | | | Veteranenstraße 21, 10119 Berlin Mitte | | |
-| | | | | | --- | --- | | Sunday | 20.00 | | | | | | |
-| Lettrétage | | | | | | \*\* THIS CONCERT HAS BEEN CANCELED \*\* Sonic Tracers and Lucy Zhao Sonic Borderlines 2026 – Listening Series New Performance Practice through Cross-Listening In Sonic Borderlines, musicians from different cultures and disciplines devote themselves to learning listening practices from each other’s respective traditions. The concerts focus on the act of listening, which is explored through musical metaphors. Claudia van Hasselt | Mezzosopran Bakr Khleifi | Oud Mathis Mayr | Cello Jeremy Woodruff | bari Saxophon, Bansuri, Ney Lucy Zhao, | Pipa Works by Yiran Zhao, Zeynep Ayşe Hatipoğlu, Jeremy Woodruff, Mathis Mayr, Bakr Khleifi Doors 19:30, Concert 20:00 Tickets 10 / red. 7 € Info: www.sonicborderlines.org | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 13. | 12. | 26 | | | Börnestraße 43/45 13086 Berlin | | |
-| | | | | | --- | --- | | Sunday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=73) [*web\_asset*](http://studioboerne45.de/) [*place*](https://www.google.com/maps/place/B%C3%B6rnestra%C3%9Fe+43-45,+13086+Berlin/@52.5509035,13.4478739,18z/data=!3m1!4b1!4m6!3m5!1s0x47a84de85750d863:0xd668c55c3ff3a6dd!8m2!3d52.5509019!4d13.4491614!16s%2Fg%2F11c28fwcww?entry=ttu) |
-| [studioboerne45](https://www.echtzeitmusik.de/index.php?page=venue&id=73) | | | | | | Andreas Voccia > Modular Synthesizer Alexander Frangangenheim > Kontrabass Sascha Henkel > Gitarre Tobias Delius > Tenorsaxophon, Klarinette Christian Lillinger > Schlagzeug Donation | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 14. | 12. | 26 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
 | [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Hannes Buder & The Italian Brotherhood (BER/IT) Hannes Buder - cello, guitar Giuseppe Bottiglieri - double bass Silvio Annese - drums Ombra (IT/MX/BER) Giuseppe Bottiglieri - double bass, electronics Ismael Darszon-López - overhead projector, analogue and digital visuals Kapno & Alexz Grieco - modular synthesizer, no-input mixing, performance (BER) Poko Cox (DJ-Set) Doors: 19:00 | Start 20: 00 | Donation Based | | |
@@ -152,6 +137,11 @@
 | [Sowieso](https://www.echtzeitmusik.de/index.php?page=venue&id=36) | | | | | | TOMA CHOCOLATE! #27 Alexandra Cárdenas, MOSSWAVE (live coding improvisation) Lucio Capece, 7 DA melodies for electric guitar, tuned field recordings and pulses Doors 20:00 / Start 20:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 18. | 12. | 26 | | | Kastanienallee 77, 10435 Berlin | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| untergrün | | | | | | untergrün #00048 Sofia Salvo and Eli Piña saxophon duo peek Siri Salminen - dance, choreography, improvisation, neo-flamenco Samuel Hall - drums, percussion, objects Clementi/Stern Anna Clememti - Voice & Performance Thomas Stern - Sound | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 19. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
 | | | | | | --- | --- | | Saturday | 12.00 | | | | | | |
 | Kapelle99 | | | | | | Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 More information https://studioeuler.com/sonicshift | | |
@@ -267,6 +257,11 @@
 | Dorfkirche Heiligensee | | | | | | Jack Day (organ, improvised) Buster Keaton´s silent comedy "Sherlock Jr." (1924) with improvised live music on the organ, in the series Heiligenseer Kirchenmusiken. Free entry, collection at the exit. | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 10. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 12. | 01. | 27 | | | Invalidenstraße 117, 10115 Berlin | | |
 | | | | | | --- | --- | | Tuesday | 20.30 | | | | | | |
 | Kunstfabrik Schlot | | | | | | Inside… Rieko Okuda // One artist - two projects Rieko Okuda Solo Rieko Okuda – piano, electronics Banquet of Consequences Pierre Borel – alto saxophone Tobias Delius – tenor saxophone Anil Eraslan – cello Rieko Okuda – piano Antonio Borghini – bass Steve Heather – drums Eintritt: 15 € / 10 € Gefördert von: Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt | | |
@@ -275,6 +270,11 @@
 | | 16. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |
 | | | | | | --- | --- | | Saturday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=71) [*web\_asset*](https://liebig12.net/about/) [*place*](https://www.google.com/maps/place/Liebigstra%C3%9Fe+12,+10247+Berlin/@52.5175116,13.4545018,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e671906e453:0x93a293c95a04d368!8m2!3d52.5175084!4d13.4570767!16s%2Fg%2F11bw4j40jk?entry=ttu) |
 | [Liebig12](https://www.echtzeitmusik.de/index.php?page=venue&id=71) | | | | | | performative sonic afternoon with The Field Recording Duo (JDZazie & Peter Cusack) Ingolfur Vilhjalmsson (clarinet) / Benjamin Flesser (electronices)\_Duo Mat Pogo (voice electronics) https://jdzazie.tumblr.com/thefieldrecordingduo https://www.ingolfurvilhjalmsson.com https://benjaminflesser.bandcamp.com https://www.burpenterprise.com/burp/units/mat-pogo/mat-pogo-biography/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Industriesalon Schöneweide | | | | | | Sassoon/Kellers Julie Sassoon - piano Willi Kellers - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 20. | 01. | 27 | | | tik - Theater im Kino, Rigaerstraße 77, 10247 Berlin | | |
@@ -287,6 +287,11 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Camatta/ Van Huffel & Mixed Martial Arts Set 1: Camatta/ Van Huffel Peter Van Huffel - saxophone Simon Camatta - drums Set 2: Mixed Martial Arts Lina Allemano - trumpet Matthias Müller - trombone Ulf Mengersen - double bass | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 24. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Industriesalon Schöneweide | | | | | | Basement Berlin Silke Eberhard - alto saxophone, bass clarinet Gebhard Ullmann - tenor saxophone Jerome Bugnon - trombone Igor Spalatti - bass Mia Ohlmeier - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 29. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Hamburger Bahnhof | | | | | | Alva Noto / Christian Fennesz CONTINUUM - In the Spirit of Ryuichi Sakamoto Beide Künstler verband eine enge und langjährige kreative Beziehung mit Sakamoto. Alva Noto, das Pseudonym des in Berlin lebenden Musikers und Künstlers Carsten Nicolai, arbeitete über viele Jahre mit ihm zusammen und veröffentlichte mit ihm insgesamt acht Alben, darunter die wegweisenden Werke Vrioon, Insen und Revep. Der in Wien lebende Komponist und Musiker Christian Fennesz, einer der Pioniere der Glitch-Musik, entwickelte mit Sakamoto einen ebenso eigenständigen künstlerischen Dialog. Gemeinsam veröffentlichten sie drei Alben und gingen mehrfach auf Tournee. Mit CONTINUUM finden die beiden Musiker erneut zusammen, um den kollaborativen Geist weiterzuführen, der ihre Zusammenarbeit mit Sakamoto geprägt hat. Dabei geht es nicht allein darum, die Vergangenheit zu reflektieren, sondern vielmehr darum, sein künstlerisches Vermächtnis als offenes Feld neuer Möglichkeiten zu begreifen – als lebendige Inspirationsquelle für neue Formen des musikalischen Ausdrucks. Die Performance entfaltet sich als eine ununterbrochene klangliche Reise, auf der elektronische Texturen, subtile Transformationen und immersive Klanglandschaften organisch ineinander übergehen. Klang, Video, Licht und Bühnendesign verbinden sich zu einem multisensorischen Erlebnis, in dem die visuellen und akustischen Dimensionen untrennbar miteinander verwoben sind. Tickets: 35 € / ermäßigt 25 € https://www.reservix.de/p/reservix/group/558097 | | |
@@ -297,6 +302,11 @@
 | Hamburger Bahnhof | | | | | | Alva Noto / Christian Fennesz CONTINUUM - In the Spirit of Ryuichi Sakamoto Beide Künstler verband eine enge und langjährige kreative Beziehung mit Sakamoto. Alva Noto, das Pseudonym des in Berlin lebenden Musikers und Künstlers Carsten Nicolai, arbeitete über viele Jahre mit ihm zusammen und veröffentlichte mit ihm insgesamt acht Alben, darunter die wegweisenden Werke Vrioon, Insen und Revep. Der in Wien lebende Komponist und Musiker Christian Fennesz, einer der Pioniere der Glitch-Musik, entwickelte mit Sakamoto einen ebenso eigenständigen künstlerischen Dialog. Gemeinsam veröffentlichten sie drei Alben und gingen mehrfach auf Tournee. Mit CONTINUUM finden die beiden Musiker erneut zusammen, um den kollaborativen Geist weiterzuführen, der ihre Zusammenarbeit mit Sakamoto geprägt hat. Dabei geht es nicht allein darum, die Vergangenheit zu reflektieren, sondern vielmehr darum, sein künstlerisches Vermächtnis als offenes Feld neuer Möglichkeiten zu begreifen – als lebendige Inspirationsquelle für neue Formen des musikalischen Ausdrucks. Die Performance entfaltet sich als eine ununterbrochene klangliche Reise, auf der elektronische Texturen, subtile Transformationen und immersive Klanglandschaften organisch ineinander übergehen. Klang, Video, Licht und Bühnendesign verbinden sich zu einem multisensorischen Erlebnis, in dem die visuellen und akustischen Dimensionen untrennbar miteinander verwoben sind. Tickets: 35 € / ermäßigt 25 € https://www.reservix.de/p/reservix/group/558097 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 31. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Industriesalon Schöneweide | | | | | | Duo Biłat/Kouaté Julia Biłat - cello Dudù Kouaté - percussion Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 31. | 01. | 27 | | | Alt-Stralau 68, 10245 Berlin | | |
 | | | | | | --- | --- | | Sunday | 19.00 | | | | | | |
 | Neue Zukunft | | | | | | METZGERTHERAPIE presents FENNESZ LIVE Fennesz – Live The Nent – AV Live Munsha + Skrei – AV Live An evening exploring experimental electronics, ambient, drone, electroacoustic sound and immersive audiovisual performances. Tickets: €20 / Limited capacity of 100 https://ra.co/events/2588270 | | |
@@ -305,6 +315,11 @@
 | | 31. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Sunday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" GÂT Isabelle Duthoit (FR): voice, clarinet Claudia Ulla Binder (CH): piano Alexander Frangenheim (DE): double bass Joe Hertenstein (DE): drums, percussion Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/gat/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 07. | 02. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Industriesalon Schöneweide | | | | | | ANDREAS WILLERS – EXTENSIONS Andreas Willers – guitar Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 11. | 02. | 27 | | | Gierkeplatz 4, 10585 Berlin Charlottenburg (U7 Richard-Wagner-Platz) | | |
