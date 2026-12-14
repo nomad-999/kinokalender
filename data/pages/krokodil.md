@@ -8,56 +8,6 @@ Regisseur\*in
 
 Mo. 14.12.
 
-17:10 Uhr
-
-## Wie­ner Blues – The Lone­liest Man in Town
-
-Tiz­za Covi, Rai­ner Frimmel
-
-[Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737025431?mode=widget)
-Mehr Infos
-
-[zu den Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3737025431?mode=widget)
-[Alle Termine](https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/)
-
-Öster­reich 2026, 86 min, deut­sche Originalfassung
-
-Regie: Tiz­za Covi, Rai­ner Frimmel
-
-Frü­her stand Al Cook fast jeden Abend auf der Büh­ne, doch seit dem Tod sei­ner gelieb­ten Frau lebt der Musi­ker allein in sei­ner Wie­ner Alt­bau­woh­nung – umge­ben von Schall­plat­ten, Video­kas­set­ten und Erin­ne­run­gen. Hier scheint die Zeit still­zu­ste­hen, wäh­rend sich drau­ßen die Welt wei­ter­dreht und der Blues, der ihm alles bedeu­tet, lang­sam in Ver­ges­sen­heit gerät. Als skru­pel­lo­se Immo­bi­li­en­haie das Haus abrei­ßen wol­len und ihn unsanft aus der Woh­nung drän­gen, steht Al vor den Scher­ben sei­ner Exis­tenz. Doch was als Kata­stro­phe beginnt, ent­puppt sich all­mäh­lich als Chan­ce für einen Neu­an­fang. Mit Charme, Humor und viel Musik erzählt das preis­ge­krön­te Regie­duo Tiz­za Covi und Rai­ner Frim­mel von Lebens­träu­men, Ein­sam­keit und unge­bro­che­nen Lei­den­schaf­ten. In der Haupt­rol­le die­ser warm­her­zi­gen Komö­die mit stark auto­bio­gra­fi­schen Zügen glänzt kein Gerin­ge­rer als Öster­reichs Blues-Legen­de Al Cook.
-
-*„Über­haupt ist die­ser (real exis­tie­ren­de) Alo­is Koch, oder viel­mehr Al Cook, ein Glücks­fall für den Film. Die Stim­me schon leicht brü­chig, die Hän­de nicht mehr ganz treff­si­cher auf den Sai­ten begeg­net er sei­nem Schick­sal mit stoi­scher Gelas­sen­heit und unge­bro­che­nem Lebens­wil­len – ein ech­tes Wie­ner Ori­gi­nal, wie sie schon häu­fi­ger in den Fil­men von Tiz­za Covi und Rai­ner Frim­mel auf­tauch­ten. Sei­ne Sehn­sucht nach den Ver­ei­nig­ten Staa­ten ist einer­seits rüh­rend, hat aber ande­rer­seits so wenig mit den Rea­li­tä­ten in den USA (zumal seit Beginn der zwei­ten Amts­zeit von Donald Trump) zu tun, dass man dem Mann am liebs­ten zuru­fen möch­te, dass er die Donau nicht gegen den Mis­sis­sip­pi ein­tau­schen möge. (…)*
-
-*Und Cook / Koch selbst reiht sich naht­los ein in die lan­ge Rei­he von Figu­ren aus ihren vor­he­ri­gen Fil­men, die häu­fig Musi­ker, sind, Zir­kus­ar­tis­ten, fah­ren­dem Volk oder Schau​spie​ler\*in​nen. Dabei liegt dem Regie­duo wenig am Glanz und Gla­mour, der sich damit ver­bin­det. Viel­mehr zei­gen sie vol­ler Lie­be zu den von ihnen Por­trä­tier­ten all die Faden­schei­nig­kei­ten und Brü­che inner­halb eines Lebens, das die­se Men­schen ohne Rück­sicht auf mate­ri­el­le Sicher­hei­ten der Kunst gewid­met haben. Ihnen gilt all ihre Auf­merk­sam­keit, all ihre Lie­be. Dass es ihnen immer wie­der gelingt, so groß­ar­ti­ge, ganz eige­ne, unge­heu­er humor­vol­le und zugleich berüh­ren­de Fil­me über ech­te (Über​-)Le​bens​künst​ler wie Alo­is Koch zu machen, macht Tiz­za Covi und Rai­ner Frim­mel zu Aus­nah­me­erschei­nun­gen und ihre Fil­me zu ganz kost­ba­ren Schät­zen, die man mit all ihre Her­zens­wär­me und ihre Empa­thie nicht mis­sen möch­te.“* *(Joa­chim Kurz, kino​-zeit​.de)*
-
-Mo. 14.12.
-
-19:00 Uhr
-
-## DEFA-Stif­tung prä­sen­tiert | Wie­der­ent­deckt: So vie­le Träume
-
-– Einführung: Philip Zengel (DEFA-Stiftung)
-
-Hei­ner Carow
-
-[Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3729895199?mode=widget)
-Mehr Infos
-
-[zu den Tickets](https://www.kinoheld.de/kino/berlin/kino-krokodil/vorstellung/3729895199?mode=widget)
-[Alle Termine](https://kino-krokodil.de/film/defa-stiftung-praesentiert-wiederentdeckt-so-viele-traeume/)
-
-DDR 1986, 35mm, 86 min, deut­sche Originalfassung
-
-Regie: Hei­ner Carow
-
-Nach sie­ben Jah­ren unge­woll­ter Regie­pau­se mel­de­te sich Hei­ner Carow 1986 mit einem Film zurück, der im DDR-Kino einen eige­nen Ton setz­te: SO VIE­LE TRÄU­ME war ein Gegen­ent­wurf zu ande­ren DEFA-Gegen­warts­fil­men die­ser Zeit. Statt natu­ra­lis­ti­scher All­tags­bil­der aus der DDR öff­ne­te Carow psy­cho­lo­gisch-phi­lo­so­phi­sche Räu­me – ein Film im „Schwe­be­zu­stand“, der vie­le Fra­gen auf­wirft, ohne ein­fa­che Lösun­gen bereitzuhalten.
-
-Im Zen­trum steht eine Ordens­ver­lei­hung, die die Haupt­fi­gur (Jut­ta Wacho­wi­ak) in einen beson­de­ren see­li­schen Zustand ver­setzt. In ihren Gedan­ken ver­sun­ken, beginnt sie zu reflek­tie­ren – und trifft im Zug auf ihre Toch­ter (Dag­mar Man­zel), die sie einst zurück­ge­las­sen hat­te, um aus alten Struk­tu­ren aus­zu­bre­chen. In kur­zer Zeit ver­dich­tet sich das Gesche­hen zu einem Pan­ora­ma extre­mer Gefühls­be­we­gun­gen: Nicht line­ar erzählt, durch­zo­gen von Traum­se­quen­zen und Erin­ne­rungs­fet­zen, ver­han­delt der Film den Anspruch von Frau­en ver­schie­de­ner Gene­ra­tio­nen auf ein selbst­be­stimm­tes Leben – und fragt nach dem Preis von Selbstverwirklichung.
-
-Carow ver­stand den Film – nach DIE LEGEN­DE VON PAUL UND PAU­LA und BIS DASS DER TOD EUCH SCHEI­DET – als drit­ten Teil einer Tri­lo­gie über weib­li­che Lebens­ent­wür­fe. SO VIE­LE TRÄU­ME lös­te hef­ti­ge Publi­kums­de­bat­ten aus – ein Mei­nungs­spek­trum von Zustim­mung über Ver­un­si­che­rung bis zum Pro­test. Genau die­se Rei­bung woll­te Carow: „Ich wür­de mich freu­en, wenn die Leu­te aus dem Kino gehen, über ihr Leben nach­den­ken und sagen: Die­se Frau wir​d’s schon machen, und ich wer​d’s auch machen.“ (Phil­ip Zen­gel, DEFA-Stiftung)
-
-Mo. 14.12.
-
 21:00 Uhr
 
 ## Das Eich­hörn­chen (Ora­va / The Squirrel)
