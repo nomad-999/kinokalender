@@ -10,9 +10,9 @@ submit
 Cinema
 * Event types
 
-Event with guests
-
 Programmes for children & youth
+
+Event with guests
 * Movie series
 
 Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
@@ -24,8 +24,6 @@ Flipbook cinema – Program for Children
 Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble
 
 70 mm: GREMLINS
-
-Condition Report #18: HEAVEN-6-BOX
 
 Date
 
@@ -54,23 +52,8 @@ Next month
 
 Reset filters
 
-## Found 26 results
+## Found 25 results
 
-* Mon 14.12. 20:00
-
-[Condition Report #18: HEAVEN-6-BOX](https://www.arsenal-berlin.de/en/cinema/film-series/condition-report-18-heaven-6-box/)
-
-### [Heaven-6-Box](https://www.arsenal-berlin.de/en/cinema/film-screening/heaven-6-box-6094/)
-
-Hiroyuki Oki Japan 1996
-
-Introduced by Juan González
-
-16 mm Without dialogue 60 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9821)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/heaven-6-box-6094/calendar.ics)
 * Tue 15.12. 20:00
 
 [A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
@@ -181,6 +164,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9829)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/aquarius-6110/calendar.ics)
 * Sun 20.12. 14:30
++ Sat 26.12. 15:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
 

@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261213T123000Z
 DTEND:20261213T143000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:fc53433bcc110bef52b6@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:fbf08ed7ce86aaf460fd@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -36,7 +36,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261213T161500Z
 DTEND:20261213T181500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:05a7afe239dbc6579994@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d0df08b1a9b96b2b7e2e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nin Anwesenheit der Filmemacherin Ulrike Ottinger\nInfo: h
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:306ce27c7c1647813176@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -73,7 +73,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261214T160000Z
 DTEND:20261214T180000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:f6d4318ef2a883fd6b84@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Crass: The Sound of Free Speech (OV) · Lichtblick-Kino
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:61ef2ff79f4816d6e776@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Soundwatch Bonus Tracks\; Q&A with director Brandon Spivey\nQ&
@@ -100,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:4cb3c2c6fbd4e2d8f327@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Barrio Triste (OmU) · Lichtblick-Kino
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:98277666f9dcd6fd4a66@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/barrio-triste/
@@ -123,7 +123,7 @@ SUMMARY:Le città di pianura – Eine letzte Runde (OmU) · Lichtblick-Kin
  o
 DTSTART:20261215T161500Z
 DTEND:20261215T181500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:695782d4252fee60ff28@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Career Girls (OmU) · Lichtblick-Kino
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:eb97ed94846a2144ca5c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/career-girls/
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Gestern Mitte Morgen (OmeU) · Lichtblick-Kino
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:3d394a0348dfdaf95ca4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nin Anwesenheit des Regisseurs Pete
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261215T211500Z
 DTEND:20261215T231500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:640637e5d0f4ceddccc0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/die-blutgraefin/
@@ -169,7 +169,7 @@ SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
  m 1. Juli 1990 (OmeU) · Lichtblick-Kino
 DTSTART:20261216T163000Z
 DTEND:20261216T183000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:85dcb3136e25b50aa123@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nInfo: https://lichtblick-kino.org/
@@ -182,7 +182,7 @@ BEGIN:VEVENT
 SUMMARY:Music is a Frame – Manos Tsangaris (OmeU) · Lichtblick-Kino
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:7de5b134488c2686fb59@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/music-is-a-frame/
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:aae5698f87be5d4b12c7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:in Anwesenheit der Regisseurin Luise Donschen\nInfo: https://l
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
 DTSTART:20261216T211500Z
 DTEND:20261216T231500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d0022935a6f12f04852c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
@@ -217,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull (OmU) · Lichtblick-Kino
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:c516f88138b62ac54e9d@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/broken-english/
@@ -228,7 +228,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261217T184500Z
 DTEND:20261217T204500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:7598ece2a8e012c031af@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:39bede18e79ec91b28f3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nInfo: https://lichtblick-kino.org/
@@ -251,7 +251,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine (OmU) · Lichtblick-Kino
 DTSTART:20261219T171500Z
 DTEND:20261219T191500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:c3268f8b918fa9e22799@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Grandfilm Re:visited\nInfo: https://lichtblick-kino.org/specia
@@ -264,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261219T201500Z
 DTEND:20261219T221500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:5474577c0f4dcdf87571@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -275,7 +275,7 @@ BEGIN:VEVENT
 SUMMARY:Casablanca (OV) · Lichtblick-Kino
 DTSTART:20261219T230000Z
 DTEND:20261220T010000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:836f61a4f46353a31b83@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino\; listed as 24:00 on Sa 19.12
@@ -287,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:045486e4d9823008c844@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -299,7 +299,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261220T123000Z
 DTEND:20261220T143000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:c623dd3a01b43161703e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -311,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:Das geträumte Abenteuer (OmU) · Lichtblick-Kino
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:75da98d4fb2df520c0aa@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/das-getraeumte-abenteuer/
@@ -322,7 +322,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:2e3949e5653510709582@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
@@ -333,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261220T183000Z
 DTEND:20261220T203000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:73ead1559d5bb68a64ea@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/morgen-vor-langer-zeit/
@@ -344,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261220T201500Z
 DTEND:20261220T221500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:cfb0cf70995ca2ee9cdb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -355,7 +355,7 @@ BEGIN:VEVENT
 SUMMARY:Achtung\, fertig\, Abflug! · Lichtblick-Kino
 DTSTART:20261221T160000Z
 DTEND:20261221T180000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d17470487b8708ecccff@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Der Kurzfilmtag\; Die DEFA-Stiftung präsentiert\nInfo: https:
@@ -369,7 +369,7 @@ BEGIN:VEVENT
 SUMMARY:Alles in Bewegung · Lichtblick-Kino
 DTSTART:20261221T171500Z
 DTEND:20261221T191500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:73f42439b044fabfdc00@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Der Kurzfilmtag\; Die Deutsche Kinemathek präsentiert\nInfo: 
@@ -384,7 +384,7 @@ SUMMARY:I miss you. Perspectives on absence\, loss and memories. · Lichtb
  lick-Kino
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:0636b81f1b1b3dd2c4f8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Der Kurzfilmtag\; Das achtung berlin filmfestival präsentiert
@@ -399,7 +399,7 @@ SUMMARY:Unless We Dance – Queere Filme zur längsten Nacht (OmU) · Lich
  tblick-Kino
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:9909e1abb3d17fd6d8eb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Der Kurzfilmtag\nInfo: https://lichtblick-kino.org/reihe/26-12
@@ -412,7 +412,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261222T143000Z
 DTEND:20261222T163000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:87178a620f606c83b4c8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -425,7 +425,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261222T161500Z
 DTEND:20261222T181500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d0c68884e519c5cd63da@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -438,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261222T181500Z
 DTEND:20261222T201500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d2a5ec9dd87898cfe0b3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -449,7 +449,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull (OmU) · Lichtblick-Kino
 DTSTART:20261222T210000Z
 DTEND:20261222T230000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:0d9e2f12477224172848@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/broken-english/
@@ -460,7 +460,7 @@ BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261227T110000Z
 DTEND:20261227T130000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:9cbb8eadedefae128709@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -472,7 +472,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261227T120000Z
 DTEND:20261227T140000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:f24a8b4b8eae2d7b72cf@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -484,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20261227T133000Z
 DTEND:20261227T153000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:2c0b26c9be08fe9fd844@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
@@ -495,7 +495,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261227T150000Z
 DTEND:20261227T170000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:da0a785fa65dda19bbb9@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -506,7 +506,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine (OmU) · Lichtblick-Kino
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:b68c77f90dcedf07d6d4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Grandfilm Re:visited\nInfo: https://lichtblick-kino.org/specia
@@ -519,7 +519,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:f11a3ff55b81d1bc65a1@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -530,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:L’AmoreKasper · Lichtblick-Kino
 DTSTART:20261228T153000Z
 DTEND:20261228T173000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:71f4233a3286e39e5926@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:in Anwesenheit des Regisseurs Albrecht Hirche\nInfo: https://l
@@ -542,7 +542,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261228T171500Z
 DTEND:20261228T191500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:191510cd6ad830ef4036@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nInfo: https://lichtblick-kino.org/
@@ -554,7 +554,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull (OmU) · Lichtblick-Kino
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:bbe2e4c3ac9046bf01e5@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/broken-english/
@@ -565,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:Hass – La Haine (OmeU) · Lichtblick-Kino
 DTSTART:20261228T211500Z
 DTEND:20261228T231500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:7ae3537d6f7cdb1091bd@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-haine-wa/
@@ -576,7 +576,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261229T153000Z
 DTEND:20261229T173000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:3d5f23281775adf7a4cb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -588,7 +588,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261229T173000Z
 DTEND:20261229T193000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:fc72bfe8d5e97fb350e4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -602,7 +602,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261229T191500Z
 DTEND:20261229T211500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:fcabb520208dd0f2348a@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -616,7 +616,7 @@ SUMMARY:Le città di pianura – Eine letzte Runde (OmU) · Lichtblick-Kin
  o
 DTSTART:20261229T211500Z
 DTEND:20261229T231500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d80e714de4afe1c728ac@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -627,7 +627,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261230T150000Z
 DTEND:20261230T170000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:195d8a07177dfd01da34@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -639,7 +639,7 @@ BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
 DTSTART:20261230T163000Z
 DTEND:20261230T183000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:ac9db93aa8db44126dcb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
@@ -651,7 +651,7 @@ BEGIN:VEVENT
 SUMMARY:Eternity (OmU) · Lichtblick-Kino
 DTSTART:20261230T184500Z
 DTEND:20261230T204500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:507a3ddcec6f7d3b194a@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Florentina Holzinger\nInfo: https://lichtblick-kino.org/eterni
@@ -663,7 +663,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:28b7e12645e780e45d65@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -675,7 +675,7 @@ SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
  m 1. Juli 1990 (OmeU) · Lichtblick-Kino
 DTSTART:20270102T140000Z
 DTEND:20270102T160000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d92266b1bb3d97021596@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nInfo: https://lichtblick-kino.org/
@@ -688,7 +688,7 @@ BEGIN:VEVENT
 SUMMARY:Das geträumte Abenteuer (OmU) · Lichtblick-Kino
 DTSTART:20270102T153000Z
 DTEND:20270102T173000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:e6f41a81cec2668666cf@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/das-getraeumte-abenteuer/
@@ -699,7 +699,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20270102T183000Z
 DTEND:20270102T203000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:76ccdd45e063ae508bc7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -710,7 +710,7 @@ BEGIN:VEVENT
 SUMMARY:Hass – La Haine (OmeU) · Lichtblick-Kino
 DTSTART:20270102T211500Z
 DTEND:20270102T231500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:47d477740277ef77206c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-haine-wa/
@@ -721,7 +721,7 @@ BEGIN:VEVENT
 SUMMARY:Casablanca (OV) · Lichtblick-Kino
 DTSTART:20270102T230000Z
 DTEND:20270103T010000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:aef343445d453d8a06cb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino\; listed as 24:00 on Sa 02.01
@@ -733,7 +733,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20270103T120000Z
 DTEND:20270103T140000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:d4f83aa8940e9ee19824@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -746,7 +746,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20270103T131500Z
 DTEND:20270103T151500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:4c984ad43b33012572f0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -759,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20270103T150000Z
 DTEND:20270103T170000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:5cd634ac695f8d779b94@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Berlin – Filme der Stadt\nInfo: https://lichtblick-kino.org/
@@ -771,7 +771,7 @@ BEGIN:VEVENT
 SUMMARY:Eternity (OmU) · Lichtblick-Kino
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:8dea0e4f958e3dea6b8c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Florentina Holzinger\nInfo: https://lichtblick-kino.org/eterni
@@ -783,7 +783,7 @@ BEGIN:VEVENT
 SUMMARY:Mulholland Drive (OmU) · Lichtblick-Kino
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:b0003c26239f412f3497@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino\; David Lynch\nInfo: https://
@@ -795,7 +795,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine (OmU) · Lichtblick-Kino
 DTSTART:20270103T210000Z
 DTEND:20270103T230000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:be0f334388fe164f66b7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Grandfilm Re:visited\nInfo: https://lichtblick-kino.org/specia
@@ -808,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20270104T170000Z
 DTEND:20270104T190000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:0531d36a729eb6d62a12@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
@@ -819,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270104T183000Z
 DTEND:20270104T203000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:dd204cb990500e6ca6af@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
@@ -830,7 +830,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmU) · Lichtblick-Kino
 DTSTART:20270104T203000Z
 DTEND:20270104T223000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:11b6c4f1f0507be6ad65@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -841,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20270105T163000Z
 DTEND:20270105T183000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:46bb4cd333530755d5db@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -852,7 +852,7 @@ BEGIN:VEVENT
 SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270105T183000Z
 DTEND:20270105T203000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:2f23ea57e5188fa6a258@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
@@ -864,7 +864,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:08b96e13774341ed07b3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -877,7 +877,7 @@ BEGIN:VEVENT
 SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270106T190000Z
 DTEND:20270106T210000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:1f274d5ab508f5ef9bb4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
@@ -888,7 +888,7 @@ BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
 DTSTART:20270106T210000Z
 DTEND:20270106T230000Z
-DTSTAMP:20261214T151957Z
+DTSTAMP:20261214T225001Z
 UID:35d4bb5f38a1dc7450d7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt

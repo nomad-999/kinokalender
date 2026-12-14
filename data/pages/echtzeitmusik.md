@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[zechteitmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 14. | 12. | 26 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
-| | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
-| [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Hannes Buder & The Italian Brotherhood (BER/IT) Hannes Buder - cello, guitar Giuseppe Bottiglieri - double bass Silvio Annese - drums Ombra (IT/MX/BER) Giuseppe Bottiglieri - double bass, electronics Ismael Darszon-López - overhead projector, analogue and digital visuals Kapno & Alexz Grieco - modular synthesizer, no-input mixing, performance (BER) Poko Cox (DJ-Set) Doors: 19:00 | Start 20: 00 | Donation Based | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 14. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Monday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Monday concert at PAS: Composition from Seijiro Murayama: Seiji Morimoto - voice and instruments Chris Pitsiokos - voice and instruments Christian Kesten - voice and instruments Seijiro Murayama - voice and instruments Alexander Markvart - voice and instruments Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, music a bit later | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 14. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | I AM THREE Mingus-inspired. Berlin-born. Wildly original. Christian Marien - drums and cymbals Silke Eberhard - alto saxophone Nikolaus Neuser - trumpet A Berlin trio that is fiercely inventive, unfiltered, and explosively dynamic. They honour the spirit of Mingus through daring improvisation and close-knit interplay. Their sound is raw, uncompromising, and deeply playful. A present-day manifestation, rooted in jazz history, yet unapologetically their own. https://iamthree.de/ | | |
@@ -110,6 +100,11 @@
 | | 17. | 12. | 26 | | | Alt-Stralau 68, 10245 Berlin | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
 | Neue Zukunft | | | | | | BLACKOUT hosted by Acoustic Neuroma Verónica Mota Also known as Espectra Negra is a Mexican sound artist, who has been active in Berlin since 2005. As sound artist Verónica Mota is producing sounds and composing experimental music focusing on surrealism, dream territories and human subconscious. https://camembertelectrique.bandcamp.com/album/nihil Orinoko In her work, she focuses on sound composition/decomposition and improvisation based on ambient and noise passages, interwoven with elements of field recordings and electronic instruments. https://ornk.bandcamp.com/track/gripline Alienationist Is a Berlin-based writer, musician, sound artist, poet, and editor. In his artistic work, he combines poetry, ambient, bass-driven club music, spoken word, and queer theory. https://alienationist.bandcamp.com/album/your-data-is-funnier-than-you-fragments Doors: 20:00 hs / Shows: 20:30 hs Entrance upon your friendly consideration | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 12. | 26 | | | Bülowstraße 52, 10783 Berlin | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
+| LAURA MARS GALLERY | | | | | | JOE BAIZA - Solo Joe Baiza is a guitarist whose musical roots lie in the experimental punk scene of San Pedro. His band Saccharine Trust was one of the first signed to the record label SST and toured, amongst others, with Black Flag and Minutemen. Punk and Jazz influences were combined in his band Universal Congress Of, who toured extensively Germany and Europe from the late 80s to the mid 90s. He continues to play in different groups as well as solo. Improvisation is a constant in his music, as will be heard live on December 17. Doors open: 7 p.m. / Start: 8 p.m. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 18. | 12. | 26 | | | Gendarmenmarkt, 10117 Berlin-Mitte | | |
@@ -217,6 +212,11 @@
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | SUM: Michael Winter - sirens Burkhard Beins - bass Tony Elieh - bass Carina Khorkhordina - trumpet Bryan Eubanks - sax, something Samuel Hall - drums Joey Gavin - guitar Stas Makovsky - electronics Axel Dörner - trumpet Max Evstropov - voice, electronics Alexander Markvart - polivoks, drums, bass, voice Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, concert a bit later. | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 28. | 12. | 26 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
+| [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag HOTARU - guitar, electronics, ambient/noise (JP/BER) Mirco Magnani & Valentina Bardazzi - ambient, live audiovisual performance (IT) Jurassique Parque (DJ-Set) Donation Based. Doors: 19:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 28. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Improvisation and the Reimagining of Classical Traditions Set 1: Isabel Anders - Piano Solo: „24 IMPROVISED PRÉLUDES" 24 IMPROVISED PRÉLUDES is a cycle of 24 solo piano improvisations inspired by the composer Alexander Scriabin. Marked by a distinctly composed character, the preludes are characterized by harmonic ambiguity, color, and expressive intensity. Pages in different colors provide a framework reflecting the character of each section. The cycle unfolds in three parts: an opening, a central section, and a final group of preludes. From the central section onward, the atmosphere becomes increasingly intense. Rhythmic pulse and sharp accentuation emerge, creating a sense of urgency and dramatic expression. Set 2: Julia Biłat - Cello Solo: „Absolutely disgraceful XXX” Julia Biłat improvises intense musical forms in which sound and performative presence become inseparable. She expands the cello through voice and movement, and for this project she combines her own work with the late 20th-century cello repertoire, building a bridge between improvisation, performance, and the European classical music tradition. By uniting her various influences, she furthers the ongoing renaissance of the cello as an instrument open to new approaches, techniques, styles and improvisation. Music: Britten, Penderecki, Saariaho, Biłat This project is supported by the GEMA Stiftung. | | |
@@ -242,6 +242,11 @@
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks + DJÂ´s TBA 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
+| [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Luca Atzori - overtone singing, ambient (IT) Mica Bloom - guitar, objects, experimental music (BER/IT) Amy & Her Quiet Experiments - vocals, electronics, improvised ambient (JP/BER) Poko Cox (DJ-Set) Donation Based. Doors: 19:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 06. | 01. | 27 | | | Gierkeplatz, 10585 Berlin Charlottenburg | | |
 | | | | | | --- | --- | | Wednesday | 20.15 | | | | | | |
 | Luisen105 | | | | | | Concerts at: LUISEN105 First set: Chris Pitsiokos - solo saxophone Second set: Dan Peter Sunderland (bass) and Joss Turnball (percussion) LUISEN105 is a monthly series for improvised music. The concerts take place in the intimate choir hall behind the Luisenkirche Berlin-Charlottenburg, a space designed for focused listening Doors 8.15pm / Concert 8:30 | | |
@@ -260,6 +265,11 @@
 | | 10. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 11. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
+| [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Hatipoğlu X Sarıgöl Duo - cello, modular synthesis, electroacoustic improvisation (BER) Peter Cusack - field recordings, improvisation (UK/BER) Filipe Moreno - six-string acoustic bass, Brazilian jazz (BR/Mannheim) Forrest Gimp (DJ-Set) Donation Based. Doors: 19:00 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 12. | 01. | 27 | | | Invalidenstraße 117, 10115 Berlin | | |

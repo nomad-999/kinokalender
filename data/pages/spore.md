@@ -682,7 +682,17 @@ Tue 12.01.27 15:00-19:00
 For free
 All ages welcome
 in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Governing Farmland Democratically: Lessons from Mali's Land Commissions
+
+Film Screening and Panel Discussion
+
+Tue 12.01.27 18:00-20:00
+
+Spore hosts
+For free
+All ages welcome
+in German,in French
+public](https://spore-initiative.org/en/programming/participate/governing-farmland-democratically-lessons-from-malis-land-commissions)
 
 ## Wednesday, 13. January 2027
 
