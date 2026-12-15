@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[tzeitechmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -97,9 +97,19 @@
 | LAURA MARS GALLERY | | | | | | JOE BAIZA - Solo Joe Baiza is a guitarist whose musical roots lie in the experimental punk scene of San Pedro. His band Saccharine Trust was one of the first signed to the record label SST and toured, amongst others, with Black Flag and Minutemen. Punk and Jazz influences were combined in his band Universal Congress Of, who toured extensively Germany and Europe from the late 80s to the mid 90s. He continues to play in different groups as well as solo. Improvisation is a constant in his music, as will be heard live on December 17. Doors open: 7 p.m. / Start: 8 p.m. | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 18. | 12. | 26 | | | Kronenstraße 42, 10117 Berlin | | |
+| | | | | | --- | --- | | Friday | 18.00 | | | | | | |
+| frei-raum.berlin | | | | | | SOUND EDITIONS #01 — Between Sound and Image Vinyl Listening Session & Video Screening Curated by Anne-Louise Frei, frei-raum.berlin frei-raum.berlin hosted by MAG Montero Art Gallery 01 — Recent Arts · Skin Valentina Berthelon (CL) & Tobias Freund (DE) 02 — Sieg über die Sonne · Mr. Leben Tobias Freund aka Pink Elln (DE) & Martin Schopf aka Dandy Jack (CL/DE) 03 — Ronald Patrick (CL) · IN BETWEEN Vinyl & Photography Screening Video Screening · from 15:00 Valentina Berthelon (CL) · Haunted Landscapes As part of the finissage of »GODDAMNED«, curated by José Montero, SOUND EDITIONS #1 presents three vinyl editions at the intersection of experimental electronic music, contemporary art and audiovisual production. Drawing on Richard Wagner’s »Götterdämmerung«, the programme brings together German-Chilean artistic positions exploring the transformation of social, cultural and aesthetic orders. https://frei-raum.berlin Doors open: 15:00 | Vinyl Listening Session: 18:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 18. | 12. | 26 | | | Gendarmenmarkt, 10117 Berlin-Mitte | | |
 | | | | | | --- | --- | | Friday | 19.30 | | | | | | |
 | Konzerthaus Berlin Werner-Otto-Saal | | | | | | Orient Echo Ramal Ensemble Elias Aboud (perc) Saleh Katbeh (oud) Angela Boutros (piano) Basilius Alawad (violoncello) Yazan Alsabbagh (clarinet) + guest musician: Hussein Atfeh (voice) The Ramal Ensemble blends Arabic maqams with elements of experimental and contemporary music, creating unique soundscapes. Together with singer and composer Hussein Atfeh, the ensemble explores the expressive possibilities of the human voice and Arabic song. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 18. | 12. | 26 | | | Lottumstraße 9, 10119 Berlin | | |
+| | | | | | --- | --- | | Friday | 19.30 | | | | | | |
+| Freudenhaus | | | | | | Freudenhaus Live Series #9 Florian Müller Guitar Justin Remfrey Bass Timothy Remfrey Drums Louis Protzer Keys Bruno Bolz Guitar Marius Wankel Drums 19:30h doors/20h concert | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 18. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
@@ -165,6 +175,11 @@
 | | 20. | 12. | 26 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Phosphors Ensemble - „Alles Unsinn!" Angela Postweiler - sopran Uli Pleßmann - Spreaker, bassbariton Frank Gratkowski - klarinette, bassklarinette Ulrike Brand - cello Meinrad Kneer - bass, composition Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 20. | 12. | 26 | | | Lübecker Straße 43, 10559 Berlin Moabit | | |
+| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
+| Kukumu | | | | | | Timothy Remfrey Trio Florian Müller Guitar Justin Remfrey Bass Timothy Remfrey Drums | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 20. | 12. | 26 | | | near Janowitzbrücke, Berlin Mitte | | |
@@ -252,7 +267,7 @@
 | Dorfkirche Heiligensee | | | | | | Jack Day (organ, improvised) Buster Keaton´s silent comedy "Sherlock Jr." (1924) with improvised live music on the organ, in the series Heiligenseer Kirchenmusiken. Free entry, collection at the exit. | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 10. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | 10. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
@@ -272,7 +287,12 @@
 | [Liebig12](https://www.echtzeitmusik.de/index.php?page=venue&id=71) | | | | | | performative sonic afternoon with The Field Recording Duo (JDZazie & Peter Cusack) Ingolfur Vilhjalmsson (clarinet) / Benjamin Flesser (electronices)\_Duo Mat Pogo (voice electronics) https://jdzazie.tumblr.com/thefieldrecordingduo https://www.ingolfurvilhjalmsson.com https://benjaminflesser.bandcamp.com https://www.burpenterprise.com/burp/units/mat-pogo/mat-pogo-biography/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 17. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | 16. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Alten Schweden | | | | | | Henrik Walsdorff - Altsaxophon Bela Meinberg - Piano Ben Lehmann - Kontrabass Oli Steidle - Drums | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Sassoon/Kellers Julie Sassoon - piano Willi Kellers - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
@@ -287,7 +307,7 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Camatta/ Van Huffel & Mixed Martial Arts Set 1: Camatta/ Van Huffel Peter Van Huffel - saxophone Simon Camatta - drums Set 2: Mixed Martial Arts Lina Allemano - trumpet Matthias Müller - trombone Ulf Mengersen - double bass | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 24. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | 24. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Basement Berlin Silke Eberhard - alto saxophone, bass clarinet Gebhard Ullmann - tenor saxophone Jerome Bugnon - trombone Igor Spalatti - bass Mia Ohlmeier - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
@@ -302,7 +322,7 @@
 | Hamburger Bahnhof | | | | | | Alva Noto / Christian Fennesz CONTINUUM - In the Spirit of Ryuichi Sakamoto Beide Künstler verband eine enge und langjährige kreative Beziehung mit Sakamoto. Alva Noto, das Pseudonym des in Berlin lebenden Musikers und Künstlers Carsten Nicolai, arbeitete über viele Jahre mit ihm zusammen und veröffentlichte mit ihm insgesamt acht Alben, darunter die wegweisenden Werke Vrioon, Insen und Revep. Der in Wien lebende Komponist und Musiker Christian Fennesz, einer der Pioniere der Glitch-Musik, entwickelte mit Sakamoto einen ebenso eigenständigen künstlerischen Dialog. Gemeinsam veröffentlichten sie drei Alben und gingen mehrfach auf Tournee. Mit CONTINUUM finden die beiden Musiker erneut zusammen, um den kollaborativen Geist weiterzuführen, der ihre Zusammenarbeit mit Sakamoto geprägt hat. Dabei geht es nicht allein darum, die Vergangenheit zu reflektieren, sondern vielmehr darum, sein künstlerisches Vermächtnis als offenes Feld neuer Möglichkeiten zu begreifen – als lebendige Inspirationsquelle für neue Formen des musikalischen Ausdrucks. Die Performance entfaltet sich als eine ununterbrochene klangliche Reise, auf der elektronische Texturen, subtile Transformationen und immersive Klanglandschaften organisch ineinander übergehen. Klang, Video, Licht und Bühnendesign verbinden sich zu einem multisensorischen Erlebnis, in dem die visuellen und akustischen Dimensionen untrennbar miteinander verwoben sind. Tickets: 35 € / ermäßigt 25 € https://www.reservix.de/p/reservix/group/558097 | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 31. | 01. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | 31. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Duo Biłat/Kouaté Julia Biłat - cello Dudù Kouaté - percussion Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
@@ -317,7 +337,7 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" GÂT Isabelle Duthoit (FR): voice, clarinet Claudia Ulla Binder (CH): piano Alexander Frangenheim (DE): double bass Joe Hertenstein (DE): drums, percussion Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/gat/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 07. | 02. | 27 | | | Reinbeckstr. 9, 12459 Berlin-Schöneweide | | |
+| | 07. | 02. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | ANDREAS WILLERS – EXTENSIONS Andreas Willers – guitar Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |

@@ -1077,6 +1077,8 @@ März
 
 16.00 Uhr
 
+Berlin.Dokument
+
 ## [Erfolglose Künstler](https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15033/)
 
 + **Land und Jahr:** BRD 1996
