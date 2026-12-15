@@ -1,10 +1,9 @@
 name: Update calendar
 
 on:
-  schedule:
-    - cron: "17 5 * * *"      # once a day, 05:17 UTC = 06:17 Berlin (07:17 in summer)
-    - cron: "43 13 * * *"     # backup in case GitHub drops the morning run: 14:43 Berlin
-  workflow_dispatch:           # "Run workflow" button in the Actions tab
+  # Daily runs are started from outside by cron-job.org (06:17 and 14:17 Berlin),
+  # because GitHub's own "schedule" trigger never fired for this repository.
+  workflow_dispatch:           # "Run workflow" button, and the cron-job.org call
     inputs:
       force:
         description: "Re-run the AI on every page, even unchanged ones"
