@@ -21,14 +21,6 @@ Kastanienallee 77, Tel. 030 - 44 05 81 79
 
 ### Filmreihen und Specials
 
-[Musikfilm-Special
-
-#### Soundwatch Bonus Tracks
-
-#### Crass: The Sound of Free Speech (OV)
-
-The Story of Reality Asylum](https://lichtblick-kino.org/special/26-12-14-sw-bt-crass-the-sound-of-free-speech/)
-
 [Spielfilm
 
 #### Grandfilm RE:VISITED
@@ -42,10 +34,6 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 #### Der Kurzfilmtag](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/)
 
 ### Spielfilm
-
-[#### Barrio Triste (OmU)](https://lichtblick-kino.org/barrio-triste/)
-
-[#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
 
 [#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
 
@@ -79,6 +67,8 @@ Wim Wenders:
 
 #### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
 
+[#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
+
 [#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
 
 [Filmklassiker im Lichtblick-Kino:
@@ -97,14 +87,6 @@ David Lynch:
 
 ### Dokumentarfilm
 
-[#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
-
-[#### Soundwatch Bonus Tracks
-
-#### Crass: The Sound of Free Speech (OV)
-
-The Story of Reality Asylum](https://lichtblick-kino.org/special/26-12-14-sw-bt-crass-the-sound-of-free-speech/)
-
 [Berlin – Filme der Stadt
 
 #### Gestern Mitte Morgen (OmeU)](https://lichtblick-kino.org/gestern-mitte-morgen/)
@@ -118,6 +100,8 @@ The Story of Reality Asylum](https://lichtblick-kino.org/special/26-12-14-sw-bt-
 [#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
 
 [#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
+
+[#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
 
 [#### Biermann](https://lichtblick-kino.org/biermann/)
 
@@ -182,35 +166,6 @@ Das achtung berlin filmfestival präsentiert:
 ---
 
 heute:
-
-#### Mo 14.12.
-
-[17:00
-
-Helene Weigel – Revolutionärin im Rampenlicht
-
-Tickets](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
-[19:00
-
-Soundwatch Bonus Tracks
-
-Crass: The Sound of Free Speech (OV)
-
-Q&A with director Brandon Spivey
-
-Tickets](https://lichtblick-kino.org/special/26-12-14-sw-bt-crass-the-sound-of-free-speech/)
-[21:00
-
-Vaterland (OmeU)
-
-Tickets](https://lichtblick-kino.org/vaterland/)
-[22:30
-
-Barrio Triste (OmU)
-
-Tickets](https://lichtblick-kino.org/barrio-triste/)
-
----
 
 #### Di 15.12.
 

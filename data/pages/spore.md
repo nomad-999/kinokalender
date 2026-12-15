@@ -735,4 +735,55 @@ All ages welcome
 in English,in Arabic
 public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
 
+## Thursday, 14. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Thu 14.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Thu 14.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Thu 14.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Thu 14.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Palestine Study Forum
+
+Colloquium
+
+Thu 14.01.27 17:30-19:30
+
+Spore hosts
+For free
+For adults
+in English
+open for registration](https://spore-initiative.org/en/programming/participate/palestine-study-forum)
+
 undefined

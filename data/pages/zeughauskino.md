@@ -81,24 +81,8 @@ Heute
 
 Filter zurücksetzen
 
-94 Ergebnisse
+93 Ergebnisse
 
-* Montag
-
-14.
-
-Dezember
-
-19.00 Uhr
-
-Umstrittene Verwandtschaft
-
-## [Carl Peters & Majubs Reise](https://www.dhm.de/zeughauskino/vorfuehrung/carl-peters-14845/)
-
-+ **Land und Jahr:** D 1941
-+ **Format:** 35mmCarl Peters
-/
-Majubs Reise
 * Dienstag
 
 15.
@@ -217,7 +201,13 @@ Im Verborgenen
 ## [Der Vorführ-Effekt](https://www.dhm.de/zeughauskino/vorfuehrung/der-vorfuehr-effekt-14923/)
 
 Mit Vorprogramm
-* 18.30 Uhr
+* Sonntag
+
+10.
+
+Januar
+
+18.30 Uhr
 
 Im Verborgenen
 
@@ -457,7 +447,13 @@ Im Verborgenen
 ## [Alois Gugutzer – Filmvorführer: „Das Zelluloid läßt einen nicht los“](https://www.dhm.de/zeughauskino/vorfuehrung/alois-gugutzer-filmvorfuehrer-das-zelluloid-laesst-einen-nicht-los-14946/)
 
 Mit Vorprogramm
-* 20.00 Uhr
+* Samstag
+
+30.
+
+Januar
+
+20.00 Uhr
 
 Ich gehöre niemand
 
@@ -556,13 +552,7 @@ Im Verborgenen
 ## [Taivasta vasten](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14925/)
 
 Mit Vorprogramm
-* Samstag
-
-06.
-
-Februar
-
-20.00 Uhr
+* 20.00 Uhr
 
 Im Verborgenen
 
@@ -823,13 +813,7 @@ Umstrittene Verwandtschaft
 + **Land und Jahr:** D 2007
 + **Sprachfassung:** OmU
 + **Format:** DCP
-* Sonntag
-
-28.
-
-Februar
-
-18.00 Uhr
+* 18.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -1191,13 +1175,7 @@ moving history
 
 + **Land und Jahr:** D 2025
 + **Format:** DCP
-* Sonntag
-
-28.
-
-März
-
-20.00 Uhr
+* 20.00 Uhr
 
 moving history
 

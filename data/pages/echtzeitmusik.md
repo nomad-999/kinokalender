@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[eitsikechtzmu](https://www.echtzeitmusik.de/index.php)
+[tzeitechmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,11 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 14. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | I AM THREE Mingus-inspired. Berlin-born. Wildly original. Christian Marien - drums and cymbals Silke Eberhard - alto saxophone Nikolaus Neuser - trumpet A Berlin trio that is fiercely inventive, unfiltered, and explosively dynamic. They honour the spirit of Mingus through daring improvisation and close-knit interplay. Their sound is raw, uncompromising, and deeply playful. A present-day manifestation, rooted in jazz history, yet unapologetically their own. https://iamthree.de/ | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 15. | 12. | 26 | | | Sybelstraße 19, 10629 Berlin Charlottenburg | | |
 | | | | | | --- | --- | | Tuesday | 18.30 | | | | | | |
 | Heller Kaffees | | | | | | Maryjazzwoman feat. StarEyes Einlass 18:30, Beginn 19:30 Eintritt frei, 10 - 20+ € Spende erwünscht | | |
@@ -30,11 +25,6 @@
 | | 15. | 12. | 26 | | | Weserstraße 46, 12045 Berlin | | |
 | | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
 | Pastiche | | | | | | Bobbi - Keyboard, Samples, Sound Design JaMichael Frazier - Flute Patrick Lema - Percussion Pastiche Ambient Sessions is a free-form jam made for anyone interested in ambient and experimental music. The format aims to combine the worlds of electronic and digital with that of organic and analog. | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 15. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Tuesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Eichmann/ Bauer/ Fischerlehner Dietrich Eichmann - Klavier Matthias Bauer - Bass Rudi Fischerlehner - Schlagzeug | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 16. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
