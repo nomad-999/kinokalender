@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[ze ht e tmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@
 | | | | | | | | | |
 | | 17. | 12. | 26 | | | Lychener Straße 60, 10437 Berlin | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=8) [*web\_asset*](https://ausland.berlin) [*place*](https://osm.org/go/0MbFzP36?m=&node=1216725466) |
-| [ausland](https://www.echtzeitmusik.de/index.php?page=venue&id=8) | | | | | | DISSIDENTS IN AUSLAND DISSIDENTS LXXXVII Jan Bára, electric guitar Miriam Leo, piano Marcello Busato, drums Alexander Markvart, electronics Hada Benedito, electronics Lorena in da Club Open Doors 19h Concert 20h | | |
+| [ausland](https://www.echtzeitmusik.de/index.php?page=venue&id=8) | | | | | | DISSIDENTS IN AUSLAND DISSIDENTS LXXXVII Jan Bára, electric guitar Miriam Leo, piano Marcello Busato, drums Alexander Markvart, electronics Hada Benedito, electronics Lorena in da Club Open Doors 19h | Concert 20h | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 18. | 12. | 26 | | | Kronenstraße 42, 10117 Berlin | | |
@@ -187,6 +187,11 @@
 | Circular Plaza | | | | | | SOLSTICIOS Y EQUINOCCIOS 2026–2027 ACTION 3 OF 5 — SOLSTICE 21:38–22:02 Solstice: 21:50 Carina Khorkhordina Elena Kakaliagou Bryan Eubanks Felipe Araya (temporal structure) A 24-minute improvised sound performance in public space, centered on the exact moment of the Solstice. The third action of a one-year composition unfolding through five solstices and equinoxes over a Southern Hemisphere year, from June 2026 to June 2027. SOLSTICIOS Y EQUINOCCIOS 2026–2027 is conceived as a one-year composition in five actions, each centered exactly on a solstice or equinox. Each action is a 24-minute improvised sound performance in public space, beginning 12 minutes before and ending 12 minutes after the astronomical event. Open to the public. | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 22. | 12. | 26 | | | Motzstraße 91, 10779 Berlin Schöneberg | | |
+| | | | | | --- | --- | | Tuesday | 19.00 | | | | | | |
+| Spektral Raumohr | | | | | | Marcel Siegel - Solo A site-specific improvised concatenation of double bass, electronics and interactive video elaborated in the past years on location. | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 22. | 12. | 26 | | | Hotel Continental, Elsenstraße 87, 12435 Berlin | | |
 | | | | | | --- | --- | | Tuesday | 19.00 | | | | | | |
 | Art Space in Exile | | | | | | IMLA 004 – Improvisation Laboratory IMLA is a platform dedicated to improvisation, collective listening, and the exploration of sound. Just after the longest night of the year, we gather for IMLA’s final event of 2026 – an evening of free improvisation and new encounters. Part I – Electroacoustic solo improvisation Didi Armor – violin, electronics Part II – Ensemble improvisation Anton Ostrometskyi – drums Hennadii Boichenko – keyboards Laszlo Haegner – bass Mykola Lebed – saxophone Event details and registration: https://www.facebook.com/share/1AEb127SBB/ Admission: €5 with prior registration / €7 at the door Doors: 19:00, Start: 20:00 | | |
@@ -244,7 +249,7 @@
 | | | | | | | | | |
 | | 07. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
-| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" LAUREN NEWTON / JOËLLE LÉANDRE Lauren Newton (US/DE): voice Joëlle Léandre (FR): double bass 19:00–19:45 soundwalk with Thomas Gerwin Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/ 8.–10.01.: workshop with Lauren Newton: "Sound Adventures: Improvisation with voice and instruments" https://exploratorium-berlin.de/en/events/learn/sound-adventures-workshop\_26-2/" | | |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" LAUREN NEWTON / JOËLLE LÉANDRE Lauren Newton (US/DE): voice Joëlle Léandre (FR): double bass 19:00–19:45 soundwalk with Thomas Gerwin Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 09. | 01. | 27 | | | Alt-Heiligensee 45/47, 13503 Berlin Heiligensee (on the village green) | | |
@@ -265,6 +270,11 @@
 | | 12. | 01. | 27 | | | Invalidenstraße 117, 10115 Berlin | | |
 | | | | | | --- | --- | | Tuesday | 20.30 | | | | | | |
 | Kunstfabrik Schlot | | | | | | Inside… Rieko Okuda // One artist - two projects Rieko Okuda Solo Rieko Okuda – piano, electronics Banquet of Consequences Pierre Borel – alto saxophone Tobias Delius – tenor saxophone Anil Eraslan – cello Rieko Okuda – piano Antonio Borghini – bass Steve Heather – drums Eintritt: 15 € / 10 € Gefördert von: Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 14. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 16. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |

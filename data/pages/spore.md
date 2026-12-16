@@ -765,6 +765,26 @@ Fri 15.01.27 15:00-19:00
 For free
 All ages welcome
 in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Our Seeds Are Our Roots: Imagining Agroecological Futures
+
+A Workshop with Serge Harfouche of Buzuruna Juzuruna
+
+Fri 15.01.27 18:00-21:00
+
+Spore hosts
+For free
+For adults
+in English
+open for registration](https://spore-initiative.org/en/programming/participate/our-seeds-are-our-roots-imagining-agroecological-futures)[Real-World Conservation: Through the Lens of Malaysian Sea Turtles
+
+Conversation and Q&A
+
+Fri 15.01.27 18:00-19:30
+
+Spore hosts
+For free
+All ages welcome
+in English
+public](https://spore-initiative.org/en/programming/participate/real-world-conservation-through-the-lens-of-malaysian-sea-turtles)
 
 undefined

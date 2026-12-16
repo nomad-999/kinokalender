@@ -571,11 +571,11 @@ Dienstag, 15.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-41)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-41)
 
 [## Mink pres. Return To Sender
 
-20:00 Uhr | silent green](https://www.field-notes.berlin/index%2ephp/kalender/mink-pres-return-sender)
+20:00 Uhr | silent green](https://www.field-notes.berlin/kalender/mink-pres-return-sender)
 
 Mittwoch, 16.12.26
 
@@ -583,27 +583,27 @@ Mittwoch, 16.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-42)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-42)
 
 [## !! CANCELED bcs of illness !! sorry... Sonic Art Bar #21
 
 19:00 Uhr | Errant Sound / Miss Read
 
-Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/index%2ephp/kalender/canceled-bcs-illness-sorry-sonic-art-bar-21)
+Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/index%2Ephp/kalender/canceled-bcs-illness-sorry-sonic-art-bar-21)
 
 [## Listening session with gamut inc‘s new album "music for air"
 
 19:00 Uhr | after - community space for audiophile listening
 
-Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.berlin/index%2ephp/kalender/listening-session-gamut-incs-new-album-music-air)
+Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.berlin/index%2Ephp/kalender/listening-session-gamut-incs-new-album-music-air)
 
 [## Widmann Kammerkonzert
 
-19:30 Uhr | Theater im Delphi](https://www.field-notes.berlin/kalender/widmann-kammerkonzert)
+19:30 Uhr | Theater im Delphi](https://www.field-notes.berlin/index%2Ephp/kalender/widmann-kammerkonzert)
 
 [## Weihnachtskonzert mit den Blechbläsern der Berliner Philharmoniker
 
-20:00 Uhr | Philharmonie, Kammermusiksaal](https://www.field-notes.berlin/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker)
+20:00 Uhr | Philharmonie, Kammermusiksaal](https://www.field-notes.berlin/index%2Ephp/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker)
 
 [## Schlippenbach/Walsdorff Quartett
 
@@ -902,6 +902,12 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Konzertreihe Improvisation International](https://www.field-notes.berlin/kalender/lauren-newton-joelle-leandre-0)
 
+[## TraumaZone + Quentin Tolimieri
+
+20:00 Uhr | exploratorium berlin
+
+Konzertreihe explorations](https://www.field-notes.berlin/kalender/traumazone-quentin-tolimieri)
+
 Freitag, 08.01.27
 
 [## Neukölln. Oliwa. Sonic Portrait.
@@ -948,17 +954,17 @@ Dienstag, 12.01.27
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-69)
 
-[## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
-
-20:00 Uhr | Philharmonie, Kammermusiksaal
-
-Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
-
 [## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
 
 20:00 Uhr
 
 Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
+
+[## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
+
+20:00 Uhr | Philharmonie, Kammermusiksaal
+
+Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
 
 Mittwoch, 13.01.27
 
