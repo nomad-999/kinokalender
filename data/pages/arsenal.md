@@ -74,23 +74,6 @@ Reset filters
 
 ## Found 80 results
 
-* Tue 15.12. 20:00
-
-[A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
-
-### [Kurzfilmprogramm](https://www.arsenal-berlin.de/en/cinema/film-screening/kurzfilmprogramm-6096/)
-
-Vinil Verde
-
-Eletrodoméstica
-
-Recife Frio
-
-A Copa do Mundo no Recife
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9822)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/kurzfilmprogramm-6096/calendar.ics)
 * Wed 16.12. 19:00
 
 [Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
@@ -736,6 +719,19 @@ DCP Original version with English subtitles 107 min.
 Arsenal
 
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6205/calendar.ics)
+* Fri 15.01. 17:00
+
+[Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
+
+### [Beschin lug / (nostalgia)](https://www.arsenal-berlin.de/en/cinema/film-screening/beschin-lug-nostalgia-6207/)
+
+Beschin lug
+
+(nostalgia)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/beschin-lug-nostalgia-6207/calendar.ics)
 * Fri 15.01. 19:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -777,7 +773,7 @@ Arsenal
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6213/calendar.ics)
 * Sat 16.01. 16:30
 
-[Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
+[Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
 
 ### [Les quatre cents coups](https://www.arsenal-berlin.de/en/cinema/film-screening/6215/)
 
@@ -857,6 +853,8 @@ Arsenal
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
 
+### [The Tube with a Hat / A Film for Friends](https://www.arsenal-berlin.de/en/cinema/film-screening/6227/)
+
 Lampa cu căciulă
 
 Film pentru prieteni
@@ -923,6 +921,8 @@ Arsenal
 * Thu 21.01. 21:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
+
+### [Maddie’s Secret](https://www.arsenal-berlin.de/en/cinema/film-screening/6237/)
 
 ee
 

@@ -571,11 +571,11 @@ Dienstag, 15.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-41)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-41)
 
 [## Mink pres. Return To Sender
 
-20:00 Uhr | silent green](https://www.field-notes.berlin/kalender/mink-pres-return-sender)
+20:00 Uhr | silent green](https://www.field-notes.berlin/index%2ephp/kalender/mink-pres-return-sender)
 
 Mittwoch, 16.12.26
 
@@ -583,19 +583,19 @@ Mittwoch, 16.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-42)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-42)
 
 [## !! CANCELED bcs of illness !! sorry... Sonic Art Bar #21
 
 19:00 Uhr | Errant Sound / Miss Read
 
-Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/kalender/canceled-bcs-illness-sorry-sonic-art-bar-21)
+Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/index%2ephp/kalender/canceled-bcs-illness-sorry-sonic-art-bar-21)
 
 [## Listening session with gamut inc‘s new album "music for air"
 
 19:00 Uhr | after - community space for audiophile listening
 
-Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.berlin/kalender/listening-session-gamut-incs-new-album-music-air)
+Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.berlin/index%2ephp/kalender/listening-session-gamut-incs-new-album-music-air)
 
 [## Widmann Kammerkonzert
 

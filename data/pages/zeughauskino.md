@@ -81,22 +81,8 @@ Heute
 
 Filter zurücksetzen
 
-93 Ergebnisse
+92 Ergebnisse
 
-* Dienstag
-
-15.
-
-Dezember
-
-19.00 Uhr
-
-Berlin.Dokument
-
-## [„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow, Schriftsteller, Ostberlin](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14767/)
-
-+ **Land und Jahr:** D 1990
-+ **Format:** Digital HD„Zärtlich kreist die Faust". Filmtagebuch mit Lutz Rathenow, Schriftsteller, Ostberlin
 * Freitag
 
 18.
@@ -201,13 +187,7 @@ Im Verborgenen
 ## [Der Vorführ-Effekt](https://www.dhm.de/zeughauskino/vorfuehrung/der-vorfuehr-effekt-14923/)
 
 Mit Vorprogramm
-* Sonntag
-
-10.
-
-Januar
-
-18.30 Uhr
+* 18.30 Uhr
 
 Im Verborgenen
 
@@ -447,13 +427,7 @@ Im Verborgenen
 ## [Alois Gugutzer – Filmvorführer: „Das Zelluloid läßt einen nicht los“](https://www.dhm.de/zeughauskino/vorfuehrung/alois-gugutzer-filmvorfuehrer-das-zelluloid-laesst-einen-nicht-los-14946/)
 
 Mit Vorprogramm
-* Samstag
-
-30.
-
-Januar
-
-20.00 Uhr
+* 20.00 Uhr
 
 Ich gehöre niemand
 
@@ -572,7 +546,13 @@ Im Verborgenen
 ## [The Dying of the Light](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14920/)
 
 Mit Vorprogramm
-* 18.00 Uhr
+* Sonntag
+
+07.
+
+Februar
+
+18.00 Uhr
 
 Im Verborgenen
 
@@ -709,7 +689,13 @@ Umstrittene Verwandtschaft
 + **Land und Jahr:** DZ 1965
 + **Sprachfassung:** OmeU
 + **Format:** DCP
-* 20.30 Uhr
+* Samstag
+
+20.
+
+Februar
+
+20.30 Uhr
 
 Umstrittene Verwandtschaft
 
@@ -1083,7 +1069,13 @@ Berlin.Dokument
 
 + **Land und Jahr:** BRD 1996
 + **Format:** Digital SD
-* 18.00 Uhr
+* Sonntag
+
+21.
+
+März
+
+18.00 Uhr
 
 moving history
 
@@ -1199,7 +1191,13 @@ moving history
 
 + **Land und Jahr:** D/F 2026
 + **Format:** DCP
-* 18.00 Uhr
+* Montag
+
+29.
+
+März
+
+18.00 Uhr
 
 moving history
 

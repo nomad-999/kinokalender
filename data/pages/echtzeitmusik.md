@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
+[ze ht e tmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,26 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 15. | 12. | 26 | | | Sybelstraße 19, 10629 Berlin Charlottenburg | | |
-| | | | | | --- | --- | | Tuesday | 18.30 | | | | | | |
-| Heller Kaffees | | | | | | Maryjazzwoman feat. StarEyes Einlass 18:30, Beginn 19:30 Eintritt frei, 10 - 20+ € Spende erwünscht | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 15. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Tuesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Murayama/Dörner Seijiro Murayama: voice, percussion Axel Dörner: trumpet/electronics Lucio Capece Solo Lucio Capece: bass clarinet and mini speakers doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 15. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | AKI TAKASE & RUDI MAHALL feat. BEN LEHMANN Aki Takase – Klavier Rudi Mahall – Reeds Ben Lehmann – Bass, Tuba https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 15. | 12. | 26 | | | Weserstraße 46, 12045 Berlin | | |
-| | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
-| Pastiche | | | | | | Bobbi - Keyboard, Samples, Sound Design JaMichael Frazier - Flute Patrick Lema - Percussion Pastiche Ambient Sessions is a free-form jam made for anyone interested in ambient and experimental music. The format aims to combine the worlds of electronic and digital with that of organic and analog. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 16. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Wednesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
 | [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Sigrid Sand Angelsen - cello Beat Keller - feedbacker electric guitar Burkhard Beins- percussion Chloë Sobek - violone, electronics doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
@@ -94,7 +74,12 @@
 | | | | | | | | | |
 | | 17. | 12. | 26 | | | Bülowstraße 52, 10783 Berlin | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| LAURA MARS GALLERY | | | | | | JOE BAIZA - Solo Joe Baiza is a guitarist whose musical roots lie in the experimental punk scene of San Pedro. His band Saccharine Trust was one of the first signed to the record label SST and toured, amongst others, with Black Flag and Minutemen. Punk and Jazz influences were combined in his band Universal Congress Of, who toured extensively Germany and Europe from the late 80s to the mid 90s. He continues to play in different groups as well as solo. Improvisation is a constant in his music, as will be heard live on December 17. Doors open: 7 p.m. / Start: 8 p.m. | | |
+| Laura Mars Gallery | | | | | | JOE BAIZA - Solo Joe Baiza is a guitarist whose musical roots lie in the experimental punk scene of San Pedro. His band Saccharine Trust was one of the first signed to the record label SST and toured, amongst others, with Black Flag and Minutemen. Punk and Jazz influences were combined in his band Universal Congress Of, who toured extensively Germany and Europe from the late 80s to the mid 90s. He continues to play in different groups as well as solo. Improvisation is a constant in his music, as will be heard live on December 17. Doors open: 7 p.m. / Start: 8 p.m. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 12. | 26 | | | Lychener Straße 60, 10437 Berlin | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=8) [*web\_asset*](https://ausland.berlin) [*place*](https://osm.org/go/0MbFzP36?m=&node=1216725466) |
+| [ausland](https://www.echtzeitmusik.de/index.php?page=venue&id=8) | | | | | | DISSIDENTS IN AUSLAND DISSIDENTS LXXXVII Jan Bára, electric guitar Miriam Leo, piano Marcello Busato, drums Alexander Markvart, electronics Hada Benedito, electronics Lorena in da Club Open Doors 19h Concert 20h | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 18. | 12. | 26 | | | Kronenstraße 42, 10117 Berlin | | |
@@ -244,7 +229,7 @@
 | | | | | | | | | |
 | | 31. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Thursday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks + DJÂ´s TBA 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
+| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks duo: Lorena Izquierdo - voice, actions Axel Dörner - trumpet, electronics + DJ`s TBA 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |

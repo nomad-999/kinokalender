@@ -35,16 +35,6 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 ### Spielfilm
 
-[#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
-
-[Mike Leigh:
-
-#### Career Girls (OmU)](https://lichtblick-kino.org/career-girls/)
-
-[Ulrike Ottinger:
-
-#### Die Blutgräfin](https://lichtblick-kino.org/die-blutgraefin/)
-
 [#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
 
 [Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
@@ -77,6 +67,8 @@ Mathieu Kassovitz:
 
 #### Hass – La Haine (OmeU)](https://lichtblick-kino.org/la-haine-wa/)
 
+[#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
+
 [Filmklassiker im Lichtblick-Kino
 
 David Lynch:
@@ -86,10 +78,6 @@ David Lynch:
 [#### The Fence (OmU)](https://lichtblick-kino.org/the-fence/)
 
 ### Dokumentarfilm
-
-[Berlin – Filme der Stadt
-
-#### Gestern Mitte Morgen (OmeU)](https://lichtblick-kino.org/gestern-mitte-morgen/)
 
 [Berlin – Filme der Stadt
 
@@ -166,37 +154,6 @@ Das achtung berlin filmfestival präsentiert:
 ---
 
 heute:
-
-#### Di 15.12.
-
-[17:15
-
-Le città di pianura – Eine letzte Runde (OmU)
-
-Tickets](https://lichtblick-kino.org/le-citta-di-pianura/)
-[19:00
-
-Mike Leigh:
-
-Career Girls (OmU)
-
-Tickets](https://lichtblick-kino.org/career-girls/)
-[20:30
-
-Berlin – Filme der Stadt
-
-Gestern Mitte Morgen (OmeU)
-
-in Anwesenheit des Regisseurs Peter Zach
-
-Tickets](https://lichtblick-kino.org/gestern-mitte-morgen/)
-[22:15
-
-Die Blutgräfin
-
-Tickets](https://lichtblick-kino.org/die-blutgraefin/)
-
----
 
 #### Mi 16.12.
 
