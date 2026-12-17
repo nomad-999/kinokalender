@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
+[eitztechmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,41 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 16. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Wednesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Sigrid Sand Angelsen - cello Beat Keller - feedbacker electric guitar Burkhard Beins- percussion Chloë Sobek - violone, electronics doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | SHUFFLE TIME Ida Eickhoff – Vocal Peppa Gocht – Trompete/Flügelhorn/Vocal Luca Voigt – Altsax Sebastian Groh – Tenorsax Joshua Lochas – Piano Lasse Walther - E Bass Andrii Klochai - Drums https://alterschwedewedding.de/ https://www.berlin.de/musikschule-pankow/fachgruppen/ensembles/artikel.1589143.php | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | Köpenicker Straße 187-188, 10997 Berlin (backyard left side) | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| after berlin | | | | | | GAMUT INC KARLRECORDS is presenting a listening session at ‘after’, at which gamut inc’s new album, ‘music for air’, will be played. On its latest album ‘music for air’, the Berlin-based interdisciplinary duo GAMUT INC explores new possibilities of the computer-controlled pipe organ — from hypervirtuoso excess to nuanced automation and rhythms beyond the fixed grid. Composed and recorded during a two-week residency in Toulouse, the pieces move between harmony and noise, conjuring a euphorically intoxicating maelstrom of overlapping, accelerating sound. Doors 19.00 - start 20.00 - free entrance. | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | Frankfurter Allee 23, 10247 Berlin | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| YSY Bar | | | | | | Lukas Traxel (double bass) Antoine Pierre (drums) Théo Duboule (guitar) by donation, suggested 10-20€ | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
-| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
-| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | SCHLIPPENBACH / WALSDORFF QUARTETT Alexander von Schlippenbach - piano Henrik Walsdorff - altosaxophone Antonio Borghini - doublebass Jan Leipnitz - drums more infos: https://panda-platforma.berlin doors 20h / starts 20:30h / admission: 10€ | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | tik - Theater im Kino, Rigaerstraße 77, 10247 Berlin | | |
-| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=58) [*web\_asset*](https://www.experimentik.com/) [*place*](https://www.google.de/maps/place/TiK+Nord/@52.51672,13.4622513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84e604906074d:0x3832ecf90372b254!8m2!3d52.51672!4d13.46444?hl=en) |
-| [Experimentik](https://www.echtzeitmusik.de/index.php?page=venue&id=58) | | | | | | Experimentik #99 2 x solo: Judith Hamann - cello and electronics Fyodor Stepanov- electronics doors: 20:00 | concert: 20:30 \*no entry during sets admission: suggested donation 8-15 € at the door Experimentik 2026 is supported by initiative neue musik berlin e.V. | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 12. | 26 | | | Skalitzer Straße 133 10999 Berlin Kreuzberg (top floor, above Fahimi Bar) | | |
-| | | | | | --- | --- | | Wednesday | 21.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=46) [*web\_asset*](http://www.westgermany.eu/) [*place*](http://maps.google.de/maps?q=Berlin,+Skalitzer+Stra%C3%9Fe+133,+10999+Berlin&hl=en&ie=UTF8&sll=51.151786,10.415039&sspn=15.428642,35.419922&vpsrc=0&hnear=Skalitzer+Stra%C3%9Fe+133,+Berlin+10999+Berlin&t=h&z=16) |
-| [West Germany](https://www.echtzeitmusik.de/index.php?page=venue&id=46) | | | | | | TOPO presents… FALTUNG Olivia Palmer Baker, bassoon Yorgos Dimitriadis, snare and preparations Chris Heenan, contrabass clarinet Jung-Jae Kim, tenor saxophone Vincent Laju, cello Adam Pultz Melbye, contrabass Matthias Müller, trombone Nils Ostendorf, trumpet Andreas Voccia, modular synthesizer Céline Voccia, synthesizer Antje Vowinckel, soprano saxophone Doors: 20:00 / Concert: 21:00 2 sets | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 17. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Thursday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
 | [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Truck Rurâl: Håvard Skaset: acoustic guitar Ståle Liavik Solberg: drums and percussion Khabat Abas : Cello Solo Info artists: https://conradsound.bandcamp.com/album/truck-rur-l doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
@@ -237,9 +202,24 @@
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks duo: Lorena Izquierdo - voice, actions Axel Dörner - trumpet, electronics + DJ`s TBA 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | VOODOO CHILD (Woodstock Rock) IT/USA Matteo Amadei – guitar / Tamar Iberri – vocal, keyboards Degian – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
 | [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Luca Atzori - overtone singing, ambient (IT) Mica Bloom - guitar, objects, experimental music (BER/IT) Amy & Her Quiet Experiments - vocals, electronics, improvised ambient (JP/BER) Poko Cox (DJ-Set) Donation Based. Doors: 19:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 05. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | TRU CARGO SERVICE Alexander Beierbach – tenor sax Torsten Papenheim – guitar Berit Jung – double bass Christian Marien – drums https://www.beritjung.de/projekte/tru-cargo-service/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 06. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | DER VORSATZ Rudi Mahall – reeds Gerhard Gschlössl – trombone Ben Lehmann – double bass Jan Leipnitz – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 06. | 01. | 27 | | | Gierkeplatz, 10585 Berlin Charlottenburg | | |
@@ -252,9 +232,19 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" LAUREN NEWTON / JOËLLE LÉANDRE Lauren Newton (US/DE): voice Joëlle Léandre (FR): double bass 19:00–19:45 soundwalk with Thomas Gerwin Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 08. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | THOMAS MACMILLAN, UK (ambient contemporary classical solo guitar) Thomas MacMillan – accoustic guitar https://thomasmacmillan.de/ https://alterschwedewedding.de Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 09. | 01. | 27 | | | Alt-Heiligensee 45/47, 13503 Berlin Heiligensee (on the village green) | | |
 | | | | | | --- | --- | | Saturday | 17.00 | | | | | | |
 | Dorfkirche Heiligensee | | | | | | Jack Day (organ, improvised) Buster Keaton´s silent comedy "Sherlock Jr." (1924) with improvised live music on the organ, in the series Heiligenseer Kirchenmusiken. Free entry, collection at the exit. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 09. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | HANNELORE (Pop/Rock/Jazz/Death Metal) Catherine Lorent – vocal, drums Tom Früchtl – guitar https://hnnnelore.com/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 10. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
@@ -287,9 +277,19 @@
 | Alten Schweden | | | | | | Henrik Walsdorff - Altsaxophon Bela Meinberg - Piano Ben Lehmann - Kontrabass Oli Steidle - Drums | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 16. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | HENRIK WALSDORFF EXPERIENCE Henrik Walsdorff – tenor sax Bela Meinberg – piano Ben Lehmann – double bass Oli Steidle – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 17. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Sassoon/Kellers Julie Sassoon - piano Willi Kellers - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Sunday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | EEDEN x BIGGER PICTURE Pip van Eeden – guitar Irma Neumüller – vocal Tobias Bech Lauesen – trumpet https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 20. | 01. | 27 | | | tik - Theater im Kino, Rigaerstraße 77, 10247 Berlin | | |
@@ -310,6 +310,11 @@
 | | 29. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Hamburger Bahnhof | | | | | | Alva Noto / Christian Fennesz CONTINUUM - In the Spirit of Ryuichi Sakamoto Beide Künstler verband eine enge und langjährige kreative Beziehung mit Sakamoto. Alva Noto, das Pseudonym des in Berlin lebenden Musikers und Künstlers Carsten Nicolai, arbeitete über viele Jahre mit ihm zusammen und veröffentlichte mit ihm insgesamt acht Alben, darunter die wegweisenden Werke Vrioon, Insen und Revep. Der in Wien lebende Komponist und Musiker Christian Fennesz, einer der Pioniere der Glitch-Musik, entwickelte mit Sakamoto einen ebenso eigenständigen künstlerischen Dialog. Gemeinsam veröffentlichten sie drei Alben und gingen mehrfach auf Tournee. Mit CONTINUUM finden die beiden Musiker erneut zusammen, um den kollaborativen Geist weiterzuführen, der ihre Zusammenarbeit mit Sakamoto geprägt hat. Dabei geht es nicht allein darum, die Vergangenheit zu reflektieren, sondern vielmehr darum, sein künstlerisches Vermächtnis als offenes Feld neuer Möglichkeiten zu begreifen – als lebendige Inspirationsquelle für neue Formen des musikalischen Ausdrucks. Die Performance entfaltet sich als eine ununterbrochene klangliche Reise, auf der elektronische Texturen, subtile Transformationen und immersive Klanglandschaften organisch ineinander übergehen. Klang, Video, Licht und Bühnendesign verbinden sich zu einem multisensorischen Erlebnis, in dem die visuellen und akustischen Dimensionen untrennbar miteinander verwoben sind. Tickets: 35 € / ermäßigt 25 € https://www.reservix.de/p/reservix/group/558097 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 29. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Alter Schwede | | | | | | DROP Ralf Pel – guitar, electronics Marcel Wältermann – drums Jana Weiz – sax https://www.drop-berlin.de/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 30. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |

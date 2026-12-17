@@ -128,47 +128,6 @@ Sun
 
 31
 
-## Wednesday, 16. December 2026
-
-[BEWEGUNGSBAUSTELLE
-
-A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
-
-Wed 16.12.26 15:00-18:00
-
-For free
-For children
-multilingual
-public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
-
-Ovaherero and Nama Claims for Intergenerational Justice
-
-Wed 16.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,in English
-public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
-
-Shaping Spaces for Gathering and Learning
-
-Wed 16.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,multilingual
-public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
-
-Songs of Refusal, Thread Returnings |
-نسيج ألحان العصيان والعودة
-
-Wed 16.12.26 15:00-19:00
-
-For free
-All ages welcome
-in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
-
 ## Thursday, 17. December 2026
 
 [BEWEGUNGSBAUSTELLE
@@ -786,5 +745,56 @@ For free
 All ages welcome
 in English
 public](https://spore-initiative.org/en/programming/participate/real-world-conservation-through-the-lens-of-malaysian-sea-turtles)
+
+## Saturday, 16. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sat 16.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sat 16.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sat 16.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Women's Collectives and the Creation of Stories
+
+A Storytelling Workshop with Surteli and Murilpaz
+
+Sat 16.01.27 15:00-17:00
+
+For free
+For adults,Participation for women\* only
+in English
+open for registration](https://spore-initiative.org/en/programming/participate/womens-collectives-and-the-creation-of-stories)[Seeds of Dignity
+
+A film screening and a report from southern Lebanon, followed by discussion and Q&A
+
+Sat 16.01.27 15:00-18:00
+
+Spore hosts
+For free
+For adults
+in English
+open for registration](https://spore-initiative.org/en/programming/participate/seeds-of-dignity)
 
 undefined

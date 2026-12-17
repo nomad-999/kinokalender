@@ -35,15 +35,7 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 ### Spielfilm
 
-[#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
-
-[Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
-
-Wim Wenders:
-
-#### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
-
-[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
+[#### La bola negra (OmU/OmeU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [#### Grandfilm RE:VISITED
 
@@ -59,6 +51,8 @@ Wim Wenders:
 
 [#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
 
+[#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
+
 [#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
 
 [Filmklassiker im Lichtblick-Kino:
@@ -69,6 +63,12 @@ Mathieu Kassovitz:
 
 [#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
 
+[Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
+
+Wim Wenders:
+
+#### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
+
 [Filmklassiker im Lichtblick-Kino
 
 David Lynch:
@@ -78,12 +78,6 @@ David Lynch:
 [#### The Fence (OmU)](https://lichtblick-kino.org/the-fence/)
 
 ### Dokumentarfilm
-
-[Berlin – Filme der Stadt
-
-#### Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
-
-[#### Music is a Frame – Manos Tsangaris (OmeU)](https://lichtblick-kino.org/music-is-a-frame/)
 
 [#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
 
@@ -98,6 +92,10 @@ David Lynch:
 [Florentina Holzinger:
 
 #### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
+
+[Berlin – Filme der Stadt
+
+#### Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
 
 ### Experimentalfilm
 
@@ -155,39 +153,6 @@ Das achtung berlin filmfestival präsentiert:
 
 heute:
 
-#### Mi 16.12.
-
-[17:30
-
-Berlin – Filme der Stadt
-
-Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)
-
-Tickets](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
-[19:00
-
-Music is a Frame – Manos Tsangaris (OmeU)
-
-Tickets](https://lichtblick-kino.org/music-is-a-frame/)
-[20:15
-
-Morgen vor langer Zeit
-
-in Anwesenheit der Regisseurin Luise Donschen
-
-Tickets](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
-[22:15
-
-Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
-
-*Wim Wenders:*
-
-Der Himmel über Berlin (OmeU)
-
-Tickets](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
-
----
-
 #### Do 17.12.
 
 [18:00
@@ -197,7 +162,7 @@ Broken English – Marianne Faithfull (OmU)
 Tickets](https://lichtblick-kino.org/broken-english/)
 [19:45
 
-La bola negra (OmeU)
+La bola negra (OmU)
 
 Tickets](https://lichtblick-kino.org/la-bola-negra/)
 
@@ -337,7 +302,7 @@ Helene Weigel – Revolutionärin im Rampenlicht
 Tickets](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
 [19:15
 
-La bola negra (OmeU)
+La bola negra (OmU)
 
 Tickets](https://lichtblick-kino.org/la-bola-negra/)
 [22:00

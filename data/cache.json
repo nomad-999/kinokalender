@@ -386,85 +386,9 @@
   ]
  },
  "fsk": {
-  "hash": "8bfd5ccae99d359bfe045562c4275931faec6584bdd2466e541ef2d96c228d62",
-  "updated": "2026-12-16T06:17:48.271194+01:00",
+  "hash": "c4f6301eac826b18eb78567bbd212acd0b76598cf91f02d8e0130b705b1d2a79",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
-   {
-    "uid": "4645f28aad8158ff520f@kinokalender",
-    "source": "fsk",
-    "title": "I Am Martin Parr",
-    "start": "2026-12-16T18:00:00+01:00",
-    "end": "2026-12-16T20:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://fsk-kino.peripherfilm.de/i-am-martin-parr/",
-    "ticket_url": null
-   },
-   {
-    "uid": "4332a4898f1891a0581a@kinokalender",
-    "source": "fsk",
-    "title": "Down And Out In Paris",
-    "start": "2026-12-16T18:15:00+01:00",
-    "end": "2026-12-16T20:15:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://fsk-kino.peripherfilm.de/down-and-out-in-paris/",
-    "ticket_url": null
-   },
-   {
-    "uid": "15b2f12b58323639c42f@kinokalender",
-    "source": "fsk",
-    "title": "Parallele Leben",
-    "start": "2026-12-16T19:45:00+01:00",
-    "end": "2026-12-16T21:45:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://fsk-kino.peripherfilm.de/parallele-leben/",
-    "ticket_url": null
-   },
-   {
-    "uid": "9bac58d1b4955b43e09c@kinokalender",
-    "source": "fsk",
-    "title": "Wild Horse Nine",
-    "start": "2026-12-16T20:15:00+01:00",
-    "end": "2026-12-16T22:15:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
-    "ticket_url": null
-   },
    {
     "uid": "13f3f0647671a796145c@kinokalender",
     "source": "fsk",
@@ -1950,85 +1874,9 @@
   ]
  },
  "lichtblick": {
-  "hash": "dba1549be401525c0368b43d266ef72291c838eb2e76d15a909ac2f5d9126027",
-  "updated": "2026-12-16T06:17:48.271194+01:00",
+  "hash": "6ba4e38b0530507e2a9dded170c53700c67ba31554b15d53795a265fdf888511",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
-   {
-    "uid": "131cd618cf4d0f89d23d@kinokalender",
-    "source": "lichtblick",
-    "title": "Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990",
-    "start": "2026-12-16T17:30:00+01:00",
-    "end": "2026-12-16T19:30:00+01:00",
-    "all_day": false,
-    "series": "Berlin – Filme der Stadt",
-    "director": null,
-    "country_year": null,
-    "language_version": "OmeU",
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/",
-    "ticket_url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/"
-   },
-   {
-    "uid": "be4f31e14c95191fd6b1@kinokalender",
-    "source": "lichtblick",
-    "title": "Music is a Frame – Manos Tsangaris",
-    "start": "2026-12-16T19:00:00+01:00",
-    "end": "2026-12-16T21:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": "OmeU",
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://lichtblick-kino.org/music-is-a-frame/",
-    "ticket_url": "https://lichtblick-kino.org/music-is-a-frame/"
-   },
-   {
-    "uid": "aae5698f87be5d4b12c7@kinokalender",
-    "source": "lichtblick",
-    "title": "Morgen vor langer Zeit",
-    "start": "2026-12-16T20:15:00+01:00",
-    "end": "2026-12-16T22:15:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "in Anwesenheit der Regisseurin Luise Donschen",
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://lichtblick-kino.org/morgen-vor-langer-zeit/",
-    "ticket_url": "https://lichtblick-kino.org/morgen-vor-langer-zeit/"
-   },
-   {
-    "uid": "37d5a04db20dba1eccc5@kinokalender",
-    "source": "lichtblick",
-    "title": "Der Himmel über Berlin",
-    "start": "2026-12-16T22:15:00+01:00",
-    "end": "2026-12-17T00:15:00+01:00",
-    "all_day": false,
-    "series": "Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt",
-    "director": null,
-    "country_year": null,
-    "language_version": "OmeU",
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/",
-    "ticket_url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/"
-   },
    {
     "uid": "284f33fa77e6d704d448@kinokalender",
     "source": "lichtblick",
@@ -2046,7 +1894,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/broken-english/",
-    "ticket_url": "https://lichtblick-kino.org/broken-english/"
+    "ticket_url": null
    },
    {
     "uid": "a46a0ec7af96f94d8490@kinokalender",
@@ -2058,14 +1906,14 @@
     "series": null,
     "director": null,
     "country_year": null,
-    "language_version": "OmeU",
+    "language_version": "OmU",
     "note": null,
     "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "39bede18e79ec91b28f3@kinokalender",
@@ -2084,7 +1932,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/",
-    "ticket_url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/"
+    "ticket_url": null
    },
    {
     "uid": "ab24c0ccffb403811a00@kinokalender",
@@ -2093,7 +1941,7 @@
     "start": "2026-12-19T18:15:00+01:00",
     "end": "2026-12-19T20:15:00+01:00",
     "all_day": false,
-    "series": "Grandfilm Re:visited",
+    "series": "Grandfilm RE:VISITED",
     "director": null,
     "country_year": null,
     "language_version": "OmU",
@@ -2103,7 +1951,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
-    "ticket_url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/"
+    "ticket_url": null
    },
    {
     "uid": "f7e930b9c8993a298a46@kinokalender",
@@ -2122,7 +1970,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "62dfd760cfee5b021e45@kinokalender",
@@ -2135,13 +1983,13 @@
     "director": null,
     "country_year": null,
     "language_version": "OV",
-    "note": "Midnight at start of 20.12.",
+    "note": "Page time 24:00 on Sa 19.12.; starts at midnight of 20.12.",
     "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/casablanca/",
-    "ticket_url": "https://lichtblick-kino.org/casablanca/"
+    "ticket_url": null
    },
    {
     "uid": "045486e4d9823008c844@kinokalender",
@@ -2160,7 +2008,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/",
-    "ticket_url": "https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/"
+    "ticket_url": null
    },
    {
     "uid": "c623dd3a01b43161703e@kinokalender",
@@ -2179,7 +2027,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
-    "ticket_url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+    "ticket_url": null
    },
    {
     "uid": "29feb3c0cb8e9e78e7dc@kinokalender",
@@ -2198,7 +2046,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/",
-    "ticket_url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/"
+    "ticket_url": null
    },
    {
     "uid": "9dd248f49e0591928d03@kinokalender",
@@ -2217,7 +2065,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/vaterland/",
-    "ticket_url": "https://lichtblick-kino.org/vaterland/"
+    "ticket_url": null
    },
    {
     "uid": "73ead1559d5bb68a64ea@kinokalender",
@@ -2236,7 +2084,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/morgen-vor-langer-zeit/",
-    "ticket_url": "https://lichtblick-kino.org/morgen-vor-langer-zeit/"
+    "ticket_url": null
    },
    {
     "uid": "9d46ce305eaa7e2afed7@kinokalender",
@@ -2255,7 +2103,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "d17470487b8708ecccff@kinokalender",
@@ -2274,7 +2122,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-achtung-fertig-abflug",
-    "ticket_url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-achtung-fertig-abflug"
+    "ticket_url": null
    },
    {
     "uid": "73f42439b044fabfdc00@kinokalender",
@@ -2293,7 +2141,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-alles-in-bewegung",
-    "ticket_url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-alles-in-bewegung"
+    "ticket_url": null
    },
    {
     "uid": "0636b81f1b1b3dd2c4f8@kinokalender",
@@ -2312,7 +2160,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-i-miss-you",
-    "ticket_url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-i-miss-you"
+    "ticket_url": null
    },
    {
     "uid": "06b4634490b4eae36f59@kinokalender",
@@ -2331,7 +2179,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-unless-we-dance",
-    "ticket_url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-unless-we-dance"
+    "ticket_url": null
    },
    {
     "uid": "87178a620f606c83b4c8@kinokalender",
@@ -2350,7 +2198,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
-    "ticket_url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+    "ticket_url": null
    },
    {
     "uid": "d0c68884e519c5cd63da@kinokalender",
@@ -2369,7 +2217,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
-    "ticket_url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/"
+    "ticket_url": null
    },
    {
     "uid": "72ba882f3d11da4151c0@kinokalender",
@@ -2381,14 +2229,14 @@
     "series": null,
     "director": null,
     "country_year": null,
-    "language_version": "OmeU",
+    "language_version": "OmU",
     "note": null,
     "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "8c7b516f26f34e278707@kinokalender",
@@ -2407,7 +2255,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/broken-english/",
-    "ticket_url": "https://lichtblick-kino.org/broken-english/"
+    "ticket_url": null
    },
    {
     "uid": "9cbb8eadedefae128709@kinokalender",
@@ -2426,7 +2274,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/",
-    "ticket_url": "https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/"
+    "ticket_url": null
    },
    {
     "uid": "f24a8b4b8eae2d7b72cf@kinokalender",
@@ -2445,7 +2293,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
-    "ticket_url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+    "ticket_url": null
    },
    {
     "uid": "ec38b7a945691ab3de16@kinokalender",
@@ -2464,7 +2312,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/vaterland/",
-    "ticket_url": "https://lichtblick-kino.org/vaterland/"
+    "ticket_url": null
    },
    {
     "uid": "da0a785fa65dda19bbb9@kinokalender",
@@ -2483,7 +2331,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/biermann/",
-    "ticket_url": "https://lichtblick-kino.org/biermann/"
+    "ticket_url": null
    },
    {
     "uid": "de04a85ca5b43d3a329c@kinokalender",
@@ -2502,7 +2350,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
-    "ticket_url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/"
+    "ticket_url": null
    },
    {
     "uid": "7cdbd1733721499a68b5@kinokalender",
@@ -2521,7 +2369,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "71f4233a3286e39e5926@kinokalender",
@@ -2540,7 +2388,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/lamore-kasper/",
-    "ticket_url": "https://lichtblick-kino.org/lamore-kasper/"
+    "ticket_url": null
    },
    {
     "uid": "191510cd6ad830ef4036@kinokalender",
@@ -2559,7 +2407,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/",
-    "ticket_url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/"
+    "ticket_url": null
    },
    {
     "uid": "d0525bddcceff43f24fe@kinokalender",
@@ -2578,7 +2426,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/broken-english/",
-    "ticket_url": "https://lichtblick-kino.org/broken-english/"
+    "ticket_url": null
    },
    {
     "uid": "6f518ef497ae78ad3819@kinokalender",
@@ -2587,7 +2435,7 @@
     "start": "2026-12-28T22:15:00+01:00",
     "end": "2026-12-29T00:15:00+01:00",
     "all_day": false,
-    "series": "Filmklassiker im Lichtblick-Kino – Mathieu Kassovitz",
+    "series": "Mathieu Kassovitz",
     "director": null,
     "country_year": null,
     "language_version": "OmeU",
@@ -2597,7 +2445,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-haine-wa/",
-    "ticket_url": "https://lichtblick-kino.org/la-haine-wa/"
+    "ticket_url": null
    },
    {
     "uid": "3d5f23281775adf7a4cb@kinokalender",
@@ -2616,7 +2464,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/biermann/",
-    "ticket_url": "https://lichtblick-kino.org/biermann/"
+    "ticket_url": null
    },
    {
     "uid": "fc72bfe8d5e97fb350e4@kinokalender",
@@ -2635,7 +2483,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/",
-    "ticket_url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/"
+    "ticket_url": null
    },
    {
     "uid": "fcabb520208dd0f2348a@kinokalender",
@@ -2654,7 +2502,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
-    "ticket_url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/"
+    "ticket_url": null
    },
    {
     "uid": "226875c15cc9c3019e8e@kinokalender",
@@ -2673,7 +2521,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/le-citta-di-pianura/",
-    "ticket_url": "https://lichtblick-kino.org/le-citta-di-pianura/"
+    "ticket_url": null
    },
    {
     "uid": "195d8a07177dfd01da34@kinokalender",
@@ -2692,7 +2540,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
-    "ticket_url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+    "ticket_url": null
    },
    {
     "uid": "51375c09885441ee29f3@kinokalender",
@@ -2701,7 +2549,7 @@
     "start": "2026-12-30T17:30:00+01:00",
     "end": "2026-12-30T19:30:00+01:00",
     "all_day": false,
-    "series": "Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt",
+    "series": "Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt – Wim Wenders",
     "director": null,
     "country_year": null,
     "language_version": "OmeU",
@@ -2711,7 +2559,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/",
-    "ticket_url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/"
+    "ticket_url": null
    },
    {
     "uid": "08932d51d55cfdc5cb1b@kinokalender",
@@ -2730,7 +2578,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/eternity/",
-    "ticket_url": "https://lichtblick-kino.org/eternity/"
+    "ticket_url": null
    },
    {
     "uid": "2a7675568e94d4a91fde@kinokalender",
@@ -2749,7 +2597,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "317ea4e8cfbfdc8e409b@kinokalender",
@@ -2768,7 +2616,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/",
-    "ticket_url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/"
+    "ticket_url": null
    },
    {
     "uid": "48e307e3015d6bf8c85b@kinokalender",
@@ -2787,7 +2635,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/",
-    "ticket_url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/"
+    "ticket_url": null
    },
    {
     "uid": "8cea8e431a36207cd841@kinokalender",
@@ -2806,7 +2654,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "083abc38eb46f36a8306@kinokalender",
@@ -2815,7 +2663,7 @@
     "start": "2027-01-02T22:15:00+01:00",
     "end": "2027-01-03T00:15:00+01:00",
     "all_day": false,
-    "series": "Filmklassiker im Lichtblick-Kino – Mathieu Kassovitz",
+    "series": "Mathieu Kassovitz",
     "director": null,
     "country_year": null,
     "language_version": "OmeU",
@@ -2825,7 +2673,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-haine-wa/",
-    "ticket_url": "https://lichtblick-kino.org/la-haine-wa/"
+    "ticket_url": null
    },
    {
     "uid": "af403dfedc6c6fa7f02b@kinokalender",
@@ -2838,13 +2686,13 @@
     "director": null,
     "country_year": null,
     "language_version": "OV",
-    "note": "Printed as 24:00 on 02.01.; midnight at start of 03.01.",
+    "note": "Page time 24:00 on Sa 02.01.; starts at midnight of 03.01.",
     "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/casablanca/",
-    "ticket_url": "https://lichtblick-kino.org/casablanca/"
+    "ticket_url": null
    },
    {
     "uid": "d4f83aa8940e9ee19824@kinokalender",
@@ -2863,7 +2711,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
-    "ticket_url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+    "ticket_url": null
    },
    {
     "uid": "4c984ad43b33012572f0@kinokalender",
@@ -2882,7 +2730,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/",
-    "ticket_url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/"
+    "ticket_url": null
    },
    {
     "uid": "5cd634ac695f8d779b94@kinokalender",
@@ -2901,7 +2749,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/",
-    "ticket_url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/"
+    "ticket_url": null
    },
    {
     "uid": "aef4a5b3a9a195d61c99@kinokalender",
@@ -2920,7 +2768,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/eternity/",
-    "ticket_url": "https://lichtblick-kino.org/eternity/"
+    "ticket_url": null
    },
    {
     "uid": "dde16eccb57066e6c8a8@kinokalender",
@@ -2939,7 +2787,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/mulholland-drive-wa/",
-    "ticket_url": "https://lichtblick-kino.org/mulholland-drive-wa/"
+    "ticket_url": null
    },
    {
     "uid": "0245c19d9017f9088071@kinokalender",
@@ -2958,7 +2806,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
-    "ticket_url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/"
+    "ticket_url": null
    },
    {
     "uid": "5ecb7c0e8a2a79f14422@kinokalender",
@@ -2977,7 +2825,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/vaterland/",
-    "ticket_url": "https://lichtblick-kino.org/vaterland/"
+    "ticket_url": null
    },
    {
     "uid": "965312d669655fbc84d9@kinokalender",
@@ -2996,7 +2844,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/the-fence/",
-    "ticket_url": "https://lichtblick-kino.org/the-fence/"
+    "ticket_url": null
    },
    {
     "uid": "72e6e1f12eefa274500c@kinokalender",
@@ -3015,7 +2863,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/la-bola-negra/",
-    "ticket_url": "https://lichtblick-kino.org/la-bola-negra/"
+    "ticket_url": null
    },
    {
     "uid": "46bb4cd333530755d5db@kinokalender",
@@ -3034,7 +2882,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/biermann/",
-    "ticket_url": "https://lichtblick-kino.org/biermann/"
+    "ticket_url": null
    },
    {
     "uid": "2b51c0114db15bba3891@kinokalender",
@@ -3053,7 +2901,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/the-fence/",
-    "ticket_url": "https://lichtblick-kino.org/the-fence/"
+    "ticket_url": null
    },
    {
     "uid": "08b96e13774341ed07b3@kinokalender",
@@ -3072,7 +2920,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
-    "ticket_url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/"
+    "ticket_url": null
    },
    {
     "uid": "2dfb48eafaa7ea28bddf@kinokalender",
@@ -3091,7 +2939,7 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/the-fence/",
-    "ticket_url": "https://lichtblick-kino.org/the-fence/"
+    "ticket_url": null
    },
    {
     "uid": "dc22b0b7998315fb1f9c@kinokalender",
@@ -3100,7 +2948,7 @@
     "start": "2027-01-06T22:00:00+01:00",
     "end": "2027-01-07T00:00:00+01:00",
     "all_day": false,
-    "series": "Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt",
+    "series": "Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt – Wim Wenders",
     "director": null,
     "country_year": null,
     "language_version": "OmeU",
@@ -3110,160 +2958,27 @@
     "address": null,
     "cancelled": false,
     "url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/",
-    "ticket_url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/"
+    "ticket_url": null
    }
   ]
  },
  "echtzeitmusik": {
-  "hash": "1faf094d0fd8c554624df854310b218cde9fd1167cae422eaaf1c8590a259bea",
-  "updated": "2026-12-16T14:17:56.357453+01:00",
+  "hash": "fd683d39d18c797494c1541ffe4d72461c89c78cc7a2622b3c2800fbb9b9660e",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
    {
-    "uid": "1dd770de4b431adf358f@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "Sigrid Sand Angelsen / Beat Keller / Burkhard Beins / Chloë Sobek",
-    "start": "2026-12-16T20:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors at 19:30, music at 20:00 sharp",
-    "description": "Sigrid Sand Angelsen - cello; Beat Keller - feedback electric guitar; Burkhard Beins - percussion; Chloë Sobek - violone, electronics",
-    "venue": "RCHTN25",
-    "address": "Gerichtstraße 25, Laden links, 13347 Berlin Wedding",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "0e1503373135474cd69d@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "SHUFFLE TIME",
-    "start": "2026-12-16T20:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Ida Eickhoff - vocal; Peppa Gocht - trumpet/flugelhorn/vocal; Luca Voigt - alto sax; Sebastian Groh - tenor sax; Joshua Lochas - piano; Lasse Walther - e-bass; Andrii Klochai - drums",
-    "venue": "Alter Schwede",
-    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "8d33aaa42374d0ac0ee8@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "GAMUT INC listening session",
-    "start": "2026-12-16T20:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 19.00, start 20.00, free entrance",
-    "description": "GAMUT INC listening session for the new album 'music for air' (computer-controlled pipe organ).",
-    "venue": "after berlin",
-    "address": "Köpenicker Straße 187-188, 10997 Berlin (backyard left side)",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "54d42f61624c637ca0b3@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "Lukas Traxel / Antoine Pierre / Théo Duboule",
-    "start": "2026-12-16T20:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "By donation, suggested 10-20€",
-    "description": "Lukas Traxel (double bass), Antoine Pierre (drums), Théo Duboule (guitar)",
-    "venue": "YSY Bar",
-    "address": "Frankfurter Allee 23, 10247 Berlin",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "30d1971dc8e80ba1e86b@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "SCHLIPPENBACH / WALSDORFF QUARTETT",
-    "start": "2026-12-16T20:30:00+01:00",
-    "end": "2026-12-16T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 20h, admission 10€",
-    "description": "Alexander von Schlippenbach - piano; Henrik Walsdorff - altosaxophone; Antonio Borghini - doublebass; Jan Leipnitz - drums",
-    "venue": "PANDA platforma",
-    "address": "Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin",
-    "cancelled": false,
-    "url": "https://panda-platforma.berlin",
-    "ticket_url": null
-   },
-   {
-    "uid": "d88dd7d448b44082f00b@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "Experimentik #99",
-    "start": "2026-12-16T20:30:00+01:00",
-    "end": "2026-12-16T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 20:00; no entry during sets; suggested donation 8-15 €",
-    "description": "2 x solo: Judith Hamann - cello and electronics; Fyodor Stepanov - electronics",
-    "venue": "Experimentik (tik - Theater im Kino)",
-    "address": "Rigaerstraße 77, 10247 Berlin",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "c707d4ce48941f4c2d7c@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "FALTUNG",
-    "start": "2026-12-16T21:00:00+01:00",
-    "end": "2026-12-16T23:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 20:00; 2 sets",
-    "description": "TOPO presents… Olivia Palmer Baker (bassoon), Yorgos Dimitriadis (snare), Chris Heenan (contrabass clarinet), Jung-Jae Kim (tenor sax), Vincent Laju (cello), Adam Pultz Melbye (contrabass), Matthias Müller (trombone), Nils Ostendorf (trumpet), Andreas Voccia (modular synthesizer), Céline Voccia (synthesizer), Antje Vowinckel (soprano sax)",
-    "venue": "West Germany",
-    "address": "Skalitzer Straße 133 10999 Berlin Kreuzberg (top floor, above Fahimi Bar)",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "05919d62eabc15f36886@kinokalender",
+    "uid": "63d4fa7e6fcdd74189da@kinokalender",
     "source": "echtzeitmusik",
     "title": "Truck Rurâl",
-    "start": "2026-12-17T20:00:00+01:00",
-    "end": "2026-12-17T22:00:00+01:00",
+    "start": "2026-12-17T19:30:00+01:00",
+    "end": "2026-12-17T21:30:00+01:00",
     "all_day": false,
     "series": null,
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors at 19:30, music at 20:00 sharp",
-    "description": "Håvard Skaset (acoustic guitar), Ståle Liavik Solberg (drums and percussion), Khabat Abas (cello solo)",
+    "note": "Doors 19:30, music 20:00 sharp",
+    "description": "Håvard Skaset: acoustic guitar; Ståle Liavik Solberg: drums and percussion; Khabat Abas: cello solo",
     "venue": "RCHTN25",
     "address": "Gerichtstraße 25, Laden links, 13347 Berlin Wedding",
     "cancelled": false,
@@ -3282,7 +2997,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 19:30, concert 20:00",
-    "description": "Hannes Buder (cello), Giuseppe Bottiglieri (doublebass), Silvio Annese (drums). Record release tour 'Birds' (2026, Not Two Records)",
+    "description": "Record release tour, Birds (2026, Not Two Records). Hannes Buder: cello; Giuseppe Bottiglieri: doublebass; Silvio Annese: drums",
     "venue": "Oblomov",
     "address": "Lenaustraße 7, 12047 Berlin Neukölln",
     "cancelled": false,
@@ -3301,7 +3016,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "M. Richter (lap steel), M. Schmolling (synthesizer), J. Raff (sax-o-phone), H. Niepold (percussion)",
+    "description": "M. Richter: lap steel; M. Schmolling: synthesizer; J. Raff: sax-o-phone; H. Niepold: percussion",
     "venue": "Kukumu",
     "address": "Lübecker Straße 43, 10559 Berlin Moabit",
     "cancelled": false,
@@ -3320,7 +3035,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Gemma Ray (voice, guitar), Mike Majkowski (bass), Steve Heather (drums)",
+    "description": "Gemma Ray: voice, guitar; Mike Majkowski: bass; Steve Heather: drums",
     "venue": "Rotbart",
     "address": "Böhmische Straße 43, 12055 Berlin Neukölln",
     "cancelled": false,
@@ -3338,8 +3053,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors open 19:00",
-    "description": "Joe Baiza - guitar",
+    "note": "Doors open 19:00 / Start 20:00",
+    "description": "Joe Baiza: guitar, solo improvisation",
     "venue": "Laura Mars Gallery",
     "address": "Bülowstraße 52, 10783 Berlin",
     "cancelled": false,
@@ -3347,9 +3062,9 @@
     "ticket_url": null
    },
    {
-    "uid": "14806b3eb3999b540c44@kinokalender",
+    "uid": "ebf1545c12801e57d9b6@kinokalender",
     "source": "echtzeitmusik",
-    "title": "DISSIDENTS IN AUSLAND DISSIDENTS LXXXVII",
+    "title": "DISSIDENTS IN AUSLAND LXXXVII",
     "start": "2026-12-17T20:00:00+01:00",
     "end": "2026-12-17T22:00:00+01:00",
     "all_day": false,
@@ -3357,8 +3072,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 19h",
-    "description": "Jan Bára (electric guitar), Miriam Leo (piano), Marcello Busato (drums), Alexander Markvart (electronics), Hada Benedito (electronics); Lorena in da Club",
+    "note": "Open doors 19h, concert 20h",
+    "description": "Jan Bára: electric guitar; Miriam Leo: piano; Marcello Busato: drums; Alexander Markvart: electronics; Hada Benedito: electronics",
     "venue": "ausland",
     "address": "Lychener Straße 60, 10437 Berlin",
     "cancelled": false,
@@ -3366,9 +3081,9 @@
     "ticket_url": null
    },
    {
-    "uid": "ed40d9b7e236b774db7a@kinokalender",
+    "uid": "c7e72bd771a0d34189ec@kinokalender",
     "source": "echtzeitmusik",
-    "title": "FINN LOXBO / RYAN PACKARD",
+    "title": "FINN LOXBO solo guitar / RYAN PACKARD solo percussion",
     "start": "2026-12-17T20:30:00+01:00",
     "end": "2026-12-17T22:30:00+01:00",
     "all_day": false,
@@ -3377,7 +3092,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 20:00 / Start 20:30",
-    "description": "Finn Loxbo solo guitar, record release of Lummernikt (Fönstret 2026); Ryan Packard solo percussion",
+    "description": "Finn Loxbo: solo guitar, record release of Lummernikt (Fönstret 2026); Ryan Packard: solo percussion",
     "venue": "Sowieso",
     "address": "Weisestraße 24, 12049 Berlin Neukölln",
     "cancelled": false,
@@ -3395,12 +3110,12 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 20:00; entrance upon friendly consideration",
-    "description": "Verónica Mota (Espectra Negra), Orinoko, Alienationist - sound art, electronics, poetry and ambient",
+    "note": "Doors: 20:00 / Shows: 20:30",
+    "description": "Line-up: Verónica Mota (Espectra Negra), Orinoko, Alienationist",
     "venue": "Neue Zukunft",
     "address": "Alt-Stralau 68, 10245 Berlin",
     "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "url": "https://camembertelectrique.bandcamp.com/album/nihil",
     "ticket_url": null
    },
    {
@@ -3414,8 +3129,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors open 15:00; video screening from 15:00; hosted by MAG Montero Art Gallery",
-    "description": "Vinyl listening session & video screening curated by Anne-Louise Frei; Valentina Berthelon (CL), Tobias Freund (DE), Martin Schopf (CL/DE), Ronald Patrick (CL)",
+    "note": "Doors open 15:00; video screening from 15:00; vinyl listening session 18:00",
+    "description": "Vinyl listening session & video screening curated by Anne-Louise Frei; hosted by MAG Montero Art Gallery. Artists: Valentina Berthelon, Tobias Freund, Martin Schopf, Ronald Patrick",
     "venue": "frei-raum.berlin",
     "address": "Kronenstraße 42, 10117 Berlin",
     "cancelled": false,
@@ -3434,7 +3149,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Elias Aboud (perc), Saleh Katbeh (oud), Angela Boutros (piano), Basilius Alawad (cello), Yazan Alsabbagh (clarinet), guest Hussein Atfeh (voice)",
+    "description": "Elias Aboud: percussion; Saleh Katbeh: oud; Angela Boutros: piano; Basilius Alawad: violoncello; Yazan Alsabbagh: clarinet; guest Hussein Atfeh: voice",
     "venue": "Konzerthaus Berlin Werner-Otto-Saal",
     "address": "Gendarmenmarkt, 10117 Berlin-Mitte",
     "cancelled": false,
@@ -3453,7 +3168,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 19:30, concert 20:00",
-    "description": "Florian Müller (guitar), Justin Remfrey (bass), Timothy Remfrey (drums), Louis Protzer (keys), Bruno Bolz (guitar), Marius Wankel (drums)",
+    "description": "Florian Müller: guitar; Justin Remfrey: bass; Timothy Remfrey: drums; Louis Protzer: keys; Bruno Bolz: guitar; Marius Wankel: drums",
     "venue": "Freudenhaus",
     "address": "Lottumstraße 9, 10119 Berlin",
     "cancelled": false,
@@ -3472,11 +3187,11 @@
     "country_year": null,
     "language_version": null,
     "note": "Donations sliding scale 10-20 Euro",
-    "description": "Ludwig Hornung (piano), Matthias Pichler (bass), Jan Leipnitz (drums)",
+    "description": "Ludwig Hornung: piano; Matthias Pichler: bass; Jan Leipnitz: drums",
     "venue": "Alter Schwede",
     "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
-    "url": "https://www.ludwighornung.de/",
+    "url": "https://alterschwedewedding.de/",
     "ticket_url": null
    },
    {
@@ -3491,7 +3206,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Paul Engelmann (reeds), Peer Neumann (e.piano), Gerry Franke (guitar), Ritchie Müller (bass), Aldtie Mann (drums & musical direction)",
+    "description": "Paul Engelmann: reeds; Peer Neumann: e.piano; Gerry Franke: guitar; Ritchie Müller: bass; Aldtie Mann: drums & musical direction",
     "venue": "Little Stage Club",
     "address": "Jonasstraße 1, 12053 Berlin Neukölln",
     "cancelled": false,
@@ -3510,27 +3225,8 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Sofia Salvo and Eli Piña (saxophone duo peek), Siri Salminen (dance, choreography, improvisation), Samuel Hall (drums, percussion, objects), Clementi/Stern (Anna Clementi - voice & performance; Thomas Stern - sound)",
+    "description": "Sofia Salvo and Eli Piña (saxophone duo peek); Siri Salminen (dance, choreography, improvisation, neo-flamenco); Samuel Hall (drums, percussion, objects); Clementi/Stern: Anna Clementi (voice & performance), Thomas Stern (sound)",
     "venue": "untergrün",
-    "address": "Kastanienallee 77, 10435 Berlin",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "0796112cc3d373550391@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "TOMA CHOCOLATE! #27",
-    "start": "2026-12-18T20:00:00+01:00",
-    "end": "2026-12-18T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 20:00 / Start 20:30",
-    "description": "Alexandra Cárdenas, MOSSWAVE (live coding improvisation); Lucio Capece, 7 DA melodies for electric guitar, tuned field recordings and pulses",
-    "venue": "Sowieso",
     "address": "Kastanienallee 77, 10435 Berlin",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
@@ -3556,28 +3252,9 @@
     "ticket_url": null
    },
    {
-    "uid": "00f454165d6f33a972ad@kinokalender",
+    "uid": "7533b7da9315158d52c5@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Tobias Euler – live performance with robotic instruments",
-    "start": "2026-12-19T12:00:00+01:00",
-    "end": "2026-12-19T14:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Exhibition Saturday and Sunday 12:00–20:00",
-    "description": "Sonic Shift walk-through sound installation; Tobias Euler presents new compositions for robotic instruments",
-    "venue": "Kapelle99",
-    "address": "Boxhagener Straße 99, 10245 Berlin",
-    "cancelled": false,
-    "url": "https://studioeuler.com/sonicshift",
-    "ticket_url": null
-   },
-   {
-    "uid": "54cfbbc9c45a81a49792@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "SONIC SHIFT (walk-through exhibition)",
+    "title": "Tobias Euler – live performance with robotic instruments (SONIC SHIFT)",
     "start": "2026-12-19T12:00:00+01:00",
     "end": "2026-12-19T14:00:00+01:00",
     "all_day": false,
@@ -3586,7 +3263,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Tobias Euler – live performance with robotic instruments; walk-through sound installation with automated instruments",
+    "description": "Walk-through sound installation SONIC SHIFT; exhibition Sat and Sun 12:00–20:00",
     "venue": "Kapelle99",
     "address": "Boxhagener Straße 99, 10245 Berlin",
     "cancelled": false,
@@ -3596,7 +3273,7 @@
    {
     "uid": "8bcf7257b3ac5c5ed209@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Antje Vowinckel / Birgit Ulher / Hannes Buder & the Italian Brotherhood",
+    "title": "Antje Vowinckel, Birgit Ulher & Hannes Buder & the Italian Brotherhood",
     "start": "2026-12-19T19:30:00+01:00",
     "end": "2026-12-19T21:30:00+01:00",
     "all_day": false,
@@ -3604,18 +3281,18 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 19:30, music 20:00, entry donation based",
-    "description": "Antje Vowinckel (soprano sax), Birgit Ulher (trumpet), Hannes Buder (cello, guitar), Giuseppe Bottiglieri (double bass), Silvio Annese (drums)",
+    "note": "Doors 19:30, music 20:00; entry donation based",
+    "description": "Antje Vowinckel: soprano sax; Birgit Ulher: trumpet; Hannes Buder: cello, guitar; Giuseppe Bottiglieri: double bass; Silvio Annese: drums",
     "venue": "dim things",
     "address": "Mahlowerstraße 7, 12049 Berlin Neukölln",
     "cancelled": false,
-    "url": "https://dimthings.de",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
-    "uid": "986e4c1ee44b122129ff@kinokalender",
+    "uid": "9670a5db48f6bea02091@kinokalender",
     "source": "echtzeitmusik",
-    "title": "SONIC SHIFT",
+    "title": "SONIC SHIFT – live performance",
     "start": "2026-12-19T20:00:00+01:00",
     "end": "2026-12-19T22:00:00+01:00",
     "all_day": false,
@@ -3623,8 +3300,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Exhibition 12:00–20:00 on 19–20 December 2026",
-    "description": "Walk-through sound installation with live performance by Tobias Euler on robotic instruments",
+    "note": null,
+    "description": "Tobias Euler: live performance with robotic instruments; new compositions for automated instruments",
     "venue": "Kapelle 99",
     "address": "Boxhagener Straße 99, 10245 Berlin",
     "cancelled": false,
@@ -3643,7 +3320,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Ensemble Fincan: Petra Woisetschläger (piano, vocals), Dina Hellwig (dance, vocals), Roman Stolyar (piano, flutes), Udo Betz (double bass), Philipp Caspari (vocals), Helmut Bieler-Wendt (violin). Chamber opera for improvised music and performance by Inga Franke and Ensemble Fincan",
+    "description": "Ensemble Fincan: Petra Woisetschläger (piano, voice); Dina Hellwig (dance, voice); Roman Stolyar (piano, flutes); Udo Betz (double bass); Philipp Caspari (voice); Helmut Bieler-Wendt (violin). Chamber opera for improvised music and performance by Inga Franke",
     "venue": "Fincan",
     "address": "Altenbraker Straße 26, 12051 Berlin",
     "cancelled": false,
@@ -3651,9 +3328,9 @@
     "ticket_url": null
    },
    {
-    "uid": "02ae6ddafd9a59d78856@kinokalender",
+    "uid": "dabaae21d397615b6c44@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Hannes Buder & The Italian Brotherhood",
+    "title": "TAKASE–ERDMANN–KRUSE–OHLMEIER–WANKEL",
     "start": "2026-12-19T20:00:00+01:00",
     "end": "2026-12-19T22:00:00+01:00",
     "all_day": false,
@@ -3661,27 +3338,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 19:30, music 20:00, entry donation based",
-    "description": "Antje Vowinckel - soprano sax; Birgit Ulher - trumpet; Hannes Buder - cello, gitarre; Giuseppe Bottiglieri - kontrabass; Silvio Annese - schlagzeug",
-    "venue": "dim things",
-    "address": "Mahlowerstraße 7, 12049 Berlin Neukölln",
-    "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
-    "ticket_url": null
-   },
-   {
-    "uid": "97a8252540bff444e8f2@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "TAKASE–ERDMANN–KRUSE–OHLMEIER–WANKEL",
-    "start": "2026-12-19T20:30:00+01:00",
-    "end": "2026-12-19T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
     "note": "Doors 20:00 / Start 20:30",
-    "description": "Aki Takase (piano), Daniel Erdmann (tenor and soprano sax), Yuma Kruse (cello), Mia Ohlmeier (drums), Marius Wankel (drums)",
+    "description": "Aki Takase: piano; Daniel Erdmann: tenor and soprano sax; Yuma Kruse: cello; Mia Ohlmeier: drums; Marius Wankel: drums",
     "venue": "Sowieso",
     "address": "Weisestraße 24, 12049 Berlin Neukölln",
     "cancelled": false,
@@ -3700,7 +3358,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Ber.I.O., conducted improvising orchestra founded by Anna Kaluza in 2010; large line-up of strings, reeds, brass, voice and electronics including Willi Kellers, Marcello Busato, Amy Green, Anna Kaluza, Henrik Walsdorff, Maja von Kriegstein and others",
+    "description": "Berlin Improvisers Orchestra (Ber.I.O.) conducted improvisation ensemble with numerous musicians on saxophones, strings, brass, drums, bass, electronics and voice",
     "venue": "Kühlspot Social Club",
     "address": "Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee",
     "cancelled": false,
@@ -3708,9 +3366,9 @@
     "ticket_url": null
    },
    {
-    "uid": "85a6b20881dc21066ac0@kinokalender",
+    "uid": "756d8fa17cf786cebcc0@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Tobias Euler – SONIC SHIFT (exhibition)",
+    "title": "Tobias Euler – live performance with robotic instruments (SONIC SHIFT)",
     "start": "2026-12-20T12:00:00+01:00",
     "end": "2026-12-20T14:00:00+01:00",
     "all_day": false,
@@ -3719,7 +3377,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Tobias Euler – live performance with robotic instruments; walk-through sound installation",
+    "description": "Walk-through sound installation SONIC SHIFT; exhibition Sat and Sun 12:00–20:00",
     "venue": "Kapelle99",
     "address": "Boxhagener Straße 99, 10245 Berlin",
     "cancelled": false,
@@ -3738,11 +3396,49 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Florian Müller (guitar), Justin Remfrey (bass), Timothy Remfrey (drums)",
+    "description": "Florian Müller: guitar; Justin Remfrey: bass; Timothy Remfrey: drums",
     "venue": "Kukumu",
     "address": "Lübecker Straße 43, 10559 Berlin Moabit",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "e7665daef667785abbc4@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "Phosphors Ensemble - „Alles Unsinn!“",
+    "start": "2026-12-20T15:00:00+01:00",
+    "end": "2026-12-20T17:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Doors 15:00, start 15:30",
+    "description": "Angela Postweiler (sopran), Uli Pleßmann (Spreaker, bassbariton), Frank Gratkowski (klarinette, bassklarinette), Ulrike Brand (cello), Meinrad Kneer (bass, composition).",
+    "venue": "Industriesalon Schöneweide",
+    "address": "Reinbeckstraße 9, 12459 Berlin Schöneweide",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "d32b565886ba318e9206@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "longwave #2 – ambient event for the winter solstice",
+    "start": "2026-12-20T15:15:00+01:00",
+    "end": "2026-12-20T17:15:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "Berlintune + Stray Signals present; featuring Durand + Kerr, μ ensemble, Organza Ray, Blues for Zam and others (Werner Durand, Dylan Kerr, Alfred Brooks, Aisling Marnane, Germán Gabriel García, Joseph Summers, Hilary Jeffery, Eleni Poulou, Robin Hayward, Paul Schwingenschlögl)",
+    "venue": "90 Mil",
+    "address": "near Janowitzbrücke, Berlin Mitte",
+    "cancelled": false,
+    "url": "https://longwave.live",
     "ticket_url": null
    },
    {
@@ -3757,17 +3453,17 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Berlintune + Stray Signals present a long form ambient event for the winter solstice featuring Durand + Kerr, μ ensemble, Organza Ray, Blues for Zam and others",
+    "description": "Berlintune + Stray Signals long form ambient event for the winter solstice featuring Durand + Kerr, μ ensemble, Organza Ray, Blues for Zam, and others.",
     "venue": "90 Mil",
     "address": "near Janowitzbrücke, Berlin Mitte",
     "cancelled": false,
-    "url": "https://longwave.live",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
-    "uid": "84332603f47632631bf1@kinokalender",
+    "uid": "c268726974f5184f3980@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Alles Unsinn!",
+    "title": "Phosphors Ensemble – „Alles Unsinn!“",
     "start": "2026-12-20T15:30:00+01:00",
     "end": "2026-12-20T17:30:00+01:00",
     "all_day": false,
@@ -3776,7 +3472,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 15:00, start 15:30",
-    "description": "Phosphors Ensemble: Angela Postweiler (sopran), Uli Pleßmann (Spreaker, bassbariton), Frank Gratkowski (klarinette, bassklarinette), Ulrike Brand (cello), Meinrad Kneer (bass, composition)",
+    "description": "Angela Postweiler: soprano; Uli Pleßmann: speaker, bass baritone; Frank Gratkowski: clarinet, bass clarinet; Ulrike Brand: cello; Meinrad Kneer: bass, composition",
     "venue": "Industriesalon Schöneweide",
     "address": "Reinbeckstraße 9, 12459 Berlin Schöneweide",
     "cancelled": false,
@@ -3794,8 +3490,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 19:30, music 20:00 sharp; Glühwein & Plätzchen provided",
-    "description": "Kazuhisa Uchihashi (guitar, daxophone), Max Arsava (piano, keyboards), Dan Peter Sundland (bass, vocals), Fabian Jung (drums, toys)",
+    "note": "Glühwein & Plätzchen provided; doors 19:30, music 20:00 sharp",
+    "description": "Kazuhisa Uchihashi: guitar, daxophone; Max Arsava: piano, keyboards; Dan Peter Sundland: bass, vocals; Fabian Jung: drums, toys",
     "venue": "RCHTN25",
     "address": "Gerichtstraße 25, Laden links, 13347 Berlin Wedding",
     "cancelled": false,
@@ -3813,8 +3509,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Admission 5 €; door 19:00",
-    "description": "Freebop/No Standards; opener: Anna Kaluza (alto sax), Isabel Anders (piano), Elia Baioni (bass), Willi Kellers (drums); directed by Willi Kellers on his birthday",
+    "note": "Door 19:00; admission 5 €; limited participants",
+    "description": "Freebop/No Standards jam directed by Willi Kellers on his birthday. Opener: Anna Kaluza (alto sax), Isabel Anders (piano), Elia Baioni (bass), Willi Kellers (drums)",
     "venue": "Kühlspot Social Club",
     "address": "Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee",
     "cancelled": false,
@@ -3832,8 +3528,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Solstice 21:50; open to the public",
-    "description": "Carina Khorkhordina, Elena Kakaliagou, Bryan Eubanks, Felipe Araya (temporal structure); 24-minute improvised sound performance in public space centered on the solstice (21:50)",
+    "note": "Solstice at 21:50; open to the public",
+    "description": "Carina Khorkhordina, Elena Kakaliagou, Bryan Eubanks, Felipe Araya (temporal structure). 24-minute improvised sound performance in public space centered on the solstice (21:50)",
     "venue": "Circular Plaza",
     "address": "Mariannenplatz, in front of Bethanien, 10997 Berlin Kreuzberg",
     "cancelled": false,
@@ -3852,7 +3548,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Marcel Siegel (double bass, electronics, interactive video); site-specific improvised concatenation",
+    "description": "Site-specific improvised concatenation of double bass, electronics and interactive video.",
     "venue": "Spektral Raumohr",
     "address": "Motzstraße 91, 10779 Berlin Schöneberg",
     "cancelled": false,
@@ -3870,8 +3566,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Admission €5 with prior registration / €7 at the door; doors 19:00, start 20:00",
-    "description": "Part I: Didi Armor (violin, electronics). Part II: Anton Ostrometskyi (drums), Hennadii Boichenko (keyboards), Laszlo Haegner (bass), Mykola Lebed (saxophone)",
+    "note": "Doors 19:00, start 20:00; €5 with registration / €7 at door",
+    "description": "Didi Armor (violin, electronics); Anton Ostrometskyi (drums), Hennadii Boichenko (keyboards), Laszlo Haegner (bass), Mykola Lebed (saxophone).",
     "venue": "Art Space in Exile",
     "address": "Hotel Continental, Elsenstraße 87, 12435 Berlin",
     "cancelled": false,
@@ -3889,8 +3585,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "By donation, suggested 10-20 €",
-    "description": "Bruno Bode (alto sax), Jojo Mann (guitar)",
+    "note": "By donation, suggested 10–20 €",
+    "description": "Bruno Bode (alto sax), Jojo Mann (guitar).",
     "venue": "YSY Bar",
     "address": "Frankfurter Allee 23, 10247 Berlin",
     "cancelled": false,
@@ -3909,7 +3605,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 19:30, concert a bit later",
-    "description": "Michael Winter (sirens), Burkhard Beins (bass), Tony Elieh (bass), Carina Khorkhordina (trumpet), Bryan Eubanks (sax), Samuel Hall (drums), Joey Gavin (guitar), Stas Makovsky (electronics), Axel Dörner (trumpet), Max Evstropov (voice, electronics), Alexander Markvart (polivoks, drums, bass, voice)",
+    "description": "Michael Winter (sirens), Burkhard Beins, Tony Elieh (bass), Carina Khorkhordina, Axel Dörner (trumpet), Bryan Eubanks (sax), Samuel Hall (drums), Joey Gavin (guitar), Stas Makovsky, Max Evstropov, Alexander Markvart.",
     "venue": "PAS",
     "address": "Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II",
     "cancelled": false,
@@ -3927,10 +3623,10 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Donation based. Doors: 19:00",
-    "description": "HOTARU (guitar, electronics, ambient/noise, JP/BER); Mirco Magnani & Valentina Bardazzi (ambient, live audiovisual performance, IT); Jurassique Parque (DJ-Set)",
+    "note": "Donation based. Doors 19:00",
+    "description": "HOTARU (guitar, electronics, JP/BER); Mirco Magnani & Valentina Bardazzi (ambient, live audiovisual, IT); Jurassique Parque (DJ-Set).",
     "venue": "Madame Claude",
-    "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
+    "address": "Lübbener Straße 19, 10997 Berlin Kreuzberg",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
@@ -3947,9 +3643,9 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Set 1: Isabel Anders (piano solo, '24 IMPROVISED PRÉLUDES' after Scriabin). Set 2: Julia Biłat (cello solo, 'Absolutely disgraceful XXX'), music by Britten, Penderecki, Saariaho, Biłat",
+    "description": "Set 1: Isabel Anders (piano solo, „24 IMPROVISED PRÉLUDES“). Set 2: Julia Biłat (cello solo, „Absolutely disgraceful XXX“). Music by Britten, Penderecki, Saariaho, Biłat.",
     "venue": "Kühlspot Social Club",
-    "address": "Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee",
+    "address": "Lehderstraße 74-79, 13086 Berlin",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
@@ -3965,12 +3661,12 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Donations sliding scale 10-20 Euro",
-    "description": "Tobias Delius (tenor sax, clarinet), Declan Forde (piano), Jonas Westergaard (double bass), Steve Heather (drums)",
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Tobias Delius (tenor sax, clarinet), Declan Forde (piano), Jonas Westergaard (double bass), Steve Heather (drums).",
     "venue": "Alter Schwede",
     "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
-    "url": "https://alterschwedewedding.de/",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -3984,12 +3680,12 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Donations sliding scale 10-20 Euro",
-    "description": "Dirk Steglich (klarinette), Ruth Schepers (klarinette), Rolf Sudmann (banjo), Jason John Liebert (sousaphon)",
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Dirk Steglich (clarinet), Ruth Schepers (clarinet), Rolf Sudmann (banjo), Jason John Liebert (sousaphone).",
     "venue": "Alter Schwede",
     "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
-    "url": "https://alterschwedewedding.de/",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -4004,7 +3700,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Ignaz Schick (alto sax), Sofia Salvo (baritone sax), Meinrad Kneer (double bass), Oliver Steidle (drums)",
+    "description": "Ignaz Schick (alto sax), Sofia Salvo (baritone sax), Meinrad Kneer (double bass), Oliver Steidle (drums).",
     "venue": "Little Stage Club",
     "address": "Jonasstraße 1, 12053 Berlin Neukölln",
     "cancelled": false,
@@ -4022,10 +3718,29 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 17:00; three locations in PAS",
-    "description": "Dog Plug + Mazen Kerbaj; Maurice Louca; Tony Elieh; Samuel Hall; Polivoks trio; Lorena Izquierdo & Axel Dörner; DJs TBA. Full programme to follow.",
+    "note": "Doors 17:00; entrance in the courtyard, Aufgang II, 1OG",
+    "description": "Dog Plug + Mazen Kerbaj; Maurice Louca; Tony Elieh; Samuel Hall; Polivoks trio; Lorena Izquierdo & Axel Dörner; DJs TBA. Line-up partly TBA.",
     "venue": "PAS",
     "address": "Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "03a06f59ab516c61cb0a@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "VOODOO CHILD (Woodstock Rock)",
+    "start": "2027-01-01T20:00:00+01:00",
+    "end": "2027-01-01T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "IT/USA: Matteo Amadei (guitar), Tamar Iberri (vocal, keyboards), Degian (drums).",
+    "venue": "Alter Schwede",
+    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
@@ -4041,18 +3756,56 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Donation based. Doors: 19:00",
-    "description": "Luca Atzori (overtone singing, ambient, IT); Mica Bloom (guitar, objects, experimental music, BER/IT); Amy & Her Quiet Experiments (vocals, electronics, improvised ambient, JP/BER); Poko Cox (DJ-Set)",
+    "note": "Donation based. Doors 19:00",
+    "description": "Luca Atzori (overtone singing, ambient, IT); Mica Bloom (guitar, objects, BER/IT); Amy & Her Quiet Experiments (vocals, electronics, JP/BER); Poko Cox (DJ-Set).",
     "venue": "Madame Claude",
-    "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
+    "address": "Lübbener Straße 19, 10997 Berlin Kreuzberg",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
-    "uid": "3d8b884c3544611ef55b@kinokalender",
+    "uid": "0a9b13ecc1e9722db671@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Concerts at: LUISEN105",
+    "title": "TRU CARGO SERVICE",
+    "start": "2027-01-05T20:00:00+01:00",
+    "end": "2027-01-05T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Alexander Beierbach (tenor sax), Torsten Papenheim (guitar), Berit Jung (double bass), Christian Marien (drums).",
+    "venue": "Alter Schwede",
+    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "43802c9beedfc5dfaa7c@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "DER VORSATZ",
+    "start": "2027-01-06T20:00:00+01:00",
+    "end": "2027-01-06T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Rudi Mahall (reeds), Gerhard Gschlössl (trombone), Ben Lehmann (double bass), Jan Leipnitz (drums).",
+    "venue": "Alter Schwede",
+    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "35f3c351dd516d246a5c@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "Chris Pitsiokos / Dan Peter Sundland & Joss Turnbull",
     "start": "2027-01-06T20:15:00+01:00",
     "end": "2027-01-06T22:15:00+01:00",
     "all_day": false,
@@ -4060,8 +3813,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 8.15pm / Concert 8:30",
-    "description": "First set: Chris Pitsiokos (solo saxophone). Second set: Dan Peter Sunderland (bass) and Joss Turnball (percussion)",
+    "note": "Doors 20:15 / concert 20:30",
+    "description": "First set: Chris Pitsiokos (solo saxophone). Second set: Dan Peter Sundland (bass) and Joss Turnbull (percussion). Monthly series for improvised music.",
     "venue": "Luisen105",
     "address": "Gierkeplatz, 10585 Berlin Charlottenburg",
     "cancelled": false,
@@ -4071,7 +3824,7 @@
    {
     "uid": "27894602a41c7f7bcd4b@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Concert Series \"Improvisation International\" LAUREN NEWTON / JOËLLE LÉANDRE",
+    "title": "Concert Series \"Improvisation International\": Lauren Newton / Joëlle Léandre",
     "start": "2027-01-07T20:00:00+01:00",
     "end": "2027-01-07T22:00:00+01:00",
     "all_day": false,
@@ -4079,12 +3832,31 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Admission 15/12/6 €. Box office opens 19:30.",
-    "description": "Lauren Newton (voice); Joëlle Léandre (double bass). 19:00–19:45 soundwalk with Thomas Gerwin.",
+    "note": "Admission 15/6 € (reduced 6 €); box office opens 19:30, cash only",
+    "description": "Lauren Newton (voice) and Joëlle Léandre (double bass). 19:00–19:45 soundwalk with Thomas Gerwin.",
     "venue": "exploratorium berlin",
     "address": "Zossener Straße 24 10961 Berlin Kreuzberg",
     "cancelled": false,
     "url": "https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/",
+    "ticket_url": null
+   },
+   {
+    "uid": "d7486d633568d8dc56a9@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "THOMAS MACMILLAN, UK (ambient contemporary classical solo guitar)",
+    "start": "2027-01-08T20:00:00+01:00",
+    "end": "2027-01-08T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Thomas MacMillan (acoustic guitar).",
+    "venue": "Alter Schwede",
+    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -4098,12 +3870,31 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Free entry, collection at the exit.",
-    "description": "Jack Day (organ, improvised) live accompaniment to Buster Keaton's silent comedy Sherlock Jr. (1924).",
+    "note": "Free entry, collection at the exit",
+    "description": "Buster Keaton's silent comedy (1924) with improvised live organ music by Jack Day, in the series Heiligenseer Kirchenmusiken.",
     "venue": "Dorfkirche Heiligensee",
     "address": "Alt-Heiligensee 45/47, 13503 Berlin Heiligensee",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
+    "ticket_url": null
+   },
+   {
+    "uid": "1461ffa8c8095e6b07c7@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "HANNELORE (Pop/Rock/Jazz/Death Metal)",
+    "start": "2027-01-09T20:00:00+01:00",
+    "end": "2027-01-09T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Donations sliding scale 10–20 Euro",
+    "description": "Catherine Lorent (vocal, drums), Tom Früchtl (guitar).",
+    "venue": "Alter Schwede",
+    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
+    "cancelled": false,
+    "url": "https://hnnnelore.com/",
     "ticket_url": null
    },
    {
@@ -4118,7 +3909,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Doors 15:00, start 15:30",
-    "description": "Nathan Ott - drums; Achim Kaufmann - piano; Sigrid Aftret - tenor saxophone",
+    "description": "Nathan Ott (drums), Achim Kaufmann (piano), Sigrid Aftret (tenor saxophone).",
     "venue": "Industriesalon Schöneweide",
     "address": "Reinbeckstraße 9, 12459 Berlin Schöneweide",
     "cancelled": false,
@@ -4126,9 +3917,9 @@
     "ticket_url": null
    },
    {
-    "uid": "54023eb117e39223a7ad@kinokalender",
+    "uid": "4583d78ffb63e70cec00@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Experimontag",
+    "title": "Experimontag Hatipoğlu X Sarıgöl Duo",
     "start": "2027-01-11T20:00:00+01:00",
     "end": "2027-01-11T22:00:00+01:00",
     "all_day": false,
@@ -4136,12 +3927,12 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Donation Based. Doors: 19:00",
-    "description": "Hatipoğlu X Sarıgöl Duo (cello, modular synthesis, electroacoustic improvisation); Peter Cusack (field recordings, improvisation); Filipe Moreno (six-string acoustic bass, Brazilian jazz); Forrest Gimp (DJ-Set)",
+    "note": "Donation based. Doors: 19:00",
+    "description": "Hatipoğlu X Sarıgöl Duo (cello, modular synthesis, electroacoustic improvisation); Peter Cusack (field recordings, improvisation); Filipe Moreno (six-string acoustic bass); Forrest Gimp (DJ-Set)",
     "venue": "Madame Claude",
     "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
     "cancelled": false,
-    "url": "https://www.echtzeitmusik.de/index.php?page=venue&id=35",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -4156,7 +3947,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Eintritt: 15 € / 10 €",
-    "description": "Rieko Okuda solo (piano, electronics); Banquet of Consequences: Pierre Borel (alto sax), Tobias Delius (tenor sax), Anil Eraslan (cello), Rieko Okuda (piano), Antonio Borghini (bass), Steve Heather (drums).",
+    "description": "Rieko Okuda Solo (piano, electronics); Banquet of Consequences: Pierre Borel (alto sax), Tobias Delius (tenor sax), Anil Eraslan (cello), Rieko Okuda (piano), Antonio Borghini (bass), Steve Heather (drums)",
     "venue": "Kunstfabrik Schlot",
     "address": "Invalidenstraße 117, 10115 Berlin",
     "cancelled": false,
@@ -4286,28 +4077,9 @@
   ]
  },
  "arsenal": {
-  "hash": "b6b17629a78c8190403863c5d01445dd7e57530bad28381d1e18f464c52c910f",
-  "updated": "2026-12-16T06:17:48.271194+01:00",
+  "hash": "385b972bce9d193088c6bedca04af538e6e6f2609b532a026dfbe190ba9b5fb9",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
-   {
-    "uid": "4920b2bec2852f95425a@kinokalender",
-    "source": "arsenal",
-    "title": "Fad'jal",
-    "start": "2026-12-16T19:00:00+01:00",
-    "end": "2026-12-16T20:53:00+01:00",
-    "all_day": false,
-    "series": "Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble",
-    "director": "Safi Faye",
-    "country_year": "Senegal 1979",
-    "language_version": "DCP Original version with English subtitles",
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/fadjal-6098/",
-    "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9823"
-   },
    {
     "uid": "de6b7dacae7d49939796@kinokalender",
     "source": "arsenal",
@@ -4590,8 +4362,8 @@
     "venue": null,
     "address": null,
     "cancelled": false,
-    "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6112/",
-    "ticket_url": null
+    "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6128/",
+    "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9838"
    },
    {
     "uid": "4c8a56df6ec1fae5bab0@kinokalender",
@@ -4676,7 +4448,7 @@
     "start": "2026-12-27T19:30:00+01:00",
     "end": "2026-12-27T21:03:00+01:00",
     "all_day": false,
-    "series": "A Genre of His Own – The Films of Kleber Mendonça Filho",
+    "series": "A Genre of His Very Own – The Films of Kleber Mendonça Filho",
     "director": "Kleber Mendonça Filho",
     "country_year": "Brazil 2023",
     "language_version": "DCP Original version with English subtitles",
@@ -4860,22 +4632,22 @@
     "ticket_url": null
    },
    {
-    "uid": "6ce9f0db70a567633b16@kinokalender",
+    "uid": "11e6b6714f2154bce8e7@kinokalender",
     "source": "arsenal",
-    "title": "Rear Window",
+    "title": "Two films by Agnès Varda",
     "start": "2027-01-03T17:00:00+01:00",
-    "end": "2027-01-03T18:52:00+01:00",
+    "end": "2027-01-03T19:00:00+01:00",
     "all_day": false,
     "series": "Magical History Tour – freeze frames, photographs, and photo-films",
-    "director": "Alfred Hitchcock",
-    "country_year": "USA 1954",
-    "language_version": "DCP Original version",
+    "director": "Agnès Varda",
+    "country_year": null,
+    "language_version": null,
     "note": null,
     "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
-    "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6167/",
+    "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6169/",
     "ticket_url": null
    },
    {
@@ -4927,8 +4699,8 @@
     "director": "Tenzin Phuntsog",
     "country_year": "USA, Mexico 2025",
     "language_version": "DCP Original version with English subtitles",
-    "note": "Followed by a video conversation with Tenzin Phuntsog, moderated by Nathalie Seidl (in English language)",
-    "description": null,
+    "note": null,
+    "description": "Followed by a video conversation with Tenzin Phuntsog, Moderated by Nathalie Seidl (in English language)",
     "venue": null,
     "address": null,
     "cancelled": false,
@@ -5012,14 +4784,14 @@
     "ticket_url": null
    },
    {
-    "uid": "cda3576f7701e1270ec0@kinokalender",
+    "uid": "baca0001cfb35525aa6d@kinokalender",
     "source": "arsenal",
-    "title": "My Little Nothing / Revelations of Divine Love",
+    "title": "Revelations of Divine Love",
     "start": "2027-01-08T20:00:00+01:00",
     "end": "2027-01-08T22:00:00+01:00",
     "all_day": false,
     "series": "Unknown Pleasures #16 – American Independent Film Festival",
-    "director": null,
+    "director": "My Little Nothing",
     "country_year": null,
     "language_version": null,
     "note": "Followed by a videoconversation with Caroline Golum, moderated by Nathalie Seidl (in English language)",
@@ -5117,8 +4889,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": null,
-    "description": "Eunice Martins on the piano",
+    "note": "Eunice Martins on the piano",
+    "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
@@ -5247,11 +5019,11 @@
     "end": "2027-01-15T21:00:00+01:00",
     "all_day": false,
     "series": "Unknown Pleasures #16 – American Independent Film Festival",
-    "director": null,
+    "director": "My Little Nothing",
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "My Little Nothing / Revelations of Divine Love",
+    "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
@@ -5364,7 +5136,7 @@
     "director": "Liliana Cavani",
     "country_year": "Italy 1974",
     "language_version": "DCP Original version",
-    "note": "Einführung: Francesca Raimondi",
+    "note": "Introduction: Francesca Raimondi",
     "description": null,
     "venue": null,
     "address": null,
@@ -5421,7 +5193,7 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": null,
+    "note": "Original titles: Lampa cu căciulă / Film pentru prieteni",
     "description": null,
     "venue": null,
     "address": null,
@@ -5475,10 +5247,10 @@
     "end": "2027-01-20T20:48:00+01:00",
     "all_day": false,
     "series": "Difficult Creatures – Radu Jude's cinema",
-    "director": "Radu Jue",
+    "director": "Radu Jude",
     "country_year": "Romania, Bulgaria, Czech Republic 2015",
     "language_version": "DCP Original version with English subtitles",
-    "note": "Einführung: Bert Rebhandl",
+    "note": "Introduction: Bert Rebhandl",
     "description": null,
     "venue": null,
     "address": null,
@@ -5592,7 +5364,7 @@
     "director": "Garin Nugroho",
     "country_year": "Indonesia 2024",
     "language_version": "DCP",
-    "note": "Anschließend Gespräch mit Kasimyn",
+    "note": "Followed by a conversation with Kasimyn",
     "description": null,
     "venue": null,
     "address": null,
@@ -5630,8 +5402,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": null,
-    "description": "Presented by Ute Aurand",
+    "note": "Presented by Ute Aurand",
+    "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
@@ -5668,8 +5440,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": null,
-    "description": "Introduced by Eunice Martins",
+    "note": "Introduced by Eunice Martins",
+    "description": null,
     "venue": null,
     "address": null,
     "cancelled": false,
@@ -7566,8 +7338,8 @@
   ]
  },
  "field-notes": {
-  "hash": "def092ad9e22e545411ae9ed648e1d02e0ee89f73b20082be87ad0b5ecb8a2ae",
-  "updated": "2026-12-16T14:17:56.357453+01:00",
+  "hash": "23a26a867dae6fdc240ffea624ec4dbc6076c154cfb7c582c57aa043bca3823e",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
    {
     "uid": "4f38903e627028105d7d@kinokalender",
@@ -8436,7 +8208,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Klavierquintette von Nikolai Karetnikov und Mieczysław Weinberg",
+    "description": "Klavierquintette von Nikolai Karetnikov und MieczysŁaw Weinberg",
     "venue": "Kammermusiksaal der Philharmonie",
     "address": null,
     "cancelled": false,
@@ -9128,253 +8900,6 @@
     "ticket_url": null
    },
    {
-    "uid": "c0893da7d01ccddd46b1@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-15T17:00:00+01:00",
-    "end": "2026-12-15T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-41",
-    "ticket_url": null
-   },
-   {
-    "uid": "fdceebb7d5875f87c1db@kinokalender",
-    "source": "field-notes",
-    "title": "Mink pres. Return To Sender",
-    "start": "2026-12-15T20:00:00+01:00",
-    "end": "2026-12-15T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "silent green",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/mink-pres-return-sender",
-    "ticket_url": null
-   },
-   {
-    "uid": "30d13d798d26a43628c3@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-16T17:00:00+01:00",
-    "end": "2026-12-16T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-42",
-    "ticket_url": null
-   },
-   {
-    "uid": "948e3e6f307b977b1c1a@kinokalender",
-    "source": "field-notes",
-    "title": "!! CANCELED bcs of illness !! sorry... Sonic Art Bar #21",
-    "start": "2026-12-16T19:00:00+01:00",
-    "end": "2026-12-16T21:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)",
-    "venue": "Errant Sound / Miss Read",
-    "address": null,
-    "cancelled": true,
-    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/canceled-bcs-illness-sorry-sonic-art-bar-21",
-    "ticket_url": null
-   },
-   {
-    "uid": "f0d0c83e0dafd336b21f@kinokalender",
-    "source": "field-notes",
-    "title": "Listening session with gamut inc‘s new album \"music for air\"",
-    "start": "2026-12-16T19:00:00+01:00",
-    "end": "2026-12-16T21:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Nuanced automation and rhythms beyond the fixed grid",
-    "venue": "after - community space for audiophile listening",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/listening-session-gamut-incs-new-album-music-air",
-    "ticket_url": null
-   },
-   {
-    "uid": "673661e1ad6072b308b7@kinokalender",
-    "source": "field-notes",
-    "title": "Widmann Kammerkonzert",
-    "start": "2026-12-16T19:30:00+01:00",
-    "end": "2026-12-16T21:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "Theater im Delphi",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/widmann-kammerkonzert",
-    "ticket_url": null
-   },
-   {
-    "uid": "c6f72e1155d386016b0d@kinokalender",
-    "source": "field-notes",
-    "title": "Weihnachtskonzert mit den Blechbläsern der Berliner Philharmoniker",
-    "start": "2026-12-16T20:00:00+01:00",
-    "end": "2026-12-16T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "Philharmonie, Kammermusiksaal",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker",
-    "ticket_url": null
-   },
-   {
-    "uid": "25ec99e7e7d8747a67f2@kinokalender",
-    "source": "field-notes",
-    "title": "Schlippenbach/Walsdorff Quartett",
-    "start": "2026-12-16T20:30:00+01:00",
-    "end": "2026-12-16T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "PANDA Platforma",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/schlippenbachwalsdorff-quartett-1",
-    "ticket_url": null
-   },
-   {
-    "uid": "4ae55eae4c6e590ef189@kinokalender",
-    "source": "field-notes",
-    "title": "Experimentik #99",
-    "start": "2026-12-16T20:30:00+01:00",
-    "end": "2026-12-16T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Judith Hamann / Fyodor Stepanov",
-    "venue": "TIK-Theater im Kino (Nord)",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/experimentik-99",
-    "ticket_url": null
-   },
-   {
-    "uid": "c39e8d0e3e9dc20be102@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-17T17:00:00+01:00",
-    "end": "2026-12-17T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-43",
-    "ticket_url": null
-   },
-   {
-    "uid": "4d9f6d74b8dfa54a8ce1@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-18T17:00:00+01:00",
-    "end": "2026-12-18T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-44",
-    "ticket_url": null
-   },
-   {
-    "uid": "9abb5b386be3fa9600b3@kinokalender",
-    "source": "field-notes",
-    "title": "Cantadoras II: Derya Yıldırım",
-    "start": "2026-12-18T20:00:00+01:00",
-    "end": "2026-12-18T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Eine translokale Reihe in Kooperation mit Berliner Partner*innen",
-    "venue": "Haus der Kulturen der Welt",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/cantadoras-ii-derya-yildirim",
-    "ticket_url": null
-   },
-   {
-    "uid": "8eb66f83c2cb71107b08@kinokalender",
-    "source": "field-notes",
-    "title": "untergrün #00048",
-    "start": "2026-12-18T20:00:00+01:00",
-    "end": "2026-12-18T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "Kastanienallee 77 10435 Berlin",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/untergrun-00048",
-    "ticket_url": null
-   },
-   {
     "uid": "16c6b8306c356ae2ac1c@kinokalender",
     "source": "field-notes",
     "title": "Neukölln. Oliwa. Sonic Portrait.",
@@ -10057,12 +9582,69 @@
     "cancelled": false,
     "url": "https://www.field-notes.berlin/kalender/die-enttauschung-0",
     "ticket_url": null
+   },
+   {
+    "uid": "08103803bd27c3736dcc@kinokalender",
+    "source": "field-notes",
+    "title": "Neukölln. Oliwa. Sonic Portrait.",
+    "start": "2027-01-14T17:00:00+01:00",
+    "end": "2027-01-14T19:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
+    "venue": "Galerie im Saalbau",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-71",
+    "ticket_url": null
+   },
+   {
+    "uid": "6bc4c82dd6ca35b60e2c@kinokalender",
+    "source": "field-notes",
+    "title": "3. Tischlereikonzert – Improvisation",
+    "start": "2027-01-14T19:00:00+01:00",
+    "end": "2027-01-14T21:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "Balance zwischen Freiheit und Chaos von Barock bis Jazz: Wo endet die Struktur, wo beginnt die Freiheit?",
+    "venue": "Tischlerei der Deutschen Oper Berlin",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/3-tischlereikonzert-improvisation",
+    "ticket_url": null
+   },
+   {
+    "uid": "2e62725e5eb1d508d719@kinokalender",
+    "source": "field-notes",
+    "title": "Kirill Petrenko eröffnet die Biennale der Berliner Philharmoniker",
+    "start": "2027-01-14T20:00:00+01:00",
+    "end": "2027-01-14T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": null,
+    "venue": "Philharmonie Berlin",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker",
+    "ticket_url": null
    }
   ]
  },
  "spore": {
-  "hash": "62405f4148947195bdf647233c45a872712408fd41c32bd7d9e9655c89639c6b",
-  "updated": "2026-12-16T14:17:56.357453+01:00",
+  "hash": "56865b641a03cd60606110dcb7a5bb752a86266b368f6d574da701fbb3ed3cb2",
+  "updated": "2026-12-17T06:17:54.086748+01:00",
   "events": [
    {
     "uid": "3ffbd8a2821cc159905a@kinokalender",
@@ -10113,12 +9695,31 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Spore hosts; For free; All ages welcome; in German, in French",
+    "note": "Spore hosts; For free; All ages welcome; in German, French",
     "description": "Film Screening and Panel Discussion",
     "venue": null,
     "address": null,
     "cancelled": false,
     "url": "https://spore-initiative.org/en/programming/participate/governing-farmland-democratically-lessons-from-malis-land-commissions",
+    "ticket_url": null
+   },
+   {
+    "uid": "dd285d2070e22cdd96ec@kinokalender",
+    "source": "spore",
+    "title": "Palestine Study Forum",
+    "start": "2027-01-14T17:30:00+01:00",
+    "end": "2027-01-14T19:30:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "Spore hosts; For free; For adults; in English; open for registration",
+    "description": "Colloquium",
+    "venue": null,
+    "address": null,
+    "cancelled": false,
+    "url": "https://spore-initiative.org/en/programming/participate/palestine-study-forum",
     "ticket_url": null
    }
   ]

@@ -72,21 +72,8 @@ Next month
 
 Reset filters
 
-## Found 80 results
+## Found 79 results
 
-* Wed 16.12. 19:00
-
-[Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
-
-### [Fad'jal](https://www.arsenal-berlin.de/en/cinema/film-screening/fadjal-6098/)
-
-Safi Faye Senegal 1979
-
-DCP Original version with English subtitles 113 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9823)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/fadjal-6098/calendar.ics)
 * Thu 17.12. 20:00
 
 [A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
