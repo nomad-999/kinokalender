@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[techeitzmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,46 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 17. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Thursday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Truck Rurâl: Håvard Skaset: acoustic guitar Ståle Liavik Solberg: drums and percussion Khabat Abas : Cello Solo Info artists: https://conradsound.bandcamp.com/album/truck-rur-l doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Lenaustraße 7, 12047 Berlin Neukölln | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| Oblomov | | | | | | Hannes Buder & The Italian Brotherhood Hannes Buder - cello Giuseppe Bottiglieri - doublebass Silvio Annese - drums Record Release Tour // Birds (2026, Not Two Records) https://hannesbuder.de/index.php/project/brotherhood/ https://nottworecords.org/mw2001.html Doors 19:30, Concert 20:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Lübecker Straße 43, 10559 Berlin Moabit | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| Kukumu | | | | | | Mechanisches Licht M. Richter: Lap Steel M. Schmolling: Synthesizer J. Raff: Sax-O-phone H. Niepold: Schlagwerk | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Weisestraße 24, 12049 Berlin Neukölln | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=36) [*web\_asset*](https://www.sowiesoberlin.com/) [*place*](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Berlin,+Weisestrasse+24,+germany&sll=37.0625,-95.677068&sspn=42.716829,93.076172&ie=UTF8&hq=&hnear=Weisestra%C3%9Fe+24,+Berlin+12049+Berlin,+Germany&t=h&z=16) |
-| [Sowieso](https://www.echtzeitmusik.de/index.php?page=venue&id=36) | | | | | | FINN LOXBO, solo guitar record release of Lummernikt (Fönstret 2026) RYAN PACKARD, solo percussion Doors 20:00 / Start 20:30 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Böhmische Straße 43, 12055 Berlin Neukölln | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| Rotbart | | | | | | G-RAY & THE SHENANIGANS Gemma Ray - voice, guitar Mike Majkowski - bass Steve Heather - drums | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Alt-Stralau 68, 10245 Berlin | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| Neue Zukunft | | | | | | BLACKOUT hosted by Acoustic Neuroma Verónica Mota Also known as Espectra Negra is a Mexican sound artist, who has been active in Berlin since 2005. As sound artist Verónica Mota is producing sounds and composing experimental music focusing on surrealism, dream territories and human subconscious. https://camembertelectrique.bandcamp.com/album/nihil Orinoko In her work, she focuses on sound composition/decomposition and improvisation based on ambient and noise passages, interwoven with elements of field recordings and electronic instruments. https://ornk.bandcamp.com/track/gripline Alienationist Is a Berlin-based writer, musician, sound artist, poet, and editor. In his artistic work, he combines poetry, ambient, bass-driven club music, spoken word, and queer theory. https://alienationist.bandcamp.com/album/your-data-is-funnier-than-you-fragments Doors: 20:00 hs / Shows: 20:30 hs Entrance upon your friendly consideration | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Bülowstraße 52, 10783 Berlin | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | |
-| Laura Mars Gallery | | | | | | JOE BAIZA - Solo Joe Baiza is a guitarist whose musical roots lie in the experimental punk scene of San Pedro. His band Saccharine Trust was one of the first signed to the record label SST and toured, amongst others, with Black Flag and Minutemen. Punk and Jazz influences were combined in his band Universal Congress Of, who toured extensively Germany and Europe from the late 80s to the mid 90s. He continues to play in different groups as well as solo. Improvisation is a constant in his music, as will be heard live on December 17. Doors open: 7 p.m. / Start: 8 p.m. | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 17. | 12. | 26 | | | Lychener Straße 60, 10437 Berlin | | |
-| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=8) [*web\_asset*](https://ausland.berlin) [*place*](https://osm.org/go/0MbFzP36?m=&node=1216725466) |
-| [ausland](https://www.echtzeitmusik.de/index.php?page=venue&id=8) | | | | | | DISSIDENTS IN AUSLAND DISSIDENTS LXXXVII Jan Bára, electric guitar Miriam Leo, piano Marcello Busato, drums Alexander Markvart, electronics Hada Benedito, electronics Lorena in da Club Open Doors 19h | Concert 20h | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 18. | 12. | 26 | | | Kronenstraße 42, 10117 Berlin | | |
 | | | | | | --- | --- | | Friday | 18.00 | | | | | | |
 | frei-raum.berlin | | | | | | SOUND EDITIONS #01 — Between Sound and Image Vinyl Listening Session & Video Screening Curated by Anne-Louise Frei, frei-raum.berlin frei-raum.berlin hosted by MAG Montero Art Gallery 01 — Recent Arts · Skin Valentina Berthelon (CL) & Tobias Freund (DE) 02 — Sieg über die Sonne · Mr. Leben Tobias Freund aka Pink Elln (DE) & Martin Schopf aka Dandy Jack (CL/DE) 03 — Ronald Patrick (CL) · IN BETWEEN Vinyl & Photography Screening Video Screening · from 15:00 Valentina Berthelon (CL) · Haunted Landscapes As part of the finissage of »GODDAMNED«, curated by José Montero, SOUND EDITIONS #1 presents three vinyl editions at the intersection of experimental electronic music, contemporary art and audiovisual production. Drawing on Richard Wagner’s »Götterdämmerung«, the programme brings together German-Chilean artistic positions exploring the transformation of social, cultural and aesthetic orders. https://frei-raum.berlin Doors open: 15:00 | Vinyl Listening Session: 18:00 | | |

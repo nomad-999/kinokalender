@@ -35,11 +35,11 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 ### Spielfilm
 
-[#### La bola negra (OmU/OmeU)](https://lichtblick-kino.org/la-bola-negra/)
-
 [#### Grandfilm RE:VISITED
 
 #### Lebewohl, meine Konkubine (OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
+
+[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [Filmklassiker im Lichtblick-Kino
 
@@ -79,11 +79,11 @@ David Lynch:
 
 ### Dokumentarfilm
 
-[#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
-
 [#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
 
 [#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
+
+[#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
 
 [#### Biermann](https://lichtblick-kino.org/biermann/)
 
@@ -152,21 +152,6 @@ Das achtung berlin filmfestival präsentiert:
 ---
 
 heute:
-
-#### Do 17.12.
-
-[18:00
-
-Broken English – Marianne Faithfull (OmU)
-
-Tickets](https://lichtblick-kino.org/broken-english/)
-[19:45
-
-La bola negra (OmU)
-
-Tickets](https://lichtblick-kino.org/la-bola-negra/)
-
----
 
 #### Fr 18.12.
 

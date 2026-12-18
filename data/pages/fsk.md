@@ -1,13 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Do., 17. 12.
-
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 17:30
-* [Down And Out In Paris](https://fsk-kino.peripherfilm.de/down-and-out-in-paris/ "Zur Filmseite: Down And Out In Paris") 18:00
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 20:00
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:45
-
 ### Fr., 18. 12.
 
 * [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 17:30

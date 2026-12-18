@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Udi Raz: JEW. DESPITE GERMANY. · Spore Initiative
 DTSTART:20261213T150000Z
 DTEND:20261213T180000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:b4a9f18808dd015a1de2@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Book Launch and Conversation\nSpore hosts\; For free\; For You
@@ -26,7 +26,7 @@ SUMMARY:The Right to Be Us: The fight for Indigenous Rights in the Amazon
  · Spore Initiative
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:0900eabecd8f7f450a3a@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Film screening and discussion with Indigenous human rights def
@@ -43,7 +43,7 @@ SUMMARY:An Evening for Children – a Closing Celebration with Rojavida ·
   Spore Initiative
 DTSTART:20261218T163000Z
 DTEND:20261218T200000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:19ba4fe31aaee3f9214f@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Panel Discussion\, Film Screening\, Bazaar\, and Concert\nSpor
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:Embodied Resistance · Spore Initiative
 DTSTART:20261218T163000Z
 DTEND:20261218T183000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:3ffbd8a2821cc159905a@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Healing Through Movement\nSpore hosts\; For free\; For adults
@@ -73,13 +73,13 @@ SUMMARY:Governing Farmland Democratically: Lessons from Mali's Land Commis
  sions · Spore Initiative
 DTSTART:20270112T170000Z
 DTEND:20270112T190000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:c8eaf680e40a25fdd843@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Film Screening and Panel Discussion\nSpore hosts\; For free\; 
- All ages welcome\; in German\, French\nInfo: https://spore-initiative.org/
- en/programming/participate/governing-farmland-democratically-lessons-from-
- malis-land-commissions
+ All ages welcome\; in German\, in French\nInfo: https://spore-initiative.o
+ rg/en/programming/participate/governing-farmland-democratically-lessons-fr
+ om-malis-land-commissions
 LOCATION:Spore Initiative\, Hermannstraße 86\, 12051 Berlin
 URL:https://spore-initiative.org/en/programming/participate/governing-farm
  land-democratically-lessons-from-malis-land-commissions
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Palestine Study Forum · Spore Initiative
 DTSTART:20270114T163000Z
 DTEND:20270114T183000Z
-DTSTAMP:20261217T132853Z
+DTSTAMP:20261218T052153Z
 UID:dd285d2070e22cdd96ec@kinokalender
 CATEGORIES:Spore Initiative
 DESCRIPTION:Colloquium\nSpore hosts\; For free\; For adults\; in English\;
@@ -97,5 +97,36 @@ DESCRIPTION:Colloquium\nSpore hosts\; For free\; For adults\; in English\;
 LOCATION:Spore Initiative\, Hermannstraße 86\, 12051 Berlin
 URL:https://spore-initiative.org/en/programming/participate/palestine-stud
  y-forum
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Our Seeds Are Our Roots: Imagining Agroecological Futures · Spore
+  Initiative
+DTSTART:20270115T170000Z
+DTEND:20270115T200000Z
+DTSTAMP:20261218T052153Z
+UID:1cd1d742e1d6cf1a6060@kinokalender
+CATEGORIES:Spore Initiative
+DESCRIPTION:A Workshop with Serge Harfouche of Buzuruna Juzuruna\nSpore ho
+ sts\; For free\; For adults\; in English\; open for registration\nInfo: ht
+ tps://spore-initiative.org/en/programming/participate/our-seeds-are-our-ro
+ ots-imagining-agroecological-futures
+LOCATION:Spore Initiative\, Hermannstraße 86\, 12051 Berlin
+URL:https://spore-initiative.org/en/programming/participate/our-seeds-are-
+ our-roots-imagining-agroecological-futures
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Real-World Conservation: Through the Lens of Malaysian Sea Turtles
+  · Spore Initiative
+DTSTART:20270115T170000Z
+DTEND:20270115T183000Z
+DTSTAMP:20261218T052153Z
+UID:8f4fe4468c1625d42234@kinokalender
+CATEGORIES:Spore Initiative
+DESCRIPTION:Conversation and Q&A\nSpore hosts\; For free\; All ages welcom
+ e\; in English\nInfo: https://spore-initiative.org/en/programming/particip
+ ate/real-world-conservation-through-the-lens-of-malaysian-sea-turtles
+LOCATION:Spore Initiative\, Hermannstraße 86\, 12051 Berlin
+URL:https://spore-initiative.org/en/programming/participate/real-world-con
+ servation-through-the-lens-of-malaysian-sea-turtles
 END:VEVENT
 END:VCALENDAR

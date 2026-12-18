@@ -27,9 +27,9 @@ Flipbook cinema – Program for Children
 
 Magical History Tour –  freeze frames, photographs, and photo-films
 
-A Genre of His Very Own –  The Films of Kleber Mendonça Filho
-
 CTM Festival 2027 – „Process...ing“
+
+A Genre of His Very Own –  The Films of Kleber Mendonça Filho
 
 transmediale RFC 40 – 40 years of transmediale
 
@@ -72,21 +72,8 @@ Next month
 
 Reset filters
 
-## Found 79 results
+## Found 78 results
 
-* Thu 17.12. 20:00
-
-[A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
-
-### [Bacurau](https://www.arsenal-berlin.de/en/cinema/film-screening/bacurau-6100/)
-
-Kleber Mendonça Filho, Juliano Dornelles Brazil, France 2018
-
-DCP Original version with English subtitles 132 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9824)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/bacurau-6100/calendar.ics)
 * Fri 18.12. 17:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
@@ -389,7 +376,7 @@ DCP Original version 112 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6157/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9848)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6157/calendar.ics)
 * Fri 01.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -404,7 +391,7 @@ DCP Original version 99 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6159/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9849)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6159/calendar.ics)
 * Sat 02.01. 14:30
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -417,7 +404,7 @@ DCP German version 101 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6161/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9850)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6161/calendar.ics)
 * Sat 02.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -430,7 +417,7 @@ DCP Original version 112 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6163/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9851)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6163/calendar.ics)
 * Sat 02.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -445,7 +432,7 @@ DCP Original version 89 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6165/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9852)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6165/calendar.ics)
 * Sun 03.01. 14:30
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -458,7 +445,7 @@ DCP German version 101 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6167/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9853)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6167/calendar.ics)
 * Sun 03.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -469,7 +456,7 @@ Agnès Varda
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6169/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9854)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6169/calendar.ics)
 * Sun 03.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -482,7 +469,7 @@ Maddie’s Secret
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/maddies-secret-6171/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9855)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/maddies-secret-6171/calendar.ics)
 * Mon 04.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -495,7 +482,7 @@ DCP Original version 61 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6173/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9856)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6173/calendar.ics)
 * Tue 05.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -510,7 +497,7 @@ DCP Original version with English subtitles 73 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6175/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9857)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6175/calendar.ics)
 * Wed 06.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -519,7 +506,7 @@ Arsenal
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6177/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9858)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6177/calendar.ics)
 * Thu 07.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -534,7 +521,7 @@ DCP Original version with German subtitles 94 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6179/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9859)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6179/calendar.ics)
 * Fri 08.01. 15:30
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -547,7 +534,7 @@ DCP Original version with English subtitles 218 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6181/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9860)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6181/calendar.ics)
 * Fri 08.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -561,6 +548,8 @@ Grüner Salon der Volksbühne
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 
+### [Revelations of Divine Love](https://www.arsenal-berlin.de/en/cinema/film-screening/6185/)
+
 My Little Nothing
 
 Revelations of Divine Love
@@ -569,7 +558,7 @@ Followed by a videoconversation with Caroline Golum, Moderated by Nathalie Seidl
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6185/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9861)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6185/calendar.ics)
 * Sat 09.01. 16:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -582,7 +571,7 @@ DCP German version 85 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6187/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9862)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6187/calendar.ics)
 * Sat 09.01. 18:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -595,7 +584,7 @@ DCP Original version 65 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6197/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9863)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6197/calendar.ics)
 * Sat 09.01. 20:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -610,7 +599,7 @@ DCP Original version with English subtitles 83 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6191/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9864)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6191/calendar.ics)
 * Sun 10.01. 15:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -623,7 +612,7 @@ DCP German version 85 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6193/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9865)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6193/calendar.ics)
 * Sun 10.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -634,7 +623,7 @@ Eunice Martins on the piano
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6189/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9866)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6189/calendar.ics)
 * Sun 10.01. 20:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -649,7 +638,7 @@ Followed by a conversation with Radu Jude
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6195/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9867)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6195/calendar.ics)
 * Mon 11.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -664,7 +653,7 @@ DCP Original version with English subtitles 100 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6199/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9868)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6199/calendar.ics)
 * Tue 12.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -677,7 +666,7 @@ DCP Original version with English subtitles 73 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6201/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9869)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6201/calendar.ics)
 * Wed 13.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -692,7 +681,7 @@ Followed by a videoconversation with Fred Camper, Moderated by Michael Baute (in
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6203/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9870)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6203/calendar.ics)
 * Thu 14.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -705,7 +694,7 @@ DCP Original version with English subtitles 107 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6205/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9871)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6205/calendar.ics)
 * Fri 15.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -718,12 +707,12 @@ Beschin lug
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/beschin-lug-nostalgia-6207/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9872)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/beschin-lug-nostalgia-6207/calendar.ics)
 * Fri 15.01. 19:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 
-### [Relevations of Divine Love](https://www.arsenal-berlin.de/en/cinema/film-screening/relevations-of-divine-love-6209/)
+### [Revelations of Divine Love](https://www.arsenal-berlin.de/en/cinema/film-screening/relevations-of-divine-love-6209/)
 
 My Little Nothing
 
@@ -731,7 +720,7 @@ Revelations of Divine Love
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/relevations-of-divine-love-6209/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9873)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/relevations-of-divine-love-6209/calendar.ics)
 * Fri 15.01. 21:15
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -744,7 +733,7 @@ DCP Original version 89 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6211/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9874)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6211/calendar.ics)
 * Sat 16.01. 14:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -757,7 +746,7 @@ DCP Original version with German subtitles 87 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6213/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9875)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6213/calendar.ics)
 * Sat 16.01. 16:30
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -770,7 +759,7 @@ François Truffaut France 1959
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6215/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9876)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6215/calendar.ics)
 * Sat 16.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -783,7 +772,7 @@ DCP Original version with German subtitles 106 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6217/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9877)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6217/calendar.ics)
 * Sat 16.01. 21:15
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -796,7 +785,7 @@ DCP Original version 61 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6219/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9878)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6219/calendar.ics)
 * Sun 17.01. 12:00
 
 [(Anti-)Fascist Afterimages (I)](https://www.arsenal-berlin.de/en/cinema/film-series/anti-fascist-afterimages-i/)
@@ -811,7 +800,7 @@ DCP Original version 119 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6221/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9879)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6221/calendar.ics)
 * Sun 17.01. 16:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
@@ -822,7 +811,7 @@ Agnès Varda
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6223/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9880)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6223/calendar.ics)
 * Sun 17.01. 18:30
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -835,7 +824,7 @@ DCP Original version with English subtitles 83 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6225/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9881)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6225/calendar.ics)
 * Sun 17.01. 20:30
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -848,7 +837,7 @@ Film pentru prieteni
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6227/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9882)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6227/calendar.ics)
 * Mon 18.01. 19:00
 
 [The DEFA Foundation presents: Ralf Schenk and Konrad Wolf](https://www.arsenal-berlin.de/en/cinema/film-series/die-defa-stiftung-praesentiert-ralf-schenk-und-konrad-wolf/)
@@ -863,7 +852,7 @@ Reading and converstation: Stefanie Eckert (DEFA-Stiftung) with Anke Leweke
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6229/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9883)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6229/calendar.ics)
 * Tue 19.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -876,7 +865,7 @@ DCP Original version 99 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6231/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9884)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6231/calendar.ics)
 * Wed 20.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -891,7 +880,7 @@ DCP Original version with English subtitles 108 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6233/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9885)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6233/calendar.ics)
 * Thu 21.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -904,7 +893,7 @@ DCP Original version 61 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6235/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9886)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6235/calendar.ics)
 * Thu 21.01. 21:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
@@ -917,7 +906,7 @@ Maddie’s Secret
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6237/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9887)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6237/calendar.ics)
 * Fri 22.01. 18:00
 
 [CTM Festival 2027 – „Process...ing“](https://www.arsenal-berlin.de/en/cinema/film-series/ctm-festival-2027-processing/)
@@ -997,7 +986,7 @@ Presented by Ute Aurand
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6249/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9888)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6249/calendar.ics)
 * Tue 26.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -1010,7 +999,7 @@ DCP Original version with German subtitles 100 min.
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6251/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9889)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6251/calendar.ics)
 * Wed 27.01. 16:30
 
 [FU Seminar: Listening to film — music and sound in talkies](https://www.arsenal-berlin.de/en/cinema/film-series/fu-seminar-film-hoeren-musik-und-sound-im-tonfilm/)
@@ -1021,7 +1010,7 @@ Introduced by Eunice Martins
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6253/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9890)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6253/calendar.ics)
 * Wed 27.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -1034,7 +1023,7 @@ Radu Jude Romania, Netherlands 2009
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6255/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9891)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6255/calendar.ics)
 * Thu 28.01. 19:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -1049,7 +1038,7 @@ Plan contraplan
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/memories-from-the-eastern-front-potemkinists-shot-reverse-shot-6257/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9892)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/memories-from-the-eastern-front-potemkinists-shot-reverse-shot-6257/calendar.ics)
 * Thu 28.01. 21:00
 
 [Difficult Creatures –  Radu Jude's cinema](https://www.arsenal-berlin.de/en/cinema/film-series/difficult-creatures-das-kino-von-radu-jude/)
@@ -1062,7 +1051,7 @@ Opt ilustrate din lumea ideala
 
 Arsenal
 
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/plastic-semiotic-eight-postcards-from-utopia-6259/calendar.ics)
+[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9893)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/plastic-semiotic-eight-postcards-from-utopia-6259/calendar.ics)
 * Fri 29.01. 20:00
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
