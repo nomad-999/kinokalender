@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[eitechztmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,46 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 18. | 12. | 26 | | | Kronenstraße 42, 10117 Berlin | | |
-| | | | | | --- | --- | | Friday | 18.00 | | | | | | |
-| frei-raum.berlin | | | | | | SOUND EDITIONS #01 — Between Sound and Image Vinyl Listening Session & Video Screening Curated by Anne-Louise Frei, frei-raum.berlin frei-raum.berlin hosted by MAG Montero Art Gallery 01 — Recent Arts · Skin Valentina Berthelon (CL) & Tobias Freund (DE) 02 — Sieg über die Sonne · Mr. Leben Tobias Freund aka Pink Elln (DE) & Martin Schopf aka Dandy Jack (CL/DE) 03 — Ronald Patrick (CL) · IN BETWEEN Vinyl & Photography Screening Video Screening · from 15:00 Valentina Berthelon (CL) · Haunted Landscapes As part of the finissage of »GODDAMNED«, curated by José Montero, SOUND EDITIONS #1 presents three vinyl editions at the intersection of experimental electronic music, contemporary art and audiovisual production. Drawing on Richard Wagner’s »Götterdämmerung«, the programme brings together German-Chilean artistic positions exploring the transformation of social, cultural and aesthetic orders. https://frei-raum.berlin Doors open: 15:00 | Vinyl Listening Session: 18:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Gendarmenmarkt, 10117 Berlin-Mitte | | |
-| | | | | | --- | --- | | Friday | 19.30 | | | | | | |
-| Konzerthaus Berlin Werner-Otto-Saal | | | | | | Orient Echo Ramal Ensemble Elias Aboud (perc) Saleh Katbeh (oud) Angela Boutros (piano) Basilius Alawad (violoncello) Yazan Alsabbagh (clarinet) + guest musician: Hussein Atfeh (voice) The Ramal Ensemble blends Arabic maqams with elements of experimental and contemporary music, creating unique soundscapes. Together with singer and composer Hussein Atfeh, the ensemble explores the expressive possibilities of the human voice and Arabic song. | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Lottumstraße 9, 10119 Berlin | | |
-| | | | | | --- | --- | | Friday | 19.30 | | | | | | |
-| Freudenhaus | | | | | | Freudenhaus Live Series #9 Florian Müller Guitar Justin Remfrey Bass Timothy Remfrey Drums Louis Protzer Keys Bruno Bolz Guitar Marius Wankel Drums 19:30h doors/20h concert | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | LUDWIG HORNUNG & GÄSTE Ludwig Hornung – piano Matthias Pichler - bass Jan Leipnitz - drum. https://alterschwedewedding.de/ https://www.ludwighornung.de/ Donations sliding scale 10-20 Euro | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Karl-Marx-Straße 28 12043 Berlin | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=62) [*web\_asset*](http://www.km28.de) [*place*](https://www.google.com/maps/place/Karl-Marx-Stra%C3%9Fe+28,+12043+Berlin/@52.4843525,13.4259861,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84fba237cf94b:0x2d8b08777228c9a3!8m2!3d52.4843493!4d13.4281748) |
-| [KM28](https://www.echtzeitmusik.de/index.php?page=venue&id=62) | | | | | | DIE HOCHSTAPLER Louis Laurain (trumpet) Pierre Borel (alto saxophone) Antonio Borghini (double bass) Hannes Lingens (drums) Doors 20:00 / Concert 20:30 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
-| Little Stage Club | | | | | | Peppi Guggenheim Exil Musikprogramm: Big Shit Posse Paul Engelmann - reeds Peer Neumann - e.piano Gerry Franke - guitar Ritchie Müller - bass Aldtie Mann - drums & musical direction | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Weisestraße 24, 12049 Berlin Neukölln | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=36) [*web\_asset*](https://www.sowiesoberlin.com/) [*place*](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Berlin,+Weisestrasse+24,+germany&sll=37.0625,-95.677068&sspn=42.716829,93.076172&ie=UTF8&hq=&hnear=Weisestra%C3%9Fe+24,+Berlin+12049+Berlin,+Germany&t=h&z=16) |
-| [Sowieso](https://www.echtzeitmusik.de/index.php?page=venue&id=36) | | | | | | TOMA CHOCOLATE! #27 Alexandra Cárdenas, MOSSWAVE (live coding improvisation) Lucio Capece, 7 DA melodies for electric guitar, tuned field recordings and pulses Doors 20:00 / Start 20:30 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 18. | 12. | 26 | | | Kastanienallee 77, 10435 Berlin | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
-| untergrün | | | | | | untergrün #00048 Sofia Salvo and Eli Piña saxophon duo peek Siri Salminen - dance, choreography, improvisation, neo-flamenco Samuel Hall - drums, percussion, objects Clementi/Stern Anna Clememti - Voice & Performance Thomas Stern - Sound | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 19. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
 | | | | | | --- | --- | | Saturday | 12.00 | | | | | | |
 | Kapelle99 | | | | | | Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 More information https://studioeuler.com/sonicshift | | |

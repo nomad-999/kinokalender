@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:LOM (Bennardo & Asher) | Emery\, Packard & Rasten · KM28
 DTSTART:20261201T193000Z
 DTEND:20261201T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:4f737028c4963966820e@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Maya Bennardo & Leah Asher (violin) present drifting/ambling\,
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Stefan Maier | Max Eilbacher · KM28
 DTSTART:20261203T193000Z
 DTEND:20261203T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:e5e4c1fe605cb1b3ba27@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Stefan Maier\, Imaginary Magnitude\; Max Eilbacher\, Relaxatio
@@ -39,7 +39,7 @@ BEGIN:VEVENT
 SUMMARY:Bhob Rhainey | Capece–Carvalho–Mukarji–Rhainey · KM28
 DTSTART:20261204T193000Z
 DTEND:20261204T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:466e1d26827262b2c4a5@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Bhob Rainey\, solo soprano saxophone\; Bhob Rainey (soprano sa
@@ -53,23 +53,22 @@ BEGIN:VEVENT
 SUMMARY:Jae A Shin & Jared Redmond · KM28
 DTSTART:20261208T193000Z
 DTEND:20261208T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:e98488f805faf6bcac40@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Korean Voices: New Music for Violin and Piano. Jae A Shin (vio
  lin) & Jared Redmond (piano) perform duos and solos by Korean and Korean d
  iaspora composers\, including world and European premieres.\nDoors 20:00 
- · entry by donation\nInfo: https://www.field-notes.berlin/index%2Ephp/kal
- ender/jae-shin-and-jared-redmond
+ · entry by donation\nInfo: https://www.field-notes.berlin/kalender/jae-sh
+ in-and-jared-redmond
 LOCATION:KM28\, Karl-Marx-Str. 28\, 12043 Berlin
-URL:https://www.field-notes.berlin/index%2Ephp/kalender/jae-shin-and-jared
- -redmond
+URL:https://www.field-notes.berlin/kalender/jae-shin-and-jared-redmond
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Harkeerat Mangat\, Balázs Virágh & Matyas Wolter · KM28
 DTSTART:20261210T193000Z
 DTEND:20261210T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:8d4989bc12c6f7137b78@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Harkeerat Mangat (voice)\, Balázs Virágh (pakhawaj) & Matyas
@@ -82,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:Die Hochstapler · KM28
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
-DTSTAMP:20261218T132019Z
+DTSTAMP:20261219T052214Z
 UID:cc6d6844416e6aa1c956@kinokalender
 CATEGORIES:KM28
 DESCRIPTION:Louis Laurain (trumpet)\, Pierre Borel (alto saxophone)\, Anto

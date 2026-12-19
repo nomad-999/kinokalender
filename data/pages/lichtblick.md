@@ -153,12 +153,6 @@ Das achtung berlin filmfestival präsentiert:
 
 heute:
 
-#### Fr 18.12.
-
-keine Vorstellung
-
----
-
 #### Sa 19.12.
 
 [16:00

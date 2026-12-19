@@ -81,30 +81,8 @@ Heute
 
 Filter zurücksetzen
 
-92 Ergebnisse
+90 Ergebnisse
 
-* Freitag
-
-18.
-
-Dezember
-
-17.30 Uhr
-
-FilmDokument
-
-## [Die Insel der Dämonen](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14776/)
-
-+ **Land und Jahr:** D 1933
-+ **Format:** DCP
-* 20.00 Uhr
-
-Heim Weh
-
-## [Die Nacht des Marders](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14901/)
-
-+ **Land und Jahr:** BRD 1988
-+ **Format:** 35mm
 * Samstag
 
 19.
@@ -457,7 +435,13 @@ Im Verborgenen
 
 + **Land und Jahr:** USA 2006
 + **Format:** 35mmForever Film
-* 18.30 Uhr
+* Sonntag
+
+31.
+
+Januar
+
+18.30 Uhr
 
 Im Verborgenen
 
@@ -546,13 +530,7 @@ Im Verborgenen
 ## [The Dying of the Light](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14920/)
 
 Mit Vorprogramm
-* Sonntag
-
-07.
-
-Februar
-
-18.00 Uhr
+* 18.00 Uhr
 
 Im Verborgenen
 
@@ -689,13 +667,7 @@ Umstrittene Verwandtschaft
 + **Land und Jahr:** DZ 1965
 + **Sprachfassung:** OmeU
 + **Format:** DCP
-* Samstag
-
-20.
-
-Februar
-
-20.30 Uhr
+* 20.30 Uhr
 
 Umstrittene Verwandtschaft
 
@@ -850,7 +822,13 @@ Wiederentdeckt
 
 + **Land und Jahr:** D 1994
 + **Format:** DCP
-* 20.00 Uhr
+* Freitag
+
+05.
+
+März
+
+20.00 Uhr
 
 moving history
 
@@ -1069,13 +1047,7 @@ Berlin.Dokument
 
 + **Land und Jahr:** BRD 1996
 + **Format:** Digital SD
-* Sonntag
-
-21.
-
-März
-
-18.00 Uhr
+* 18.00 Uhr
 
 moving history
 
@@ -1191,13 +1163,7 @@ moving history
 
 + **Land und Jahr:** D/F 2026
 + **Format:** DCP
-* Montag
-
-29.
-
-März
-
-18.00 Uhr
+* 18.00 Uhr
 
 moving history
 

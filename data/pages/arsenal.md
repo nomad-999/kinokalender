@@ -27,13 +27,11 @@ Flipbook cinema – Program for Children
 
 Magical History Tour –  freeze frames, photographs, and photo-films
 
+transmediale RFC 40 – 40 years of transmediale
+
 CTM Festival 2027 – „Process...ing“
 
 A Genre of His Very Own –  The Films of Kleber Mendonça Filho
-
-transmediale RFC 40 – 40 years of transmediale
-
-Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble
 
 (Anti-)Fascist Afterimages (I)
 
@@ -42,6 +40,8 @@ Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble
 FU Seminar: Listening to film — music and sound in talkies
 
 Filmmakers’ Choice:  Seven women filmmakers
+
+Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble
 
 The DEFA Foundation presents: Ralf Schenk and Konrad Wolf
 
@@ -72,34 +72,8 @@ Next month
 
 Reset filters
 
-## Found 78 results
+## Found 80 results
 
-* Fri 18.12. 17:30
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [Die Klage der Kaiserin](https://www.arsenal-berlin.de/en/cinema/film-screening/die-klage-der-kaiserin-6102/)
-
-Pina Bausch FRG, France 1989
-
-35 mm Original version 103 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9825)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/die-klage-der-kaiserin-6102/calendar.ics)
-* Fri 18.12. 20:00
-
-[Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
-
-### [Mossane](https://www.arsenal-berlin.de/en/cinema/film-screening/mossane-6104/)
-
-Safi Faye Senegal, Germany 1996
-
-35 mm Original version with German subtitles 106 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9826)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/mossane-6104/calendar.ics)
 * Sat 19.12. 15:30
 + Sun 27.12. 15:00
 
@@ -209,6 +183,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9834)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/gremlins-6120/calendar.ics)
 * Wed 23.12. 19:30
++ Fri 25.12. 17:00
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -351,6 +326,17 @@ DCP Original version with English subtitles 161 min.
 Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9845)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/o-agente-secreto-6142/calendar.ics)
+* Wed 30.12. 14:00
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [Residents Sharing Session](https://www.arsenal-berlin.de/en/cinema/film-screening/residents-sharing-session-6271/)
+
+Artist talk with Atefeh Kheirabadi and Mehrad Sepahnia (Realillusion), Cosbata (Juhee Jang and Hyeoksu Cho), Sara Bissen, moderated by Anna-Lena Panter (in English language)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/residents-sharing-session-6271/calendar.ics)
 * Wed 30.12. 20:00
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
@@ -1052,6 +1038,17 @@ Opt ilustrate din lumea ideala
 Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9893)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/plastic-semiotic-eight-postcards-from-utopia-6259/calendar.ics)
+* Fri 29.01. 16:30
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [The Vast Automaton: Talk and Book Launch](https://www.arsenal-berlin.de/en/cinema/film-screening/the-lighting-6269/)
+
+Book presentation with Bani Brusadin, Giulia Colletti (in English language)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-lighting-6269/calendar.ics)
 * Fri 29.01. 20:00
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
@@ -1078,7 +1075,7 @@ DCP Original version with English subtitles 87 min.
 Arsenal
 
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6263/calendar.ics)
-* Sat 30.01. 20:00
+* Sat 30.01. 20:30
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
 
@@ -1091,6 +1088,28 @@ Lutz Dammbeck Germany 2003
 Arsenal
 
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6265/calendar.ics)
+* Sun 31.01. 14:00
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [Marie-Luise Angerer Lecture](https://www.arsenal-berlin.de/en/cinema/film-screening/marie-luise-angerer-lecture-6273/)
+
+With Eli Cortiñas, Alejandra Cárdenas, moderated by Ute Holl (in English language)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/marie-luise-angerer-lecture-6273/calendar.ics)
+* Sun 31.01. 17:00
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [Threshold Politics](https://www.arsenal-berlin.de/en/cinema/film-screening/threshold-politics-6275/)
+
+Panel discussion with Sarah Ciston, Sabine Wirth, Silvio Lorusso, moderated by Maisa Imamović (in English language)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/threshold-politics-6275/calendar.ics)
 * Sun 31.01. 20:00
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)

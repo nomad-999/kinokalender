@@ -128,58 +128,6 @@ Sun
 
 31
 
-## Friday, 18. December 2026
-
-[Fractured Lifeworlds
-
-Ovaherero and Nama Claims for Intergenerational Justice
-
-Fri 18.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,in English
-public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
-
-Shaping Spaces for Gathering and Learning
-
-Fri 18.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,multilingual
-public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
-
-Songs of Refusal, Thread Returnings |
-نسيج ألحان العصيان والعودة
-
-Fri 18.12.26 15:00-19:00
-
-For free
-All ages welcome
-in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Embodied Resistance
-
-Healing Through Movement
-
-Fri 18.12.26 17:30-19:30
-
-Spore hosts
-For free
-For adults
-in English
-open for registration](https://spore-initiative.org/en/programming/participate/embodied-resistance)[An Evening for Children – a Closing Celebration with Rojavida
-
-Panel Discussion, Film Screening, Bazaar, and Concert
-
-Fri 18.12.26 17:30-21:00
-
-Spore hosts
-For free
-All ages welcome
-in German,Kurdish
-public](https://spore-initiative.org/en/programming/participate/an-evening-for-children-a-closing-celebration-by-rojavida)
-
 ## Saturday, 19. December 2026
 
 [Fractured Lifeworlds
