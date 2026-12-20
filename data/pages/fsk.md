@@ -3,7 +3,6 @@
 
 ### So., 20. 12.
 
-* [I Am Martin Parr](https://fsk-kino.peripherfilm.de/i-am-martin-parr/ "Zur Filmseite: I Am Martin Parr") 13:00
 * [Naza](https://fsk-kino.peripherfilm.de/naza/ "Zur Filmseite: Naza") 14:00
 * [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 14:45
 * [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 15:45

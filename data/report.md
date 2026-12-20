@@ -1,20 +1,18 @@
-# Calendar check, 20 Dec 2026 06:18
+# Calendar check, 20 Dec 2026 14:17
 
 | Source | This run | Upcoming | Last confirmed |
 |---|---|---:|---|
-| Kino Arsenal | read, 73 events | 73 | 2026-12-20 06:18 |
-| echtzeitmusik | read, 37 events | 37 | 2026-12-20 06:18 |
-| field notes | read, 136 events | 45 | 2026-12-20 06:18 |
-| fsk Kino | read, 63 events | 63 | 2026-12-20 06:18 |
-| KM28 | page unchanged, 6 events | 0 | 2026-12-20 06:18 |
-| Kino Krokodil | read, 7 events | 7 | 2026-12-20 06:18 |
-| Lichtblick-Kino | read, 51 events | 51 | 2026-12-20 06:18 |
-| Spore Initiative | read, 6 events | 6 | 2026-12-20 06:18 |
-| ⚠️ Zeughauskino | read, 2 events, DROPPED from 88 to 2 upcoming | 2 | 2026-12-20 06:18 |
+| Kino Arsenal | page unchanged, 73 events | 73 | 2026-12-20 14:17 |
+| echtzeitmusik | read, 38 events | 37 | 2026-12-20 14:17 |
+| field notes | page unchanged, 136 events | 45 | 2026-12-20 14:17 |
+| fsk Kino | read, 62 events | 62 | 2026-12-20 14:17 |
+| KM28 | page unchanged, 6 events | 0 | 2026-12-20 14:17 |
+| Kino Krokodil | page unchanged, 7 events | 7 | 2026-12-20 14:17 |
+| Lichtblick-Kino | page unchanged, 51 events | 51 | 2026-12-20 14:17 |
+| Spore Initiative | page unchanged, 6 events | 6 | 2026-12-20 14:17 |
+| Zeughauskino | page unchanged, 2 events | 2 | 2026-12-20 14:17 |
 
-## Needs a look
-
-- **Zeughauskino**: read, 2 events, DROPPED from 88 to 2 upcoming. What the AI read is in `data/pages/zeughauskino.md`.
+No problems found.
 
 ## Same source, same time and place
 Fine for cinemas with several screens; otherwise possibly a duplicate.

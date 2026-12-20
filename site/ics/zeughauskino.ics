@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Die Martinsklause · Zeughauskino
 DTSTART:20261213T150000Z
 DTEND:20261213T170000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:054c61df1635c396f3b3@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1951\nInfo: https://www.dhm.de/zeughausk
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Das Schweigen im Walde · Zeughauskino
 DTSTART:20261213T173000Z
 DTEND:20261213T193000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:faab67a4b80d3924ab93@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nBRD 1976\nInfo: https://www.dhm.de/zeughausk
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 SUMMARY:Carl Peters & Majubs Reise · Zeughauskino
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:f22f5e89d7b0a5773a55@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Umstrittene Verwandtschaft\nD 1941\nInfo: https://www.
@@ -51,7 +51,7 @@ SUMMARY:„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow\,
   Schriftsteller\, Ostberlin · Zeughauskino
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:3ab0d13c44a58de71011@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:Die Insel der Dämonen · Zeughauskino
 DTSTART:20261218T163000Z
 DTEND:20261218T183000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:bb9c5027656a2f82a7ca@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: FilmDokument\nInfo: https://www.dhm.de/zeughauskino/vo
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:Die Nacht des Marders · Zeughauskino
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:739eefe38bb26111db4f@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nInfo: https://www.dhm.de/zeughauskino/vorfue
@@ -90,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:Das Lustschloss im Spessart · Zeughauskino
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:0e374e3f44d5346e4616@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nMit Vorprogramm\nInfo: https://www.dhm.de/ze
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:Grün ist die Heide · Zeughauskino
 DTSTART:20261219T193000Z
 DTEND:20261219T213000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:85397d1b91b61c12bbc6@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Heim Weh\nLand und Jahr: BRD 1972\; Format: 35mm\nInfo
@@ -117,7 +117,7 @@ SUMMARY:„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow\,
   Schriftsteller\, Ostberlin · Zeughauskino
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:8e0666de88b650e46c00@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
@@ -133,7 +133,7 @@ SUMMARY:„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow\,
   Schriftsteller\, Ostberlin · Zeughauskino
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261220T052206Z
+DTSTAMP:20261220T132016Z
 UID:78fbf4404bd82f328e3b@kinokalender
 CATEGORIES:Zeughauskino
 DESCRIPTION:Series: Berlin.Dokument\nD 1990\nInfo: https://www.dhm.de/zeug
