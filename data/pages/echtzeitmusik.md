@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echeitmusikzt](https://www.echtzeitmusik.de/index.php)
+[tmuechsikeitz](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,36 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 19. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
-| | | | | | --- | --- | | Saturday | 12.00 | | | | | | |
-| Kapelle99 | | | | | | Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 More information https://studioeuler.com/sonicshift | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 19. | 12. | 26 | | | Mahlowerstraße 7, 12049 Berlin Neukölln | | |
-| | | | | | --- | --- | | Saturday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=77) [*web\_asset*](https://dimthings.de) [*place*](https://maps.app.goo.gl/eFy9wzhYL3mr4aPJ7) |
-| [dim things](https://www.echtzeitmusik.de/index.php?page=venue&id=77) | | | | | | Antje Vowinckel - soprano sax Birgit Ulher - trumpet Hannes Buder & the Italian Brotherhood Hannes Buder - cello, gitarre Giuseppe Bottiglieri - kontrabass Silvio Annese - schlagzeug doors 19:30 music 20:00 entry donation based | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 19. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
-| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
-| Kapelle 99 | | | | | | SONIC SHIFT Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. More information https://studioeuler.com/sonicshift | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 19. | 12. | 26 | | | Altenbraker Straße 26, 12051 Berlin | | |
-| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
-| Fincan | | | | | | Ensemble Fincan: Petra Woisetschläger – Klavier, Gesang Dina Hellwig – Tanz, Gesang Roman Stolyar – Klavier, Flöten Udo Betz – Kontrabass Philipp Caspari – Gesang Helmut Bieler-Wendt - Geige Die verschiedenen Farben von Weiß – eine Kammeroper für improvisierte Musik und Performance von Inga Franke und dem Ensemble Fincan | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 19. | 12. | 26 | | | Weisestraße 24, 12049 Berlin Neukölln | | |
-| | | | | | --- | --- | | Saturday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=36) [*web\_asset*](https://www.sowiesoberlin.com/) [*place*](http://maps.google.com/maps?f=q&source=s_q&hl=en&geocode=&q=Berlin,+Weisestrasse+24,+germany&sll=37.0625,-95.677068&sspn=42.716829,93.076172&ie=UTF8&hq=&hnear=Weisestra%C3%9Fe+24,+Berlin+12049+Berlin,+Germany&t=h&z=16) |
-| [Sowieso](https://www.echtzeitmusik.de/index.php?page=venue&id=36) | | | | | | TAKASE–ERDMANN–KRUSE–OHLMEIER–WANKEL Aki Takase (piano), Daniel Erdmann (tenor and soprano sax) Yuma Kruse (cello) Mia Ohlmeier (drums) Marius Wankel (drums) Doors 20:00 / Start 20:30 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 19. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | The Berlin Improvisers Orchestra The Berlin Improvisers Orchestra (Ber.I.O.) was founded by saxophonist Anna Kaluza in June 2010, with the help of “accoucheurs” Alison Blunt and Ricardo Tejero from the London Improvisers Orchestra. The musicians conduct pieces using hand signals based on the conduction concept of American composer and improviser Butch Morris. These gestures are used and expanded upon by improvising orchestras worldwide. Ber.I.O. performs regularly at Kühlspot Social Club, approximately every three months. Willi Kellers - dr Marcello Busato - dr Amy Green - voc Ben Lehmann - db Ulf Mengersen - db Jan Roder - db Horst Nonnenmacher - db Klaus Kürvers - db Vincent Laju - vlc Rémy Bélanger de Beauport - vlc Gerhard Uebele - vl Dietrich Petzold - vl Maja von Kriegstein - electronics, objects Anna Kaluza - sax Henrik Walsdorff - sax Robert Würz - sax Manuel Miethe - sax Florian Pasche - sax Gerhard Gschlößl - trb Nikolaus Neuser - trp | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 20. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
 | | | | | | --- | --- | | Sunday | 12.00 | | | | | | |
 | Kapelle99 | | | | | | Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 More information https://studioeuler.com/sonicshift | | |

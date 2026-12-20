@@ -81,29 +81,8 @@ Heute
 
 Filter zurücksetzen
 
-90 Ergebnisse
+88 Ergebnisse
 
-* Samstag
-
-19.
-
-Dezember
-
-18.00 Uhr
-
-Heim Weh
-
-## [Das Lustschloss im Spessart](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14903/)
-
-Mit Vorprogramm
-* 20.30 Uhr
-
-Heim Weh
-
-## [Grün ist die Heide](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14905/)
-
-+ **Land und Jahr:** BRD 1972
-+ **Format:** 35mm
 * Sonntag
 
 20.
@@ -228,7 +207,13 @@ Ich gehöre niemand
 ## [Momentos](https://www.dhm.de/zeughauskino/vorfuehrung/momentos-14954/)
 
 Mit Vorprogramm
-* 20.00 Uhr
+* Samstag
+
+16.
+
+Januar
+
+20.00 Uhr
 
 Im Verborgenen
 
@@ -435,13 +420,7 @@ Im Verborgenen
 
 + **Land und Jahr:** USA 2006
 + **Format:** 35mmForever Film
-* Sonntag
-
-31.
-
-Januar
-
-18.30 Uhr
+* 18.30 Uhr
 
 Im Verborgenen
 
@@ -822,13 +801,7 @@ Wiederentdeckt
 
 + **Land und Jahr:** D 1994
 + **Format:** DCP
-* Freitag
-
-05.
-
-März
-
-20.00 Uhr
+* 20.00 Uhr
 
 moving history
 
@@ -850,7 +823,13 @@ moving history
 
 + **Land und Jahr:** IT/PL/D/FR 2026
 + **Format:** DCP
-* 20.00 Uhr
+* Samstag
+
+06.
+
+März
+
+20.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -1097,7 +1076,13 @@ moving history
 
 + **Land und Jahr:** IT/PL/D/FR 2026
 + **Format:** DCP
-* 20.00 Uhr
+* Freitag
+
+26.
+
+März
+
+20.00 Uhr
 
 moving history
 

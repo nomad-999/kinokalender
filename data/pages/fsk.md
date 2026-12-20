@@ -1,16 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Sa., 19. 12.
-
-* [Naza](https://fsk-kino.peripherfilm.de/naza/ "Zur Filmseite: Naza") 14:00
-* [I Am Martin Parr](https://fsk-kino.peripherfilm.de/i-am-martin-parr/ "Zur Filmseite: I Am Martin Parr") 14:30
-* [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 15:45
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 18:00
-* [Down And Out In Paris](https://fsk-kino.peripherfilm.de/down-and-out-in-paris/ "Zur Filmseite: Down And Out In Paris") 18:30
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 20:00
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
-
 ### So., 20. 12.
 
 * [I Am Martin Parr](https://fsk-kino.peripherfilm.de/i-am-martin-parr/ "Zur Filmseite: I Am Martin Parr") 13:00

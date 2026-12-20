@@ -21,29 +21,19 @@ Kastanienallee 77, Tel. 030 - 44 05 81 79
 
 ### Filmreihen und Specials
 
-[Spielfilm
-
-#### Grandfilm RE:VISITED
-
-#### Lebewohl, meine Konkubine (OmU)
-
-Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
-
 [Kurzfilm-Special
 
 #### Der Kurzfilmtag](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/)
 
+[Spielfilm
+
+#### Grandfilm RE:VISITED
+
+#### Lebewohl, meine Konkubine (OmeU/OmU)
+
+Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
+
 ### Spielfilm
-
-[#### Grandfilm RE:VISITED
-
-#### Lebewohl, meine Konkubine (OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
-
-[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
-
-[Filmklassiker im Lichtblick-Kino
-
-#### Casablanca (OV)](https://lichtblick-kino.org/casablanca/)
 
 [Valeska Grisebach:
 
@@ -52,6 +42,12 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 [#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
 
 [#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
+
+[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
+
+[#### Grandfilm RE:VISITED
+
+#### Lebewohl, meine Konkubine (OmeU/OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 
 [#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
 
@@ -71,6 +67,10 @@ Wim Wenders:
 
 [Filmklassiker im Lichtblick-Kino
 
+#### Casablanca (OV)](https://lichtblick-kino.org/casablanca/)
+
+[Filmklassiker im Lichtblick-Kino
+
 David Lynch:
 
 #### Mulholland Drive (OmU)](https://lichtblick-kino.org/mulholland-drive-wa/)
@@ -79,13 +79,13 @@ David Lynch:
 
 ### Dokumentarfilm
 
-[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-
 [#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
 
 [#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
 
 [#### Biermann](https://lichtblick-kino.org/biermann/)
+
+[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
 
 [#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
 
@@ -152,37 +152,6 @@ Das achtung berlin filmfestival präsentiert:
 ---
 
 heute:
-
-#### Sa 19.12.
-
-[16:00
-
-Berlin – Filme der Stadt
-
-Übergang – Ein Film für Thomas Heise
-
-Tickets](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-[18:15
-
-Grandfilm Re:visited
-
-Lebewohl, meine Konkubine (OmU)
-
-Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
-[21:15
-
-La bola negra (OmeU)
-
-Tickets](https://lichtblick-kino.org/la-bola-negra/)
-[24:00
-
-Filmklassiker im Lichtblick-Kino
-
-Casablanca (OV)
-
-Tickets](https://lichtblick-kino.org/casablanca/)
-
----
 
 #### So 20.12.
 
@@ -346,7 +315,7 @@ Tickets](https://lichtblick-kino.org/biermann/)
 
 Grandfilm Re:visited
 
-Lebewohl, meine Konkubine (OmU)
+Lebewohl, meine Konkubine (OmeU)
 
 Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 [21:00

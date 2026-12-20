@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Mossane · Kino Arsenal
 DTSTART:20261213T190000Z
 DTEND:20261213T204600Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:989035450e744873c752@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:Kurzfilmprogramm · Kino Arsenal
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:38232e5571f22a3578b7@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Vinil Verde\; Eletrodoméstica\; Recife Frio\; A Copa do Mundo
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:Fad'jal · Kino Arsenal
 DTSTART:20261216T180000Z
 DTEND:20261216T195300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:4920b2bec2852f95425a@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -57,7 +57,7 @@ BEGIN:VEVENT
 SUMMARY:Bacurau · Kino Arsenal
 DTSTART:20261217T190000Z
 DTEND:20261217T211200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:de6b7dacae7d49939796@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
@@ -72,7 +72,7 @@ BEGIN:VEVENT
 SUMMARY:Die Klage der Kaiserin · Kino Arsenal
 DTSTART:20261218T163000Z
 DTEND:20261218T181300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:bfcdd0a6c36161cdbf75@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
@@ -88,7 +88,7 @@ BEGIN:VEVENT
 SUMMARY:Mossane · Kino Arsenal
 DTSTART:20261218T190000Z
 DTEND:20261218T204600Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:3b3d07e44e64abc1c019@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:Drei Haselnüsse für Aschenbrödel · Kino Arsenal
 DTSTART:20261219T143000Z
 DTEND:20261219T154500Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:5b42be4b437c20efd4d9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nVáclav Vorl
@@ -118,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:Les parapluies de Cherbourg · Kino Arsenal
 DTSTART:20261219T163000Z
 DTEND:20261219T180200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:7b499fdf65e612e6bac9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Aquarius · Kino Arsenal
 DTSTART:20261219T190000Z
 DTEND:20261219T212600Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:45ac0bc3e673abdd9aa4@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: A Genre of His Own – The Films of Kleber Mendonça F
@@ -149,13 +149,13 @@ BEGIN:VEVENT
 SUMMARY:Eselshaut · Kino Arsenal
 DTSTART:20261220T133000Z
 DTEND:20261220T145900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:9eab4ee69115cb3ec89e@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nJacques Demy
- \, France 1970\nDigital file German version\nInfo: https://www.arsenal-ber
- lin.de/en/cinema/film-screening/eselshaut-6112/\nTickets: https://kinotick
- ets.express/arsenal-berlin/booking/9830
+ \, France 1970\nGerman version\nInfo: https://www.arsenal-berlin.de/en/cin
+ ema/film-screening/eselshaut-6112/\nTickets: https://kinotickets.express/a
+ rsenal-berlin/booking/9830
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6112/
 END:VEVENT
@@ -163,14 +163,14 @@ BEGIN:VEVENT
 SUMMARY:The Lodger: A Story of the London Fog · Kino Arsenal
 DTSTART:20261220T160000Z
 DTEND:20261220T173100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:3bba43cdee78f0c19b77@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nAlfred Hitchcock\, UK 1927\nDCP English intert
- itles\nEunice Martins on the piano\nInfo: https://www.arsenal-berlin.de/en
- /cinema/film-screening/the-lodger-a-story-of-the-london-fog-6115/\nTickets
- : https://kinotickets.express/arsenal-berlin/booking/9831
+DESCRIPTION:Eunice Martins on the piano\nSeries: Magical History Tour – 
+ Of Forms\, Colors and Figures – Choreographies in Film\nAlfred Hitchcock
+ \, UK 1927\nDCP English intertitles\nInfo: https://www.arsenal-berlin.de/e
+ n/cinema/film-screening/the-lodger-a-story-of-the-london-fog-6115/\nTicket
+ s: https://kinotickets.express/arsenal-berlin/booking/9831
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-lodger-a-st
  ory-of-the-london-fog-6115/
@@ -179,14 +179,14 @@ BEGIN:VEVENT
 SUMMARY:O Som ao Redor · Kino Arsenal
 DTSTART:20261220T183000Z
 DTEND:20261220T203400Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:08ff69a4278503ef9e54@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: A Genre of His Own – The Films of Kleber Mendonça F
- ilho\nKleber Mendonça Filho\, Brazil 2012\nDCP Original version with Engl
- ish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screenin
- g/o-som-ao-redor-6116/\nTickets: https://kinotickets.express/arsenal-berli
- n/booking/9832
+DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
+ ça Filho\nKleber Mendonça Filho\, Brazil 2012\nDCP Original version with
+  English subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scr
+ eening/o-som-ao-redor-6116/\nTickets: https://kinotickets.express/arsenal-
+ berlin/booking/9832
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/o-som-ao-redor-
  6116/
@@ -195,7 +195,7 @@ BEGIN:VEVENT
 SUMMARY:Kaddu Beykat · Kino Arsenal
 DTSTART:20261221T190000Z
 DTEND:20261221T204000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:d826ce0f4306f58418c4@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Safi Faye: Working Together – Zusammen Arbeiten – 
@@ -211,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Gremlins · Kino Arsenal
 DTSTART:20261222T190000Z
 DTEND:20261222T204800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:dc0fce7fb3d38794ea93@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: 70 mm: GREMLINS\nJoe Dante\, USA 1984\n70 mm Original 
@@ -225,14 +225,14 @@ BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner · Kino Arsenal
 DTSTART:20261223T183000Z
 DTEND:20261223T200700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:2d646a713e6a596769c9@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original vers
- ion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/f
- ilm-screening/the-shop-around-the-corner-6122/\nTickets: https://kinoticke
- ts.express/arsenal-berlin/booking/9835
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original ver
+ sion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/
+ film-screening/the-shop-around-the-corner-6122/\nTickets: https://kinotick
+ ets.express/arsenal-berlin/booking/9835
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
  -the-corner-6122/
@@ -241,27 +241,57 @@ BEGIN:VEVENT
 SUMMARY:The Shop Around the Corner · Kino Arsenal
 DTSTART:20261225T160000Z
 DTEND:20261225T173700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:52a7a8db4e25bd1a1dcd@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original vers
- ion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/f
- ilm-screening/the-shop-around-the-corner-6124/\nTickets: https://kinoticke
- ts.express/arsenal-berlin/booking/9836
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original ver
+ sion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/
+ film-screening/the-shop-around-the-corner-6122/\nTickets: https://kinotick
+ ets.express/arsenal-berlin/booking/9835
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
+ -the-corner-6122/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Shop Around the Corner · Kino Arsenal
+DTSTART:20261225T183000Z
+DTEND:20261225T200700Z
+DTSTAMP:20261220T052206Z
+UID:f730de4400df1e3f9cca@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nErnst Lubitsch\, USA 1940\n35 mm Original ver
+ sion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/
+ film-screening/the-shop-around-the-corner-6124/\nTickets: https://kinotick
+ ets.express/arsenal-berlin/booking/9836
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around
  -the-corner-6124/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:On connaît la chanson · Kino Arsenal
-DTSTART:20261225T183000Z
-DTEND:20261225T202900Z
-DTSTAMP:20261219T131925Z
-UID:c53c399c824e4ba850ac@kinokalender
+SUMMARY:Eselshaut · Kino Arsenal
+DTSTART:20261226T140000Z
+DTEND:20261226T152900Z
+DTSTAMP:20261220T052206Z
+UID:10714f5559c738ad41c3@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
+DESCRIPTION:Series: Flipbook cinema – Program for Children\nJacques Demy
+ \, France 1970\nGerman version\nInfo: https://www.arsenal-berlin.de/en/cin
+ ema/film-screening/eselshaut-6128/\nTickets: https://kinotickets.express/a
+ rsenal-berlin/booking/9838
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6128/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:On connaît la chanson · Kino Arsenal
+DTSTART:20261226T140000Z
+DTEND:20261226T155900Z
+DTSTAMP:20261220T052206Z
+UID:e669a4dba3913606d328@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
  \n35 mm Original version with German subtitles\nInfo: https://www.arsenal-
  berlin.de/en/cinema/film-screening/on-connait-la-chanson-6126/\nTickets: h
  ttps://kinotickets.express/arsenal-berlin/booking/9837
@@ -270,28 +300,14 @@ URL:https://www.arsenal-berlin.de/en/cinema/film-screening/on-connait-la-c
  hanson-6126/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Eselshaut · Kino Arsenal
-DTSTART:20261226T140000Z
-DTEND:20261226T152900Z
-DTSTAMP:20261219T131925Z
-UID:10714f5559c738ad41c3@kinokalender
-CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Flipbook cinema – Program for Children\nJacques Demy
- \, France 1970\nDigital file German version\nInfo: https://www.arsenal-ber
- lin.de/en/cinema/film-screening/eselshaut-6128/\nTickets: https://kinotick
- ets.express/arsenal-berlin/booking/9838
-LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6128/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:On connaît la chanson · Kino Arsenal
 DTSTART:20261226T160000Z
 DTEND:20261226T175900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:4c8a56df6ec1fae5bab0@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nAlain Resnais\, France\, CH\, UK\, Italy 1997
  \n35 mm Original version with German subtitles\nInfo: https://www.arsenal-
  berlin.de/en/cinema/film-screening/on-connait-la-chanson-6130/\nTickets: h
  ttps://kinotickets.express/arsenal-berlin/booking/9839
@@ -303,14 +319,14 @@ BEGIN:VEVENT
 SUMMARY:The Gay Divorcee · Kino Arsenal
 DTSTART:20261226T190000Z
 DTEND:20261226T204700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:9c8427ccdaacbfa8c8f0@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original version
-  with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fil
- m-screening/the-gay-divorcee-6132/\nTickets: https://kinotickets.express/a
- rsenal-berlin/booking/9840
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original versio
+ n with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fi
+ lm-screening/the-gay-divorcee-6132/\nTickets: https://kinotickets.express/
+ arsenal-berlin/booking/9840
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorce
  e-6132/
@@ -319,7 +335,7 @@ BEGIN:VEVENT
 SUMMARY:Drei Haselnüsse für Aschenbrödel · Kino Arsenal
 DTSTART:20261227T140000Z
 DTEND:20261227T151500Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:04d69d9abc283ede6937@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nVáclav Vorl
@@ -334,14 +350,14 @@ BEGIN:VEVENT
 SUMMARY:The Gay Divorcee · Kino Arsenal
 DTSTART:20261227T160000Z
 DTEND:20261227T174700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:aa4e280a7a4cc25ddd89@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original version
-  with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fil
- m-screening/the-gay-divorcee-6136/\nTickets: https://kinotickets.express/a
- rsenal-berlin/booking/9842
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nMark Sandrich\, USA 1934\nDCP Original versio
+ n with Spanish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/fi
+ lm-screening/the-gay-divorcee-6136/\nTickets: https://kinotickets.express/
+ arsenal-berlin/booking/9842
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorce
  e-6136/
@@ -350,14 +366,14 @@ BEGIN:VEVENT
 SUMMARY:Retratos Fantasmas · Kino Arsenal
 DTSTART:20261227T183000Z
 DTEND:20261227T200300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:ce51f060fbfbca151df0@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: A Genre of His Own – The Films of Kleber Mendonça F
- ilho\nKleber Mendonça Filho\, Brazil 2023\nDCP Original version with Engl
- ish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screenin
- g/retratos-fantasmas-6138/\nTickets: https://kinotickets.express/arsenal-b
- erlin/booking/9843
+DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
+ ça Filho\nKleber Mendonça Filho\, Brazil 2023\nDCP Original version with
+  English subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scr
+ eening/retratos-fantasmas-6138/\nTickets: https://kinotickets.express/arse
+ nal-berlin/booking/9843
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/retratos-fantas
  mas-6138/
@@ -366,11 +382,11 @@ BEGIN:VEVENT
 SUMMARY:Some Like It Hot · Kino Arsenal
 DTSTART:20261228T183000Z
 DTEND:20261228T203200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:8e7851d9b32790997bc1@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
  \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-i
  t-hot-6140/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9
  844
@@ -382,14 +398,14 @@ BEGIN:VEVENT
 SUMMARY:O Agente Secreto · Kino Arsenal
 DTSTART:20261229T180000Z
 DTEND:20261229T204100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:886c66a3460d166bd28b@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: A Genre of His Own – The Films of Kleber Mendonça F
- ilho\nKleber Mendonça Filho\, Brazil\, France\, Netherlands\, Germany 202
- 5\nDCP Original version with English subtitles\nInfo: https://www.arsenal-
- berlin.de/en/cinema/film-screening/o-agente-secreto-6142/\nTickets: https:
- //kinotickets.express/arsenal-berlin/booking/9845
+DESCRIPTION:Series: A Genre of His Very Own – The Films of Kleber Mendon
+ ça Filho\nKleber Mendonça Filho\, Brazil\, France\, Netherlands\, German
+ y 2025\nDCP Original version with English subtitles\nInfo: https://www.ars
+ enal-berlin.de/en/cinema/film-screening/o-agente-secreto-6142/\nTickets: h
+ ttps://kinotickets.express/arsenal-berlin/booking/9845
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/o-agente-secret
  o-6142/
@@ -398,13 +414,13 @@ BEGIN:VEVENT
 SUMMARY:Residents Sharing Session · Kino Arsenal
 DTSTART:20261230T130000Z
 DTEND:20261230T150000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:b4f0068972b511b5abba@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nArti
- st talk with Atefeh Kheirabadi and Mehrad Sepahnia (Realillusion)\, Cosbat
- a (Juhee Jang and Hyeoksu Cho)\, Sara Bissen\, moderated by Anna-Lena Pant
- er (in English language)\nInfo: https://www.arsenal-berlin.de/en/cinema/fi
+DESCRIPTION:Artist talk with Atefeh Kheirabadi and Mehrad Sepahnia (Realil
+ lusion)\, Cosbata (Juhee Jang and Hyeoksu Cho)\, Sara Bissen\, moderated b
+ y Anna-Lena Panter (in English language)\nSeries: transmediale RFC 40 – 
+ 40 years of transmediale\nInfo: https://www.arsenal-berlin.de/en/cinema/fi
  lm-screening/residents-sharing-session-6271/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/residents-shari
@@ -414,11 +430,11 @@ BEGIN:VEVENT
 SUMMARY:Some Like It Hot · Kino Arsenal
 DTSTART:20261230T190000Z
 DTEND:20261230T210200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:c381d3df0502cfa7c3cb@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Magical History Tour: Of Forms\, Colors and Figures 
- – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
+DESCRIPTION:Series: Magical History Tour – Of Forms\, Colors and Figures
+  – Choreographies in Film\nBilly Wilder\, USA 1959\nDCP Original version
  \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-i
  t-hot-6144/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9
  846
@@ -430,7 +446,7 @@ BEGIN:VEVENT
 SUMMARY:Rear Window · Kino Arsenal
 DTSTART:20270101T160000Z
 DTEND:20270101T175200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:4fee4ae977056871548b@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
@@ -444,14 +460,14 @@ BEGIN:VEVENT
 SUMMARY:Chronovisor · Kino Arsenal
 DTSTART:20270101T190000Z
 DTEND:20270101T203900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:ca02bb6c6ab542661035@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nKevin Walker\, Jack Auen\, USA 2026\nDCP Original version\nIntrodu
- ced by Nathalie Seidl\nInfo: https://www.arsenal-berlin.de/en/cinema/film-
- screening/6159/\nTickets: https://kinotickets.express/arsenal-berlin/booki
- ng/9849
+DESCRIPTION:Introduced by Nathalie Seidl\nSeries: Unknown Pleasures #16 
+ – American Independent Film Festival\nKevin Walker\, Jack Auen\, USA 202
+ 6\nDCP Original version\nInfo: https://www.arsenal-berlin.de/en/cinema/fil
+ m-screening/6159/\nTickets: https://kinotickets.express/arsenal-berlin/boo
+ king/9849
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6159/
 END:VEVENT
@@ -459,7 +475,7 @@ BEGIN:VEVENT
 SUMMARY:Ponyo – Das große Abenteuer am Meer · Kino Arsenal
 DTSTART:20270102T133000Z
 DTEND:20270102T151100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:773f4900bfb3e913ac03@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nHayao Miyaza
@@ -473,7 +489,7 @@ BEGIN:VEVENT
 SUMMARY:Rear Window · Kino Arsenal
 DTSTART:20270102T160000Z
 DTEND:20270102T175200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:2157ee2b39bb87860163@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
@@ -488,13 +504,13 @@ SUMMARY:John Lilly and the Earth Coincidence Control Office · Kino Arsena
  l
 DTSTART:20270102T190000Z
 DTEND:20270102T202900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:ac6d680c1a4709f86daf@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nCourtney Stephens\, Michael Almereyda\, USA 2025\nDCP Original ver
- sion\nFollowed by a videoconversation with Courtney Stephens\, moderated b
- y Nathalie Seidl (in English language)\nInfo: https://www.arsenal-berlin.d
+DESCRIPTION:Followed by a videoconversation with Courtney Stephens\, Moder
+ ated by Nathalie Seidl (in English language)\nSeries: Unknown Pleasures #1
+ 6 – American Independent Film Festival\nCourtney Stephens\, Michael Alme
+ reyda\, USA 2025\nDCP Original version\nInfo: https://www.arsenal-berlin.d
  e/en/cinema/film-screening/6165/\nTickets: https://kinotickets.express/ars
  enal-berlin/booking/9852
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
@@ -504,7 +520,7 @@ BEGIN:VEVENT
 SUMMARY:Ponyo – Das große Abenteuer am Meer · Kino Arsenal
 DTSTART:20270103T133000Z
 DTEND:20270103T151100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:924a9d9c579f254658d1@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nHayao Miyaza
@@ -518,7 +534,7 @@ BEGIN:VEVENT
 SUMMARY:Rear Window · Kino Arsenal
 DTSTART:20270103T160000Z
 DTEND:20270103T175200Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:6ce9f0db70a567633b16@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
@@ -529,60 +545,17 @@ LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6163/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Next Life · Kino Arsenal
-DTSTART:20270105T190000Z
-DTEND:20270105T201300Z
-DTSTAMP:20261219T131925Z
-UID:0abf01f0badb4a8a6068@kinokalender
-CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nTenzin Phuntsog\, USA\, Mexico 2025\nOriginal version with English
-  subtitles\nFollowed by a video conversation with Tenzin Phuntsog\, modera
- ted by Nathalie Seidl\nInfo: https://www.arsenal-berlin.de/en/cinema/film-
- screening/6175/\nTickets: https://kinotickets.express/arsenal-berlin/booki
- ng/9857
-LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6175/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Films of Heather McAdams · Kino Arsenal
-DTSTART:20270106T183000Z
-DTEND:20270106T203000Z
-DTSTAMP:20261219T131925Z
-UID:9381085ad605e7b914b9@kinokalender
-CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6177/
- \nTickets: https://kinotickets.express/arsenal-berlin/booking/9858
-LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6177/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Journal d’une femme de chambre · Kino Arsenal
-DTSTART:20270107T180000Z
-DTEND:20270107T193400Z
-DTSTAMP:20261219T131925Z
-UID:e9ffc3544afad2cc46d8@kinokalender
-CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, France\, Romania 2026\nOriginal version with German subtitles\nFollowed
-  by a discussion with Radu Jude\nInfo: https://www.arsenal-berlin.de/en/ci
- nema/film-screening/6179/\nTickets: https://kinotickets.express/arsenal-be
- rlin/booking/9859
-LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6179/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Heimat ist ein Raum aus Zeit · Kino Arsenal
 DTSTART:20270108T143000Z
 DTEND:20270108T180800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:4bfc0ca5907d8a68dec4@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
-  and photo-films\nThomas Heise\, Germany 2019\nOriginal version with Engli
- sh subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening
- /6181/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9860
+  and photo-films\nThomas Heise\, Germany 2019\nDCP Original version with E
+ nglish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scree
+ ning/6181/\nTickets: https://kinotickets.express/arsenal-berlin/booking/98
+ 60
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6181/
 END:VEVENT
@@ -590,7 +563,7 @@ BEGIN:VEVENT
 SUMMARY:Radu Jude in conversation with Durs Grünbein · Kino Arsenal
 DTSTART:20270108T180000Z
 DTEND:20270108T200000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:ba4802ce82d0c1dbed5c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nInfo: http
@@ -602,14 +575,14 @@ BEGIN:VEVENT
 SUMMARY:Revelations of Divine Love · Kino Arsenal
 DTSTART:20270108T190000Z
 DTEND:20270108T210000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:baca0001cfb35525aa6d@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nCaroline Golum\nFollowed by a videoconversation with Caroline Golu
- m\, moderated by Nathalie Seidl\nInfo: https://www.arsenal-berlin.de/en/ci
- nema/film-screening/6185/\nTickets: https://kinotickets.express/arsenal-be
- rlin/booking/9861
+ stival\nFollowed by a videoconversation with Caroline Golum\, Moderated by
+  Nathalie Seidl (in English language)\nInfo: https://www.arsenal-berlin.de
+ /en/cinema/film-screening/6185/\nTickets: https://kinotickets.express/arse
+ nal-berlin/booking/9861
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6185/
 END:VEVENT
@@ -617,13 +590,13 @@ BEGIN:VEVENT
 SUMMARY:Moritz in der Litfaßsäule · Kino Arsenal
 DTSTART:20270109T150000Z
 DTEND:20270109T162500Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:56cfb7d6c14dfc18938f@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nRolf Losansk
- y\, GDR 1983\nGerman version\nInfo: https://www.arsenal-berlin.de/en/cinem
- a/film-screening/6187/\nTickets: https://kinotickets.express/arsenal-berli
- n/booking/9862
+ y\, GDR 1983\nDCP German version\nInfo: https://www.arsenal-berlin.de/en/c
+ inema/film-screening/6187/\nTickets: https://kinotickets.express/arsenal-b
+ erlin/booking/9862
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6187/
 END:VEVENT
@@ -632,13 +605,13 @@ SUMMARY:Tue recht und scheue niemand – Das Leben der Gerda Siepenbrink
  · Kino Arsenal
 DTSTART:20270109T170000Z
 DTEND:20270109T180500Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:611945bb078373587adb@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
-  and photo-films\nJutta Brückner\, FRG 1975\nOriginal version\nInfo: http
- s://www.arsenal-berlin.de/en/cinema/film-screening/6197/\nTickets: https:/
- /kinotickets.express/arsenal-berlin/booking/9863
+  and photo-films\nJutta Brückner\, FRG 1975\nDCP Original version\nInfo: 
+ https://www.arsenal-berlin.de/en/cinema/film-screening/6197/\nTickets: htt
+ ps://kinotickets.express/arsenal-berlin/booking/9863
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6197/
 END:VEVENT
@@ -646,14 +619,14 @@ BEGIN:VEVENT
 SUMMARY:Țara Moartă · Kino Arsenal
 DTSTART:20270109T190000Z
 DTEND:20270109T202300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:fc7fb5f726c14cecac9c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania 2017\nOriginal version with English subtitles\nFollowed by a co
- nversation with Radu Jude\, moderated by Borjana Gaković\nInfo: https://w
- ww.arsenal-berlin.de/en/cinema/film-screening/6191/\nTickets: https://kino
- tickets.express/arsenal-berlin/booking/9864
+ \, Romania 2017\nDCP Original version with English subtitles\nFollowed by 
+ a conversation with Radu Jude\, Moderated by Borjana Gaković\nInfo: https
+ ://www.arsenal-berlin.de/en/cinema/film-screening/6191/\nTickets: https://
+ kinotickets.express/arsenal-berlin/booking/9863
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6191/
 END:VEVENT
@@ -661,13 +634,13 @@ BEGIN:VEVENT
 SUMMARY:Moritz in der Litfaßsäule · Kino Arsenal
 DTSTART:20270110T140000Z
 DTEND:20270110T152500Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:52aa65f8d2cc0d387d6d@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nRolf Losansk
- y\, GDR 1983\nGerman version\nInfo: https://www.arsenal-berlin.de/en/cinem
- a/film-screening/6193/\nTickets: https://kinotickets.express/arsenal-berli
- n/booking/9865
+ y\, GDR 1983\nDCP German version\nInfo: https://www.arsenal-berlin.de/en/c
+ inema/film-screening/6193/\nTickets: https://kinotickets.express/arsenal-b
+ erlin/booking/9864
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6193/
 END:VEVENT
@@ -675,13 +648,13 @@ BEGIN:VEVENT
 SUMMARY:Die Filmprimadonna / Engelein · Kino Arsenal
 DTSTART:20270110T160000Z
 DTEND:20270110T180000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:f2dc838529d329f18d5c@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Eunice Martins on the piano\nSeries: Magical History Tour – 
- freeze frames\, photographs\, and photo-films\nInfo: https://www.arsenal-b
+DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
+  and photo-films\nEunice Martins on the piano\nInfo: https://www.arsenal-b
  erlin.de/en/cinema/film-screening/6189/\nTickets: https://kinotickets.expr
- ess/arsenal-berlin/booking/9866
+ ess/arsenal-berlin/booking/9865
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6189/
 END:VEVENT
@@ -689,14 +662,14 @@ BEGIN:VEVENT
 SUMMARY:Cea mai fericită fată din lume · Kino Arsenal
 DTSTART:20270110T190000Z
 DTEND:20270110T204000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:7f7d335e1807f9b6e172@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania\, Netherlands 2009\nOriginal version with German subtitles\nFol
- lowed by a conversation with Radu Jude\; 35 mm\nInfo: https://www.arsenal-
- berlin.de/en/cinema/film-screening/6195/\nTickets: https://kinotickets.exp
- ress/arsenal-berlin/booking/9867
+ \, Romania\, Netherlands 2009\n35 mm Original version with German subtitle
+ s\nFollowed by a conversation with Radu Jude\nInfo: https://www.arsenal-be
+ rlin.de/en/cinema/film-screening/6195/\nTickets: https://kinotickets.expre
+ ss/arsenal-berlin/booking/9866
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6195/
 END:VEVENT
@@ -704,13 +677,14 @@ BEGIN:VEVENT
 SUMMARY:Secvențe · Kino Arsenal
 DTSTART:20270111T180000Z
 DTEND:20270111T194000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:b0624409d5032cdd204f@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nAlexandru 
- Tatos\, Romania 1982\nOriginal version with English subtitles\nIntroduced 
- by Radu Jude\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening
- /6199/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9868
+ Tatos\, Romania 1982\nDCP Original version with English subtitles\nIntrodu
+ ced by Radu Jude\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scree
+ ning/6199/\nTickets: https://kinotickets.express/arsenal-berlin/booking/98
+ 67
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6199/
 END:VEVENT
@@ -718,13 +692,13 @@ BEGIN:VEVENT
 SUMMARY:Next Life · Kino Arsenal
 DTSTART:20270112T183000Z
 DTEND:20270112T194300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:3fbfa086ec04ec7c99f8@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nTenzin Phuntsog\, USA\, Mexico 2025\nOriginal version with English
-  subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6
- 201/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9869
+ stival\nTenzin Phuntsog\, USA\, Mexico 2025\nDCP Original version with Eng
+ lish subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screeni
+ ng/6201/\nTickets: https://kinotickets.express/arsenal-berlin/booking/9868
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6201/
 END:VEVENT
@@ -732,14 +706,14 @@ BEGIN:VEVENT
 SUMMARY:Suicide Note · Kino Arsenal
 DTSTART:20270113T190000Z
 DTEND:20270113T205000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:96869f2f9d5c728c56c0@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nFred Camper\, USA 1976–1984\nSilent\nFollowed by a videoconversa
- tion with Fred Camper\, moderated by Michael Baute\nInfo: https://www.arse
- nal-berlin.de/en/cinema/film-screening/6203/\nTickets: https://kinotickets
- .express/arsenal-berlin/booking/9870
+ stival\nFred Camper\, USA 1976–1984\n16 mm Silent\nFollowed by a videoco
+ nversation with Fred Camper\, Moderated by Michael Baute (in English langu
+ age)\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6203/\n
+ Tickets: https://kinotickets.express/arsenal-berlin/booking/9869
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6203/
 END:VEVENT
@@ -747,13 +721,13 @@ BEGIN:VEVENT
 SUMMARY:Toată lumea din familia noastră · Kino Arsenal
 DTSTART:20270114T180000Z
 DTEND:20270114T194700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:eab370a74c11ab7b0b38@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania\, Netherlands 2012\nOriginal version with English subtitles\nIn
- fo: https://www.arsenal-berlin.de/en/cinema/film-screening/6205/\nTickets:
-  https://kinotickets.express/arsenal-berlin/booking/9871
+ \, Romania\, Netherlands 2012\nDCP Original version with English subtitles
+ \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6205/\nTick
+ ets: https://kinotickets.express/arsenal-berlin/booking/9870
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6205/
 END:VEVENT
@@ -761,13 +735,13 @@ BEGIN:VEVENT
 SUMMARY:Beschin lug / (nostalgia) · Kino Arsenal
 DTSTART:20270115T160000Z
 DTEND:20270115T180000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:75ecfd7c8eab2f831ba9@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
   and photo-films\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scree
  ning/beschin-lug-nostalgia-6207/\nTickets: https://kinotickets.express/ars
- enal-berlin/booking/9872
+ enal-berlin/booking/9871
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/beschin-lug-nos
  talgia-6207/
@@ -776,13 +750,13 @@ BEGIN:VEVENT
 SUMMARY:Revelations of Divine Love · Kino Arsenal
 DTSTART:20270115T180000Z
 DTEND:20270115T200000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:253f85e7f8e25f867d31@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
  stival\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/relev
  ations-of-divine-love-6209/\nTickets: https://kinotickets.express/arsenal-
- berlin/booking/9873
+ berlin/booking/9872
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/relevations-of-
  divine-love-6209/
@@ -792,13 +766,13 @@ SUMMARY:John Lilly and the Earth Coincidence Control Office · Kino Arsena
  l
 DTSTART:20270115T201500Z
 DTEND:20270115T214400Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:a8d4e98cef59913e0340@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nCourtney Stephens\, Michael Almereyda\, USA 2025\nOriginal version
- \nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6211/\nTick
- ets: https://kinotickets.express/arsenal-berlin/booking/9874
+ stival\nCourtney Stephens\, Michael Almereyda\, USA 2025\nDCP Original ver
+ sion\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6211/\n
+ Tickets: https://kinotickets.express/arsenal-berlin/booking/9873
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6211/
 END:VEVENT
@@ -806,13 +780,13 @@ BEGIN:VEVENT
 SUMMARY:Modern Times · Kino Arsenal
 DTSTART:20270116T130000Z
 DTEND:20270116T142700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:6174125b1c70354addcd@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Flipbook cinema – Program for Children\nCharles Chap
- lin\, USA 1936\nOriginal version with German subtitles\nInfo: https://www.
- arsenal-berlin.de/en/cinema/film-screening/6213/\nTickets: https://kinotic
- kets.express/arsenal-berlin/booking/9875
+ lin\, USA 1936\nDCP Original version with German subtitles\nInfo: https://
+ www.arsenal-berlin.de/en/cinema/film-screening/6213/\nTickets: https://kin
+ otickets.express/arsenal-berlin/booking/9874
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6213/
 END:VEVENT
@@ -820,14 +794,14 @@ BEGIN:VEVENT
 SUMMARY:Les quatre cents coups · Kino Arsenal
 DTSTART:20270116T153000Z
 DTEND:20270116T171100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:3676f0a0b6a10e6a04d6@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
-  and photo-films\nFrançois Truffaut\, France 1959\nOriginal version with 
- German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-scree
- ning/6215/\nTickets: https://kinotickets.express/arsenal-berlin/booking/98
- 76
+  and photo-films\nFrançois Truffaut\, France 1959\n35 mm Original version
+  with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film
+ -screening/6215/\nTickets: https://kinotickets.express/arsenal-berlin/book
+ ing/9875
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6215/
 END:VEVENT
@@ -835,14 +809,14 @@ BEGIN:VEVENT
 SUMMARY:Babardeală cu bucluc sau porno balamuc · Kino Arsenal
 DTSTART:20270116T180000Z
 DTEND:20270116T194600Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:0c281d55636825c77206@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Croatia\, Luxembourg\, Romania\, Czech Republic 2021\nOriginal version 
- with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-
- screening/6217/\nTickets: https://kinotickets.express/arsenal-berlin/booki
- ng/9877
+ \, Croatia\, Luxembourg\, Romania\, Czech Republic 2021\nDCP Original vers
+ ion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/f
+ ilm-screening/6217/\nTickets: https://kinotickets.express/arsenal-berlin/b
+ ooking/9876
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6217/
 END:VEVENT
@@ -850,13 +824,13 @@ BEGIN:VEVENT
 SUMMARY:Sleep #2 · Kino Arsenal
 DTSTART:20270116T201500Z
 DTEND:20270116T211600Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:237c97dee84e52db49f5@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania 2024\nOriginal version\nInfo: https://www.arsenal-berlin.de/en/
- cinema/film-screening/6219/\nTickets: https://kinotickets.express/arsenal-
- berlin/booking/9878
+ \, Romania 2024\nDCP Original version\nInfo: https://www.arsenal-berlin.de
+ /en/cinema/film-screening/6219/\nTickets: https://kinotickets.express/arse
+ nal-berlin/booking/9877
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6219/
 END:VEVENT
@@ -864,13 +838,13 @@ BEGIN:VEVENT
 SUMMARY:Il portiere di notte · Kino Arsenal
 DTSTART:20270117T110000Z
 DTEND:20270117T125900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:ce5eb3baf8d940cab0c8@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: (Anti-)Fascist Afterimages (I)\nLiliana Cavani\, Italy
-  1974\nOriginal version\nEinführung: Francesca Raimondi\nInfo: https://ww
- w.arsenal-berlin.de/en/cinema/film-screening/6221/\nTickets: https://kinot
- ickets.express/arsenal-berlin/booking/9879
+  1974\nDCP Original version\nEinführung: Francesca Raimondi\nInfo: https:
+ //www.arsenal-berlin.de/en/cinema/film-screening/6221/\nTickets: https://k
+ inotickets.express/arsenal-berlin/booking/9878
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6221/
 END:VEVENT
@@ -878,13 +852,13 @@ BEGIN:VEVENT
 SUMMARY:Two films by Agnès Varda · Kino Arsenal
 DTSTART:20270117T150000Z
 DTEND:20270117T170000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:18aefc1f8a5336347eb7@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Magical History Tour – freeze frames\, photographs\,
   and photo-films\nAgnès Varda\nInfo: https://www.arsenal-berlin.de/en/cin
  ema/film-screening/6223/\nTickets: https://kinotickets.express/arsenal-ber
- lin/booking/9880
+ lin/booking/9879
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6223/
 END:VEVENT
@@ -892,13 +866,13 @@ BEGIN:VEVENT
 SUMMARY:Țara Moartă · Kino Arsenal
 DTSTART:20270117T173000Z
 DTEND:20270117T185300Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:61b17f237c075f67f66c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania 2017\nOriginal version with English subtitles\nInfo: https://ww
- w.arsenal-berlin.de/en/cinema/film-screening/6225/\nTickets: https://kinot
- ickets.express/arsenal-berlin/booking/9881
+ \, Romania 2017\nDCP Original version with English subtitles\nInfo: https:
+ //www.arsenal-berlin.de/en/cinema/film-screening/6225/\nTickets: https://k
+ inotickets.express/arsenal-berlin/booking/9880
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6225/
 END:VEVENT
@@ -906,12 +880,13 @@ BEGIN:VEVENT
 SUMMARY:The Tube with a Hat / A Film for Friends · Kino Arsenal
 DTSTART:20270117T193000Z
 DTEND:20270117T213000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:b643b447c05d92f086d0@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nInfo: http
- s://www.arsenal-berlin.de/en/cinema/film-screening/6227/\nTickets: https:/
- /kinotickets.express/arsenal-berlin/booking/9882
+DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nOriginal t
+ itle: Lampa cu căciulă / Film pentru prieteni\nInfo: https://www.arsenal
+ -berlin.de/en/cinema/film-screening/6227/\nTickets: https://kinotickets.ex
+ press/arsenal-berlin/booking/9881
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6227/
 END:VEVENT
@@ -919,14 +894,14 @@ BEGIN:VEVENT
 SUMMARY:Der nackte Mann auf dem Sportplatz · Kino Arsenal
 DTSTART:20270118T180000Z
 DTEND:20270118T194100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:52a73c7c4a4ac195de98@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: The DEFA Foundation presents: Ralf Schenk and Konrad W
- olf\nKonrad Wolf\, GDR 1973\nOriginal version\nReading and conversation: S
- tefanie Eckert (DEFA-Stiftung) with Anke Leweke\nInfo: https://www.arsenal
- -berlin.de/en/cinema/film-screening/6229/\nTickets: https://kinotickets.ex
- press/arsenal-berlin/booking/9883
+ olf\nKonrad Wolf\, GDR 1973\n35 mm Original version\nReading and conversta
+ tion: Stefanie Eckert (DEFA-Stiftung) with Anke Leweke\nInfo: https://www.
+ arsenal-berlin.de/en/cinema/film-screening/6229/\nTickets: https://kinotic
+ kets.express/arsenal-berlin/booking/9882
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6229/
 END:VEVENT
@@ -934,13 +909,13 @@ BEGIN:VEVENT
 SUMMARY:Chronovisor · Kino Arsenal
 DTSTART:20270119T190000Z
 DTEND:20270119T203900Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:393b629130cb5955675f@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nKevin Walker\, Jack Auen\, USA 2026\nOriginal version\nInfo: https
- ://www.arsenal-berlin.de/en/cinema/film-screening/6231/\nTickets: https://
- kinotickets.express/arsenal-berlin/booking/9884
+ stival\nKevin Walker\, Jack Auen\, USA 2026\nDCP Original version\nInfo: h
+ ttps://www.arsenal-berlin.de/en/cinema/film-screening/6231/\nTickets: http
+ s://kinotickets.express/arsenal-berlin/booking/9883
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6231/
 END:VEVENT
@@ -948,14 +923,14 @@ BEGIN:VEVENT
 SUMMARY:Aferim! · Kino Arsenal
 DTSTART:20270120T180000Z
 DTEND:20270120T194800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:d7d64ee70f99d01eb4f5@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jue\,
-  Romania\, Bulgaria\, Czech Republic 2015\nOriginal version with English s
- ubtitles\nEinführung: Bert Rebhandl\nInfo: https://www.arsenal-berlin.de/
- en/cinema/film-screening/6233/\nTickets: https://kinotickets.express/arsen
- al-berlin/booking/9885
+  Romania\, Bulgaria\, Czech Republic 2015\nDCP Original version with Engli
+ sh subtitles\nEinführung: Bert Rebhandl\nInfo: https://www.arsenal-berlin
+ .de/en/cinema/film-screening/6233/\nTickets: https://kinotickets.express/a
+ rsenal-berlin/booking/9884
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6233/
 END:VEVENT
@@ -963,13 +938,13 @@ BEGIN:VEVENT
 SUMMARY:What Can’t Be Mentioned · Kino Arsenal
 DTSTART:20270121T183000Z
 DTEND:20270121T193100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:519178f4fd9b8004156f@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
- stival\nDan Sallitt\, USA 2026\nOriginal version\nInfo: https://www.arsena
- l-berlin.de/en/cinema/film-screening/6235/\nTickets: https://kinotickets.e
- xpress/arsenal-berlin/booking/9886
+ stival\nDan Sallitt\, USA 2026\nDCP Original version\nInfo: https://www.ar
+ senal-berlin.de/en/cinema/film-screening/6235/\nTickets: https://kinoticke
+ ts.express/arsenal-berlin/booking/9885
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6235/
 END:VEVENT
@@ -977,12 +952,12 @@ BEGIN:VEVENT
 SUMMARY:Maddie’s Secret · Kino Arsenal
 DTSTART:20270121T200000Z
 DTEND:20270121T220000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:fa3ba92a9da8d08ced74@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Unknown Pleasures #16 – American Independent Film Fe
  stival\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/6237/
- \nTickets: https://kinotickets.express/arsenal-berlin/booking/9887
+ \nTickets: https://kinotickets.express/arsenal-berlin/booking/9886
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6237/
 END:VEVENT
@@ -990,12 +965,12 @@ BEGIN:VEVENT
 SUMMARY:A Century in Sound · Kino Arsenal
 DTSTART:20270122T170000Z
 DTEND:20270122T190800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:de691cb0853c32e59b2c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: CTM Festival 2027 – „Process...ing“\nNick Dwyer
- \, Japan 2026\nOriginal version with English subtitles\nInfo: https://www.
- arsenal-berlin.de/en/cinema/film-screening/6239/
+ \, Japan 2026\nDCP Original version with English subtitles\nInfo: https://
+ www.arsenal-berlin.de/en/cinema/film-screening/6239/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6239/
 END:VEVENT
@@ -1003,12 +978,12 @@ BEGIN:VEVENT
 SUMMARY:A Century in Sound · Kino Arsenal
 DTSTART:20270122T200000Z
 DTEND:20270122T220800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:6b86e5bbc3e62bcdf02c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: CTM Festival 2027 – „Process...ing“\nNick Dwyer
- \, Japan 2026\nOriginal version with English subtitles\nInfo: https://www.
- arsenal-berlin.de/en/cinema/film-screening/6241/
+ \, Japan 2026\nDCP Original version with English subtitles\nInfo: https://
+ www.arsenal-berlin.de/en/cinema/film-screening/6241/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6241/
 END:VEVENT
@@ -1016,13 +991,13 @@ BEGIN:VEVENT
 SUMMARY:A Century in Sound · Kino Arsenal
 DTSTART:20270123T140000Z
 DTEND:20270123T160800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:634070941cb7922651b0@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: CTM Festival 2027 – „Process...ing“\nNick Dwyer
- \, Japan 2026\nOriginal version with English subtitles\nFollowed by a conv
- ersation with Nick Dwyer and Masaru Hatanaka\nInfo: https://www.arsenal-be
- rlin.de/en/cinema/film-screening/6243/
+ \, Japan 2026\nDCP Original version with English subtitles\nFollowed by a 
+ conversation with Nick Dwyer and Masaru Hatanaka\nInfo: https://www.arsena
+ l-berlin.de/en/cinema/film-screening/6243/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6243/
 END:VEVENT
@@ -1030,12 +1005,12 @@ BEGIN:VEVENT
 SUMMARY:Samsara · Kino Arsenal
 DTSTART:20270124T140000Z
 DTEND:20270124T152000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:5f060305fe0b63bcd9b8@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: CTM Festival 2027 – „Process...ing“\nGarin Nugro
- ho\, Indonesien 2024\nAnschließend Gespräch mit Kasimyn\nInfo: https://w
- ww.arsenal-berlin.de/en/cinema/film-screening/6245/
+ ho\, Indonesia 2024\nDCP\nAnschließend Gespräch mit Kasimyn\nInfo: https
+ ://www.arsenal-berlin.de/en/cinema/film-screening/6245/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6245/
 END:VEVENT
@@ -1043,12 +1018,12 @@ BEGIN:VEVENT
 SUMMARY:A Century in Sound · Kino Arsenal
 DTSTART:20270124T200000Z
 DTEND:20270124T220800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:5a9760a097d8fa8cf7cb@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: CTM Festival 2027 – „Process...ing“\nNick Dwyer
- \, Japan 2026\nOriginal version with English subtitles\nInfo: https://www.
- arsenal-berlin.de/en/cinema/film-screening/6247/
+ \, Japan 2026\nDCP Original version with English subtitles\nInfo: https://
+ www.arsenal-berlin.de/en/cinema/film-screening/6247/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6247/
 END:VEVENT
@@ -1056,28 +1031,29 @@ BEGIN:VEVENT
 SUMMARY:Seven women filmmakers · Kino Arsenal
 DTSTART:20270125T180000Z
 DTEND:20270125T200000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:435f7fef9319b10dca82@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Filmmakers’ Choice: Seven women filmmakers\nPresente
  d by Ute Aurand\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screen
- ing/6249/
+ ing/6249/\nTickets: https://kinotickets.express/arsenal-berlin/booking/988
+ 8
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6249/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:"Îmi este indiferent dacă în istorie vom intra ca barbari" · K
- ino Arsenal
+SUMMARY:Îmi este indiferent dacă în istorie vom intra ca barbari · Kin
+ o Arsenal
 DTSTART:20270126T180000Z
 DTEND:20270126T194000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:8625193ee30594f01c4d@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
- \, Romania\, Bulgaria\, Germany\, France\, Czech Republic 2018\nOriginal v
- ersion with German subtitles\nInfo: https://www.arsenal-berlin.de/en/cinem
- a/film-screening/6251/\nTickets: https://kinotickets.express/arsenal-berli
- n/booking/9889
+ \, Romania\, Bulgaria\, Germany\, France\, Czech Republic 2018\nDCP Origin
+ al version with German subtitles\nInfo: https://www.arsenal-berlin.de/en/c
+ inema/film-screening/6251/\nTickets: https://kinotickets.express/arsenal-b
+ erlin/booking/9889
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6251/
 END:VEVENT
@@ -1085,7 +1061,7 @@ BEGIN:VEVENT
 SUMMARY:Listening to film — music and sound in talkies · Kino Arsenal
 DTSTART:20270127T153000Z
 DTEND:20270127T173000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:2274908b115772628e38@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: FU Seminar: Listening to film — music and sound in t
@@ -1099,7 +1075,7 @@ BEGIN:VEVENT
 SUMMARY:Cea mai fericită fată din lume · Kino Arsenal
 DTSTART:20270127T180000Z
 DTEND:20270127T194000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:f33641ba8e48d444eaab@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nRadu Jude
@@ -1112,10 +1088,10 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Memories from the Eastern Front / Potemkinists / Shot Reverse Shot
   · Kino Arsenal
-DTSTART:20270128T180000Z
-DTEND:20270128T200000Z
-DTSTAMP:20261219T131925Z
-UID:2ca7f24b785b6afdf8cb@kinokalender
+DTSTART:20270128T200000Z
+DTEND:20270128T220000Z
+DTSTAMP:20261220T052206Z
+UID:b625ba25ec86bbc32a03@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nInfo: http
  s://www.arsenal-berlin.de/en/cinema/film-screening/memories-from-the-easte
@@ -1127,28 +1103,41 @@ URL:https://www.arsenal-berlin.de/en/cinema/film-screening/memories-from-t
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Plastic Semiotic / Eight Postcards From Utopia · Kino Arsenal
-DTSTART:20270128T200000Z
-DTEND:20270128T220000Z
-DTSTAMP:20261219T131925Z
-UID:2230d5ca3f1061871a65@kinokalender
+DTSTART:20270129T153000Z
+DTEND:20270129T173000Z
+DTSTAMP:20261220T052206Z
+UID:434bdfd8fb36fb846804@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: Difficult Creatures – Radu Jude's cinema\nInfo: http
- s://www.arsenal-berlin.de/en/cinema/film-screening/plastic-semiotic-eight-
- postcards-from-utopia-6259/\nTickets: https://kinotickets.express/arsenal-
- berlin/booking/9893
+DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nInfo
+ : https://www.arsenal-berlin.de/en/cinema/film-screening/plastic-semiotic-
+ eight-postcards-from-utopia-6259/\nTickets: https://kinotickets.express/ar
+ senal-berlin/booking/9893
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/plastic-semioti
  c-eight-postcards-from-utopia-6259/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Vast Automaton: Talk and Book Launch · Kino Arsenal
-DTSTART:20270129T153000Z
-DTEND:20270129T173000Z
-DTSTAMP:20261219T131925Z
-UID:7514b4b755d136d6e402@kinokalender
+SUMMARY:The End of the Internet · Kino Arsenal
+DTSTART:20270129T190000Z
+DTEND:20270129T202800Z
+DTSTAMP:20261220T052206Z
+UID:56ced8c13d5b36dc05ea@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nBook
-  presentation with Bani Brusadin\, Giulia Colletti (in English language)\n
+DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nDyla
+ n Reibling\, Germany\, Canada\, Spain 2025\nDCP Original version\nInfo: ht
+ tps://www.arsenal-berlin.de/en/cinema/film-screening/6261/
+LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
+URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6261/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Vast Automaton: Talk and Book Launch · Kino Arsenal
+DTSTART:20270129T190000Z
+DTEND:20270129T210000Z
+DTSTAMP:20261220T052206Z
+UID:2f28d3ae371083495ed5@kinokalender
+CATEGORIES:Kino Arsenal
+DESCRIPTION:Book presentation with Bani Brusadin\, Giulia Colletti (in Eng
+ lish language)\nSeries: transmediale RFC 40 – 40 years of transmediale\n
  Info: https://www.arsenal-berlin.de/en/cinema/film-screening/the-lighting-
  6269/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
@@ -1156,28 +1145,15 @@ URL:https://www.arsenal-berlin.de/en/cinema/film-screening/the-lighting-62
  69/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The End of the Internet · Kino Arsenal
-DTSTART:20270129T190000Z
-DTEND:20270129T202800Z
-DTSTAMP:20261219T131925Z
-UID:56ced8c13d5b36dc05ea@kinokalender
-CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nDyla
- n Reibling\, Germany\, Canada\, Spain 2025\nOriginal version\nInfo: https:
- //www.arsenal-berlin.de/en/cinema/film-screening/6261/
-LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
-URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6261/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Decoder · Kino Arsenal
 DTSTART:20270130T150000Z
 DTEND:20270130T162700Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:f412b56f03598715745c@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nMusc
- ha\, FRG 1984\nOriginal version with English subtitles\nInfo: https://www.
- arsenal-berlin.de/en/cinema/film-screening/6263/
+ ha\, FRG 1984\nDCP Original version with English subtitles\nInfo: https://
+ www.arsenal-berlin.de/en/cinema/film-screening/6263/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6263/
 END:VEVENT
@@ -1185,7 +1161,7 @@ BEGIN:VEVENT
 SUMMARY:Das Netz · Kino Arsenal
 DTSTART:20270130T193000Z
 DTEND:20270130T213100Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:4c31b63c18881de983b2@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nLutz
@@ -1198,12 +1174,12 @@ BEGIN:VEVENT
 SUMMARY:Marie-Luise Angerer Lecture · Kino Arsenal
 DTSTART:20270131T130000Z
 DTEND:20270131T150000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:0ecdbbcd803059aeda23@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nWith
-  Eli Cortiñas\, Alejandra Cárdenas\, moderated by Ute Holl (in English l
- anguage)\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/mar
+DESCRIPTION:With Eli Cortiñas\, Alejandra Cárdenas\, moderated by Ute Ho
+ ll (in English language)\nSeries: transmediale RFC 40 – 40 years of tran
+ smediale\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/mar
  ie-luise-angerer-lecture-6273/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/marie-luise-ang
@@ -1213,12 +1189,12 @@ BEGIN:VEVENT
 SUMMARY:Threshold Politics · Kino Arsenal
 DTSTART:20270131T160000Z
 DTEND:20270131T180000Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:999753f5a0c0475a6129@kinokalender
 CATEGORIES:Kino Arsenal
-DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nPane
- l discussion with Sarah Ciston\, Sabine Wirth\, Silvio Lorusso\, moderated
-  by Maisa Imamović (in English language)\nInfo: https://www.arsenal-berli
+DESCRIPTION:Panel discussion with Sarah Ciston\, Sabine Wirth\, Silvio Lor
+ usso\, moderated by Maisa Imamović (in English language)\nSeries: transme
+ diale RFC 40 – 40 years of transmediale\nInfo: https://www.arsenal-berli
  n.de/en/cinema/film-screening/threshold-politics-6275/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/threshold-polit
@@ -1228,13 +1204,13 @@ BEGIN:VEVENT
 SUMMARY:Afterlives · Kino Arsenal
 DTSTART:20270131T190000Z
 DTEND:20270131T202800Z
-DTSTAMP:20261219T131925Z
+DTSTAMP:20261220T052206Z
 UID:7e0818b3233180649267@kinokalender
 CATEGORIES:Kino Arsenal
 DESCRIPTION:Series: transmediale RFC 40 – 40 years of transmediale\nKevi
- n B. Lee\, Germany\, France\, Belgium 2025\nOriginal version with German s
- ubtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening/626
- 7/
+ n B. Lee\, Germany\, France\, Belgium 2025\nDCP Original version with Germ
+ an subtitles\nInfo: https://www.arsenal-berlin.de/en/cinema/film-screening
+ /6267/
 LOCATION:Kino Arsenal\, Plantagenstr. 30\, 13347 Berlin
 URL:https://www.arsenal-berlin.de/en/cinema/film-screening/6267/
 END:VEVENT

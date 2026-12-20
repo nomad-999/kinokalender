@@ -21,11 +21,11 @@ Difficult Creatures –  Radu Jude's cinema
 
 Unknown Pleasures #16 –  American Independent Film Festival
 
+Magical History Tour –  freeze frames, photographs, and photo-films
+
 Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
 Flipbook cinema – Program for Children
-
-Magical History Tour –  freeze frames, photographs, and photo-films
 
 transmediale RFC 40 – 40 years of transmediale
 
@@ -72,48 +72,8 @@ Next month
 
 Reset filters
 
-## Found 80 results
+## Found 77 results
 
-* Sat 19.12. 15:30
-+ Sun 27.12. 15:00
-
-[Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
-
-### [Drei Haselnüsse für Aschenbrödel](https://www.arsenal-berlin.de/en/cinema/film-screening/drei-haselnuesse-fuer-aschenbroedel-6106/)
-
-Václav Vorlíček ČSSR, GDR 1973
-
-35 mm German version 75 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9827)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/drei-haselnuesse-fuer-aschenbroedel-6106/calendar.ics)
-* Sat 19.12. 17:30
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [Les parapluies de Cherbourg](https://www.arsenal-berlin.de/en/cinema/film-screening/les-parapluies-de-cherbourg-6108/)
-
-Jacques Demy France, FRG 1964
-
-35 mm Original version with German subtitles 92 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9828)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/les-parapluies-de-cherbourg-6108/calendar.ics)
-* Sat 19.12. 20:00
-
-[A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
-
-### [Aquarius](https://www.arsenal-berlin.de/en/cinema/film-screening/aquarius-6110/)
-
-Kleber Mendonça Filho Brazil, France 2016
-
-DCP Original version with English subtitles 146 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9829)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/aquarius-6110/calendar.ics)
 * Sun 20.12. 14:30
 + Sat 26.12. 15:00
 
@@ -197,6 +157,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9835)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-shop-around-the-corner-6122/calendar.ics)
 * Fri 25.12. 17:00
++ Wed 23.12. 19:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -210,6 +171,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9836)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-shop-around-the-corner-6124/calendar.ics)
 * Fri 25.12. 19:30
++ Sat 26.12. 17:00
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -223,6 +185,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9837)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/on-connait-la-chanson-6126/calendar.ics)
 * Sat 26.12. 15:00
++ Sun 20.12. 14:30
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
 
