@@ -35,15 +35,9 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 ### Spielfilm
 
-[Valeska Grisebach:
-
-#### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
+[#### La bola negra (OmU/OmeU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
-
-[#### Morgen vor langer Zeit](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
-
-[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [#### Grandfilm RE:VISITED
 
@@ -64,6 +58,10 @@ Mathieu Kassovitz:
 Wim Wenders:
 
 #### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
+
+[Valeska Grisebach:
+
+#### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
 
 [Filmklassiker im Lichtblick-Kino
 
@@ -135,64 +133,23 @@ Das achtung berlin filmfestival präsentiert:
 
 ### Kinderfilm
 
+[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
+
 [Animationsfilm für die ganze Familie
 
 #### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
-
-[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
 ### Animationsfilm
 
+[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
+
 [Animationsfilm für die ganze Familie
 
 #### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
-
-[#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
 ---
 
 heute:
-
-#### So 20.12.
-
-[12:30
-
-Animationsfilm für die ganze Familie
-
-Edmund und Luzie – Winterabenteuer
-
-Tickets](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
-[13:30
-
-Animationsfilm für die ganze Familie
-
-Papayas große Reise
-
-Tickets](https://lichtblick-kino.org/papayas-grosse-reise/)
-[15:00
-
-Valeska Grisebach:
-
-Das geträumte Abenteuer (OmU)
-
-Tickets](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
-[18:00
-
-Vaterland (OmeU)
-
-Tickets](https://lichtblick-kino.org/vaterland/)
-[19:30
-
-Morgen vor langer Zeit
-
-Tickets](https://lichtblick-kino.org/morgen-vor-langer-zeit/)
-[21:15
-
-La bola negra (OmeU)
-
-Tickets](https://lichtblick-kino.org/la-bola-negra/)
-
----
 
 #### Mo 21.12.
 

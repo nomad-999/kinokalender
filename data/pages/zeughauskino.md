@@ -18,8 +18,6 @@ Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
 FilmDokument
 
-Heim Weh
-
 Ich gehöre niemand
 
 Im Verborgenen
@@ -81,29 +79,8 @@ Heute
 
 Filter zurücksetzen
 
-88 Ergebnisse
+86 Ergebnisse
 
-* Sonntag
-
-20.
-
-Dezember
-
-15.30 Uhr
-
-Berlin.Dokument
-
-## [„Zärtlich kreist die Faust“. Filmtagebuch mit Lutz Rathenow, Schriftsteller, Ostberlin](https://www.dhm.de/zeughauskino/vorfuehrung/zaertlich-kreist-die-faust-filmtagebuch-mit-lutz-rathenow-schriftsteller-ostberlin-14769/)
-
-+ **Land und Jahr:** D 1990
-+ **Format:** Digital HD„Zärtlich kreist die Faust". Filmtagebuch mit Lutz Rathenow, Schriftsteller, Ostberlin
-* 18.00 Uhr
-
-Heim Weh
-
-## [Sukkubus](https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14907/)
-
-Mit Vorprogramm (Trailershow)
 * Freitag
 
 08.
@@ -207,13 +184,7 @@ Ich gehöre niemand
 ## [Momentos](https://www.dhm.de/zeughauskino/vorfuehrung/momentos-14954/)
 
 Mit Vorprogramm
-* Samstag
-
-16.
-
-Januar
-
-20.00 Uhr
+* 20.00 Uhr
 
 Im Verborgenen
 
@@ -233,7 +204,13 @@ Berlin.Dokument
 ## [Der Platz](https://www.dhm.de/zeughauskino/vorfuehrung/der-platz-15022/)
 
 Mit Vorprogramm
-* 18.00 Uhr
+* Sonntag
+
+17.
+
+Januar
+
+18.00 Uhr
 
 Ich gehöre niemand
 
@@ -469,7 +446,13 @@ Wiederentdeckt
 
 + **Land und Jahr:** D 1919
 + **Format:** DCP
-* 20.00 Uhr
+* Freitag
+
+05.
+
+Februar
+
+20.00 Uhr
 
 Im Verborgenen
 
@@ -727,7 +710,13 @@ Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
 + **Land und Jahr:** BRD 1989
 + **Format:** DCP
-* 20.00 Uhr
+* Samstag
+
+27.
+
+Februar
+
+20.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -823,13 +812,7 @@ moving history
 
 + **Land und Jahr:** IT/PL/D/FR 2026
 + **Format:** DCP
-* Samstag
-
-06.
-
-März
-
-20.00 Uhr
+* 20.00 Uhr
 
 Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 
@@ -853,7 +836,13 @@ Dokumentarische Positionen: Gabriele Voss und Christoph Hübner
 + **Format:** Digital SDDokumentarisch Arbeiten: Herz Frank – Am Anfang war das Chaos
 /
 Dokumentarisch Arbeiten: Johan van der Keuken – Wirklichkeit für einen Augenblick
-* 18.00 Uhr
+* Sonntag
+
+07.
+
+März
+
+18.00 Uhr
 
 moving history
 
@@ -1076,13 +1065,7 @@ moving history
 
 + **Land und Jahr:** IT/PL/D/FR 2026
 + **Format:** DCP
-* Freitag
-
-26.
-
-März
-
-20.00 Uhr
+* 20.00 Uhr
 
 moving history
 
@@ -1104,7 +1087,13 @@ moving history
 
 + **Land und Jahr:** 2025 D
 + **Format:** DCP
-* 20.00 Uhr
+* Samstag
+
+27.
+
+März
+
+20.00 Uhr
 
 moving history
 

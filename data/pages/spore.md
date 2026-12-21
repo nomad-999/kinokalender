@@ -128,38 +128,6 @@ Sun
 
 31
 
-## Sunday, 20. December 2026
-
-[Fractured Lifeworlds
-
-Ovaherero and Nama Claims for Intergenerational Justice
-
-Sun 20.12.26 12:00-19:00
-
-For free
-All ages welcome
-in German,in English
-public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
-
-Shaping Spaces for Gathering and Learning
-
-Sun 20.12.26 12:00-19:00
-
-For free
-All ages welcome
-in German,multilingual
-public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
-
-Songs of Refusal, Thread Returnings |
-نسيج ألحان العصيان والعودة
-
-Sun 20.12.26 12:00-19:00
-
-For free
-All ages welcome
-in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
-
 ## Tuesday, 22. December 2026
 
 [BEWEGUNGSBAUSTELLE
@@ -739,6 +707,47 @@ Songs of Refusal, Thread Returnings |
 نسيج ألحان العصيان والعودة
 
 Tue 19.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Wednesday, 20. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Wed 20.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Wed 20.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Wed 20.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Wed 20.01.27 15:00-19:00
 
 For free
 All ages welcome

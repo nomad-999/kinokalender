@@ -305,17 +305,17 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many-2)
 
-[## Clone of Serious Series #14
-
-20:00 Uhr | exploratorium berlin
-
-Tag 3](https://www.field-notes.berlin/kalender/clone-serious-series-14)
-
 [## Klavierabend mit Mitsuko Uchida
 
 20:00 Uhr | Philharmonie, Kammermusiksaal
 
 Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/klavierabend-mit-mitsuko-uchida)
+
+[## Clone of Serious Series #14
+
+20:00 Uhr | exploratorium berlin
+
+Tag 3](https://www.field-notes.berlin/kalender/clone-serious-series-14)
 
 [## Sunswept Sunday "Crystal Ballroom Stories"
 
@@ -485,9 +485,11 @@ Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jahre](https://www.fi
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-38)
 
-[## reading music - repeat!
+[## 30 Jahre domizil records
 
-19:00 Uhr | FAHRBEREITSCHAFT – teilelager](https://www.field-notes.berlin/kalender/reading-music-repeat)
+19:00 Uhr | Kuppelhalle silent green
+
+An evening with friends](https://www.field-notes.berlin/kalender/30-jahre-domizil-records)
 
 [## Love & Diversity
 
@@ -495,11 +497,9 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Musiktheater-Performance für kleines Ensemble von Manos Tsangaris](https://www.field-notes.berlin/kalender/love-diversity-0)
 
-[## 30 Jahre domizil records
+[## reading music - repeat!
 
-19:00 Uhr | Kuppelhalle silent green
-
-An evening with friends](https://www.field-notes.berlin/kalender/30-jahre-domizil-records)
+19:00 Uhr | FAHRBEREITSCHAFT – teilelager](https://www.field-notes.berlin/kalender/reading-music-repeat)
 
 [## EMPTY
 
@@ -599,15 +599,15 @@ Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.be
 
 20:00 Uhr | Philharmonie, Kammermusiksaal](https://www.field-notes.berlin/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker)
 
-[## Schlippenbach/Walsdorff Quartett
-
-20:30 Uhr | PANDA Platforma](https://www.field-notes.berlin/kalender/schlippenbachwalsdorff-quartett-1)
-
 [## Experimentik #99
 
 20:30 Uhr | TIK-Theater im Kino (Nord)
 
 Judith Hamann / Fyodor Stepanov](https://www.field-notes.berlin/kalender/experimentik-99)
+
+[## Schlippenbach/Walsdorff Quartett
+
+20:30 Uhr | PANDA Platforma](https://www.field-notes.berlin/kalender/schlippenbachwalsdorff-quartett-1)
 
 Donnerstag, 17.12.26
 
@@ -616,6 +616,12 @@ Donnerstag, 17.12.26
 17:00 Uhr | Galerie im Saalbau
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-43)
+
+[## Ohrknacker: Betsy Jolas / Trio Catch
+
+20:00 Uhr | Institut francais Berlin, Maison de France
+
+bastille musique präsentiert](https://www.field-notes.berlin/kalender/ohrknacker-betsy-jolas-trio-catch)
 
 Freitag, 18.12.26
 
@@ -655,7 +661,7 @@ Sonntag, 20.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-46)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-46)
 
 Montag, 21.12.26
 
@@ -663,7 +669,7 @@ Montag, 21.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-47)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-47)
 
 Dienstag, 22.12.26
 
@@ -671,7 +677,7 @@ Dienstag, 22.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-48)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-48)
 
 Mittwoch, 23.12.26
 
@@ -679,7 +685,7 @@ Mittwoch, 23.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-49)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-49)
 
 Donnerstag, 24.12.26
 
@@ -687,7 +693,7 @@ Donnerstag, 24.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-50)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-50)
 
 Freitag, 25.12.26
 

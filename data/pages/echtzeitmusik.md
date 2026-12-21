@@ -7,31 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 20. | 12. | 26 | | | Boxhagener Straße 99, 10245 Berlin | | |
-| | | | | | --- | --- | | Sunday | 12.00 | | | | | | |
-| Kapelle99 | | | | | | Tobias Euler – live performance with robotic instruments In the walk-through sound installation SONIC SHIFT, sensors detect the presence of visitors, and an algorithm changes how the automated instruments play. During Saturday’s live performance, Tobias Euler presents new compositions written for these instruments. Exhibition Saturday and Sunday, 19–20 December 2026, 12:00 – 20:00 Live performance Saturday, 19 December 2026, 20:00 More information https://studioeuler.com/sonicshift | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 20. | 12. | 26 | | | Weichselstraße 49 12045 Berlin Neukölln | | |
-| | | | | | --- | --- | | Sunday | 14.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=21) [*web\_asset*](http://www.ohrenhoch.org/) [*place*](http://maps.google.com/maps?f=q&hl=de&geocode=&q=weichselstr.+49,+Berlin&sll=37.0625,-95.677068&sspn=38.41771,75.322266&ie=UTF8&z=16&iwloc=addr) |
-| [ohrenhoch](https://www.echtzeitmusik.de/index.php?page=venue&id=21) | | | | | | SOUNDGALLERY - ohrenhoch-Sonntage - ohrenhoch-Kids durchgehend 14:00 - 21:00 Uhr "Superfrösche und Kröten Music" (Superfrogs and Toad Music) von den ohrenhoch-Kids 2012 in Kooperation mit dem Museum für Naturkunde Berlin "Regenwurmstadt & Maulwurfgarten" (Rainworm City & Mole Garden) von den ohrenhoch-Kids 2009 http://www.ohrenhoch.org/de/ohrenhochkids.html | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 20. | 12. | 26 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
-| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
-| Industriesalon Schöneweide | | | | | | Phosphors Ensemble - „Alles Unsinn!" Angela Postweiler - sopran Uli Pleßmann - Spreaker, bassbariton Frank Gratkowski - klarinette, bassklarinette Ulrike Brand - cello Meinrad Kneer - bass, composition Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 20. | 12. | 26 | | | Lübecker Straße 43, 10559 Berlin Moabit | | |
-| | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
-| Kukumu | | | | | | Timothy Remfrey Trio Florian Müller Guitar Justin Remfrey Bass Timothy Remfrey Drums | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 20. | 12. | 26 | | | near Janowitzbrücke, Berlin Mitte | | |
-| | | | | | --- | --- | | Sunday | 15.15 | | | | | | |
-| 90 Mil | | | | | | Berlintune + Stray Signals present l o n g w a v e #2 a long form ambient event for the winter solstice breath into the shortest day ~ tune into winter waves featuring Durand + Kerr Werner Durand - invented wind instruments, delays Dylan Kerr - voice, resonating objects, delays μ ensemble Alfred Brooks – sine waves, radio Aisling Marnane – viola Germán Gabriel García – trumpet, flugelhorn Joseph Summers – bagpipes, hurdy gurdy, string instruments, whistles Organza Ray Hilary Jeffery - trombone, electronics Eleni Poulou - synth, voice Blues for Zam Alfred Brooks - sine waves, tape machine Robin Hayward - microtonal tuba Hilary Jeffery - trombone Paul Schwingenschlögl - flugel horn https://longwave.live https://berlintune.com https://auxxx.blogspot.com | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 21. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Monday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
 | [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | R25 Xmas Special with Kazuhisa Uchihashi - guitar, daxophone Max Arsava - piano, keyboards Dan Peter Sundland - bass, vocals Fabian Jung - drums, toys Glühwein & Plätzchen provided doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
