@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[eitztechmusik](https://www.echtzeitmusik.de/index.php)
+[e t musikze ht](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -127,6 +127,11 @@
 | Kunstfabrik Schlot | | | | | | Inside… Rieko Okuda // One artist - two projects Rieko Okuda Solo Rieko Okuda – piano, electronics Banquet of Consequences Pierre Borel – alto saxophone Tobias Delius – tenor saxophone Anil Eraslan – cello Rieko Okuda – piano Antonio Borghini – bass Steve Heather – drums Eintritt: 15 € / 10 € Gefördert von: Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 13. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | DIE ENTTÄUSCHUNG Rudi Mahall - clarinet, bass clarinet Axel Dörner - trumpet Jan Roder - bass Kasper Tom - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 14. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
@@ -162,6 +167,11 @@
 | [Experimentik](https://www.echtzeitmusik.de/index.php?page=venue&id=58) | | | | | | Experimentik #100 !! 2 x duo: Seiji Morimoto - electronics Eric Wong - electronics Magda Mayas - clavinet Sarmen Almond - voice & electronics doors: 20:00 | concert: 20:30 \*no entry during sets admission: suggested donation 10-15 € at the door | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 20. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | KARMELGEBACH Roberta Andersen - guitar Niko Meinhold - piano Tobias Schirmer - saxophone Kay Lübke - drums doors: 20:00 concert: 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 23. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Camatta/ Van Huffel & Mixed Martial Arts Set 1: Camatta/ Van Huffel Peter Van Huffel - saxophone Simon Camatta - drums Set 2: Mixed Martial Arts Lina Allemano - trumpet Matthias Müller - trombone Ulf Mengersen - double bass | | |
@@ -170,6 +180,11 @@
 | | 24. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Basement Berlin Silke Eberhard - alto saxophone, bass clarinet Gebhard Ullmann - tenor saxophone Jerome Bugnon - trombone Igor Spalatti - bass Mia Ohlmeier - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 27. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | TROUBLE IN THE EAST FESTIVAL day#1 (of 3) 1) SCHNELL Pierre Borel – alto saxophone Antonio Borghini – double bass Christian Lillinger – drums 2) HYONJOENG PARK & JOEL GRIP Hyonjoeng Park – gayageum Joel Grip – double bass 3) DECOLLAGE 3 Ignaz Schick – saxophone Georg Janker – bass Sunk Pöschl – drums, percussion doors: 20:00 concert: 20:30 tickets & more infos: https://panda-platforma.berlin/ https://www.troubleintheeast-records.com/trouble-in-the-east-festival-2027/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 29. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |
@@ -182,9 +197,19 @@
 | Alter Schwede | | | | | | DROP Ralf Pel – guitar, electronics Marcel Wältermann – drums Jana Weiz – sax https://www.drop-berlin.de/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 29. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Friday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | TROUBLE IN THE EAST FESTIVAL day#2 (of 3) 1) THE RATAMACUES Els Vandeweyer – vibraphone, percussion Steve Heather – drums, percussion Christian Marien – drums, percussion 2) KOKO Taiko Saito – vibraphone, marimba Niko Meinhold – piano 3) ECHOES OF EVOLUTION Antje Messerschmidt – violin Gerhard Gschlößl – trombone Alberto Cavenati – guitar Steve Heather – drums doors: 20:00 concert: 20:30 tickets & more infos: https://panda-platforma.berlin/ https://www.troubleintheeast-records.com/trouble-in-the-east-festival-2027/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 30. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Hamburger Bahnhof | | | | | | Alva Noto / Christian Fennesz CONTINUUM - In the Spirit of Ryuichi Sakamoto Beide Künstler verband eine enge und langjährige kreative Beziehung mit Sakamoto. Alva Noto, das Pseudonym des in Berlin lebenden Musikers und Künstlers Carsten Nicolai, arbeitete über viele Jahre mit ihm zusammen und veröffentlichte mit ihm insgesamt acht Alben, darunter die wegweisenden Werke Vrioon, Insen und Revep. Der in Wien lebende Komponist und Musiker Christian Fennesz, einer der Pioniere der Glitch-Musik, entwickelte mit Sakamoto einen ebenso eigenständigen künstlerischen Dialog. Gemeinsam veröffentlichten sie drei Alben und gingen mehrfach auf Tournee. Mit CONTINUUM finden die beiden Musiker erneut zusammen, um den kollaborativen Geist weiterzuführen, der ihre Zusammenarbeit mit Sakamoto geprägt hat. Dabei geht es nicht allein darum, die Vergangenheit zu reflektieren, sondern vielmehr darum, sein künstlerisches Vermächtnis als offenes Feld neuer Möglichkeiten zu begreifen – als lebendige Inspirationsquelle für neue Formen des musikalischen Ausdrucks. Die Performance entfaltet sich als eine ununterbrochene klangliche Reise, auf der elektronische Texturen, subtile Transformationen und immersive Klanglandschaften organisch ineinander übergehen. Klang, Video, Licht und Bühnendesign verbinden sich zu einem multisensorischen Erlebnis, in dem die visuellen und akustischen Dimensionen untrennbar miteinander verwoben sind. Tickets: 35 € / ermäßigt 25 € https://www.reservix.de/p/reservix/group/558097 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 30. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | TROUBLE IN THE EAST FESTIVAL day#3 (of 3) 1) MIETHE / NEUSER Manuel Miethe – saxophones Nikolaus Neuser – electronics 2) MAIKE HILBIG SOLO Maike Hilbig – double bass 3) FINK FLOYD Johannes Fink – cello & effects Rieko Okuda – piano Antti Virtaranta – bass Greg Smith – drums doors: 20:00 concert: 20:30 tickets & more infos: https://panda-platforma.berlin/ https://www.troubleintheeast-records.com/trouble-in-the-east-festival-2027/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 31. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
@@ -202,9 +227,19 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" GÂT Isabelle Duthoit (FR): voice, clarinet Claudia Ulla Binder (CH): piano Alexander Frangenheim (DE): double bass Joe Hertenstein (DE): drums, percussion Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/gat/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 03. | 02. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | SCHLAPITZKI Felix Wahnschaffe - alto saxophone Marc Schmolling - piano Matthias Pichler - bass Moritz Baumgärtner - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 07. | 02. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | ANDREAS WILLERS – EXTENSIONS Andreas Willers – guitar Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 10. | 02. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | DER DRITTE STAND Matthias Müller - trombone Matthias Bauer - bass Rudi Fischerlehner - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 11. | 02. | 27 | | | Gierkeplatz 4, 10585 Berlin Charlottenburg (U7 Richard-Wagner-Platz) | | |
@@ -222,6 +257,11 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Lesekreis Improvisation Spezial Teilnehmende des Lesekreis Improvisation gestalten einen gemeinsamen Tag mit eigenen Themen, Improvisationen und Diskussionen. Offen für Interessierte. Leitung: Mathias Maschat 14:00–21:00 Anmeldung bis 11.02. https://exploratorium-berlin.de/events/denkraum/lesekreis-improvisation-spezial\_26-2/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 17. | 02. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | LIP AND OUT Jordina Milla - piano John Edwards - bass Zlatko Kaučič - drums, percussion Harri Sjöström - soprano & sopranino saxophone doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 01. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Opening night of 2027 with Berlin Improvisers Orchestra (sound installation) Henrik Walsdorff (saxophone) Anna Kaluza (saxophone) Manuel Miethe (saxophone) Robert Würz (saxophone) Nikolaus Neuser (trumpet) Gerhard Gschlößl (trombone) Abigail Sanders (french horn) Marja von Kriegstein (electronics, objects) Amy Green (vocals) Tomas Becket (piano) Tommaso Vespo (piano) Roman Stolyar (piano, flute) Guilherme Rodrigues (cello) Vincent Laju (cello) Nick Parry (cello) Dietrich Petzold (viola) Gerhard Uebele (violin) Klaus Kürvers (double bass) Horst Nonnenmacher (double bass) Jan Roder (double bass) Ulf Mengersen (double bass) Willi Kellers (drums) Marcello Busato (drums) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1380328374172782 | | |
@@ -232,14 +272,29 @@
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 306 (sound installation) -Set 1- Heather Green Trio -Set 2- Teppei Higuchi (voice, awkwardness) Eric Guo (keyboard) Han Yu (dance) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1754132809218055 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 03. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | DAS GELBE GIFT Reiner Hess - alto saxophone Gerhard Gschlößl - trombone PROPELLER Reiner Hess - alto saxophone Ulrike Gabriel - piano Dima Svist - sound artist doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 10. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 307 (sound installation) -Set 1- Svetlana Marinchenko (piano) Francesca Remigi (drums) Natasha Zaychenko (bass) -Set 2- Annukka Hirvonen (dance) Roberta Ricci (dance) Wieland Möller (drums) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1851408739386817 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 10. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | THE MAKERS Simon Rose - baritone saxophone Matthias Bauer - bass Sofia Borges - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 17. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 308 (sound installation) -Set 1- Vincent Laju (cello) Constance Morvan (clarinet) Tomás Becket (piano) -Set 2- Hanna Kallestad (hardanger fiddle) Eline Rafteseth (double bass) Guro Kverndokk (vocals) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1594336415252221 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 17. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | EKO Daniel Erdmann - tenor saxophone Kalle Kalima - guitar Mia Ohlmeier - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 19. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
@@ -257,9 +312,19 @@
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 309 (sound installation) -Set 1- Pry Ply Vly Les Vynogradov (bass) Nastia Marykutsa (drums) Maximus Crime (keys/zither) -Set 2- Valerie Renay (voice, guitar) Lihla (voice, cello) Koka (keyboard, voice) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1482517117071894 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 24. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | LINA ALLEMANO FOUR Lina Allemano - trumpet Brodie West - alto saxophone Andrew Downing - bass Nick Fraser - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 31. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 310 (sound installation) -Set 1- Masha Shalagina (performance) Leon Locher (performance) Anton Gerzina (performance) -Set 2- Mikko Sarvanne (modular sampler, voice) Elisa Sakko (water, pedals, clarinet) Lisa Holmén (contact microphones, field recordings) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1046590588395919 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 31. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | SIMPLE SHOES Viktoria Søndergaard - vibraphone Elvira Skovsang - vocals Rosa Bundsgaard - flute ISABEL ANDERS - SOLO Isabel Anders - piano doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 07. | 04. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
