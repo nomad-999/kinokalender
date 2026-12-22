@@ -41,8 +41,6 @@ FU Seminar: Listening to film — music and sound in talkies
 
 Filmmakers’ Choice:  Seven women filmmakers
 
-Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble
-
 The DEFA Foundation presents: Ralf Schenk and Konrad Wolf
 
 Date
@@ -72,21 +70,8 @@ Next month
 
 Reset filters
 
-## Found 74 results
+## Found 73 results
 
-* Mon 21.12. 20:00
-
-[Safi Faye: Working Together – Zusammen Arbeiten – Travailler Ensemble](https://www.arsenal-berlin.de/en/cinema/film-series/safi-faye-working-together-zusammen-arbeiten-travailler-ensemble/)
-
-### [Kaddu Beykat](https://www.arsenal-berlin.de/en/cinema/film-screening/kaddu-beykat-6118/)
-
-Safi Faye Senegal 1975
-
-DCP Original version with English subtitles 100 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9833)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/kaddu-beykat-6118/calendar.ics)
 * Tue 22.12. 20:00
 
 [70 mm: GREMLINS](https://www.arsenal-berlin.de/en/cinema/film-series/70-mm-gremlins/)

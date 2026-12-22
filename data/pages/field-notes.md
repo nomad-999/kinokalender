@@ -255,12 +255,6 @@ Musiktheaterperformance](https://www.field-notes.berlin/kalender/future-now-3)
 
 DONG ZHOU x FRANK - UWE MOELLHUSEN x MIZUKI ISHIKAWA - MAXIMILIAN GLASS](https://www.field-notes.berlin/kalender/concert-no-4)
 
-[## Music of Changes
-
-20:00 Uhr | Tischlerei der Deutschen Oper Berlin
-
-Musiktheater nach Kompositionen von John Cage](https://www.field-notes.berlin/kalender/music-changes)
-
 [## Little Sae Transforms
 
 20:00 Uhr | Acker Stadt Palast
@@ -311,17 +305,17 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many-2)
 
-[## Clone of Serious Series #14
-
-20:00 Uhr | exploratorium berlin
-
-Tag 3](https://www.field-notes.berlin/kalender/clone-serious-series-14)
-
 [## Klavierabend mit Mitsuko Uchida
 
 20:00 Uhr | Philharmonie, Kammermusiksaal
 
 Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/klavierabend-mit-mitsuko-uchida)
+
+[## Clone of Serious Series #14
+
+20:00 Uhr | exploratorium berlin
+
+Tag 3](https://www.field-notes.berlin/kalender/clone-serious-series-14)
 
 [## Sunswept Sunday "Crystal Ballroom Stories"
 
@@ -491,9 +485,11 @@ Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jahre](https://www.fi
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-38)
 
-[## reading music - repeat!
+[## 30 Jahre domizil records
 
-19:00 Uhr | FAHRBEREITSCHAFT – teilelager](https://www.field-notes.berlin/kalender/reading-music-repeat)
+19:00 Uhr | Kuppelhalle silent green
+
+An evening with friends](https://www.field-notes.berlin/kalender/30-jahre-domizil-records)
 
 [## Love & Diversity
 
@@ -501,11 +497,9 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Musiktheater-Performance für kleines Ensemble von Manos Tsangaris](https://www.field-notes.berlin/kalender/love-diversity-0)
 
-[## 30 Jahre domizil records
+[## reading music - repeat!
 
-19:00 Uhr | Kuppelhalle silent green
-
-An evening with friends](https://www.field-notes.berlin/kalender/30-jahre-domizil-records)
+19:00 Uhr | FAHRBEREITSCHAFT – teilelager](https://www.field-notes.berlin/kalender/reading-music-repeat)
 
 [## EMPTY
 

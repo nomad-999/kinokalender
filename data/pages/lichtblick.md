@@ -21,15 +21,11 @@ Kastanienallee 77, Tel. 030 - 44 05 81 79
 
 ### Filmreihen und Specials
 
-[Kurzfilm-Special
-
-#### Der Kurzfilmtag](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/)
-
 [Spielfilm
 
 #### Grandfilm RE:VISITED
 
-#### Lebewohl, meine Konkubine (OmeU/OmU)
+#### Lebewohl, meine Konkubine (OmeU)
 
 Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 
@@ -41,7 +37,7 @@ Wiederaufführung in 4K](https://lichtblick-kino.org/special/26-12-grandfilm-leb
 
 [#### Grandfilm RE:VISITED
 
-#### Lebewohl, meine Konkubine (OmeU/OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
+#### Lebewohl, meine Konkubine (OmeU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 
 [#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
 
@@ -75,6 +71,8 @@ David Lynch:
 
 [#### The Fence (OmU)](https://lichtblick-kino.org/the-fence/)
 
+[#### Carrie – Des Satans jüngste Tochter (OmU)](https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/)
+
 ### Dokumentarfilm
 
 [#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
@@ -107,30 +105,6 @@ David Lynch:
 
 #### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
 
-### Kurzfilm
-
-[#### Der Kurzfilmtag
-
-Die DEFA-Stiftung präsentiert:
-
-#### Achtung, fertig, Abflug!](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-achtung-fertig-abflug)
-
-[#### Der Kurzfilmtag
-
-#### Unless We Dance – Queere Filme zur längsten Nacht (OmU)](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-unless-we-dance)
-
-[#### Der Kurzfilmtag
-
-Die Deutsche Kinemathek präsentiert:
-
-#### Alles in Bewegung](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-alles-in-bewegung)
-
-[#### Der Kurzfilmtag
-
-Das achtung berlin filmfestival präsentiert:
-
-#### I miss you. Perspectives on absence, loss and memories.](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-i-miss-you)
-
 ### Kinderfilm
 
 [#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
@@ -150,46 +124,6 @@ Das achtung berlin filmfestival präsentiert:
 ---
 
 heute:
-
-#### Mo 21.12.
-
-[17:00
-
-Der Kurzfilmtag
-
-*Die DEFA-Stiftung präsentiert:*
-
-Achtung, fertig, Abflug!
-
-Tickets](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-achtung-fertig-abflug)
-[18:15
-
-Der Kurzfilmtag
-
-*Die Deutsche Kinemathek präsentiert:*
-
-Alles in Bewegung
-
-Tickets](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-alles-in-bewegung)
-[20:00
-
-Der Kurzfilmtag
-
-*Das achtung berlin filmfestival präsentiert:*
-
-I miss you.
-Perspectives on absence, loss and memories.
-
-Tickets](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-i-miss-you)
-[22:30
-
-Der Kurzfilmtag
-
-Unless We Dance – Queere Filme zur längsten Nacht (OmU)
-
-Tickets](https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-unless-we-dance)
-
----
 
 #### Di 22.12.
 
@@ -270,7 +204,7 @@ Biermann
 Tickets](https://lichtblick-kino.org/biermann/)
 [18:00
 
-Grandfilm Re:visited
+Filmklassiker im Lichtblick-Kino / Grandfilm Re:visited
 
 Lebewohl, meine Konkubine (OmeU)
 
@@ -463,9 +397,9 @@ Mulholland Drive (OmU)
 Tickets](https://lichtblick-kino.org/mulholland-drive-wa/)
 [22:00
 
-Grandfilm Re:visited
+Filmklassiker im Lichtblick-Kino / Grandfilm Re:visited
 
-Lebewohl, meine Konkubine (OmU)
+Lebewohl, meine Konkubine (OmeU)
 
 Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 
@@ -503,6 +437,13 @@ Tickets](https://lichtblick-kino.org/biermann/)
 The Fence (OmU)
 
 Tickets](https://lichtblick-kino.org/the-fence/)
+[21:30
+
+Filmklassiker im Lichtblick-Kino / Best of Cinema
+
+Carrie – Des Satans jüngste Tochter (OmU)
+
+Tickets](https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/)
 
 ---
 
@@ -527,6 +468,16 @@ Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
 Der Himmel über Berlin (OmeU)
 
 Tickets](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
+
+---
+
+#### Do 07.01.
+
+[19:45
+
+La bola negra (OmU)
+
+Tickets](https://lichtblick-kino.org/la-bola-negra/)
 
 ---
 

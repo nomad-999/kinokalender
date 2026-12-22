@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
+[eitztechmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,26 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 21. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Monday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | R25 Xmas Special with Kazuhisa Uchihashi - guitar, daxophone Max Arsava - piano, keyboards Dan Peter Sundland - bass, vocals Fabian Jung - drums, toys Glühwein & Plätzchen provided doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 21. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Monday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Monday concert at PAS duo: Alina Anufrienko - cello Darya Zvezdina - electronics duo: Andrey Guryanov - electronics Alexander Markvart - polivoks Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, music a bit later | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 21. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Jazzkeller 69-Jam \* Freebop/No Standards Opener: Anna Kaluza – alto sax Isabel Anders - piano Elia Baioni – bass Willi Kellers – drums directed by Willi Kellers on his birthday + Assi » Number of participants limited. Showing up on time, secures a place! » Admission 5 € – Valid as a drink voucher for beginners at session Door 19:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 21. | 12. | 26 | | | Mariannenplatz, in front of Bethanien, 10997 Berlin Kreuzberg | | |
-| | | | | | --- | --- | | Monday | 21.38 | | | | | | |
-| Circular Plaza | | | | | | SOLSTICIOS Y EQUINOCCIOS 2026–2027 ACTION 3 OF 5 — SOLSTICE 21:38–22:02 Solstice: 21:50 Carina Khorkhordina Elena Kakaliagou Bryan Eubanks Felipe Araya (temporal structure) A 24-minute improvised sound performance in public space, centered on the exact moment of the Solstice. The third action of a one-year composition unfolding through five solstices and equinoxes over a Southern Hemisphere year, from June 2026 to June 2027. SOLSTICIOS Y EQUINOCCIOS 2026–2027 is conceived as a one-year composition in five actions, each centered exactly on a solstice or equinox. Each action is a 24-minute improvised sound performance in public space, beginning 12 minutes before and ending 12 minutes after the astronomical event. Open to the public. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 22. | 12. | 26 | | | Motzstraße 91, 10779 Berlin Schöneberg | | |
 | | | | | | --- | --- | | Tuesday | 19.00 | | | | | | |
 | Spektral Raumohr | | | | | | Marcel Siegel - Solo A site-specific improvised concatenation of double bass, electronics and interactive video elaborated in the past years on location. | | |
@@ -42,9 +22,19 @@
 | YSY Bar | | | | | | Bruno Bode (alto sax) Jojo Mann (guitar) by donation, suggested 10-20€ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 23. | 12. | 26 | | | Köpenicker Straße 147 10997 Berlin Kreuzberg (Hinterhof 1. Etage) | | |
+| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=67) [*web\_asset*](http://morphinerecords.com/) [*place*](https://www.google.com/maps/place/K%C3%B6penicker+Str.+147,+10997+Berlin/@52.5066092,13.4263888,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e37eb757f0f:0xae63399f6455b1c!8m2!3d52.506606!4d13.4289637!16s%2Fg%2F11cpnlvgz0) |
+| [Morphine Raum](https://www.echtzeitmusik.de/index.php?page=venue&id=67) | | | | | | Fat Cat and Drunk Mouse - Live Recording Masahiko Ueji - piano Hui-Chun Lin - cello. Fat Cat and Drunk Mouse is the musical adventure of Hui-Chun Lin (cello, Taiwan) and Masahiko Ueji (piano, Japan). Their first encounter took place in Berlin-Neukölln – an intuitive dialogue of sound and movement through free improvisation. 10 - 15 Euro. Doors at 8pm | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 27. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Sunday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | SUM: Michael Winter - sirens Burkhard Beins - bass Tony Elieh - bass Carina Khorkhordina - trumpet Bryan Eubanks - balloon bowl Samuel Hall - drums Joey Gavin - guitar Stas Makovsky - electronics Axel Dörner - trumpet Max Evstropov - voice, electronics Alexander Markvart - polivoks, drums, bass, voice Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, concert a bit later. | | |
+| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | SUM: Michael Winter - sirens Burkhard Beins - bass Tony Elieh - bass Carina Khorkhordina - trumpet Bryan Eubanks - balloon bowl, pocket trumpet Samuel Hall - drums Joey Gavin - guitar Stas Makovsky - electronics Axel Dörner - trumpet Max Evstropov - voice, electronics Alexander Markvart - polivoks, drums, bass, voice Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, concert a bit later. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 28. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
+| | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
+| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Akt-Produkt label party! Two new releases presentation: SIC!+ Alexander Markvart - guitar, objects Stanislav Makovsky - piano, electronics Max Evstropov - voice, electronics + Darya Zvezdina - electronics, voice Grisha Mumrikov - bass clarinet Andrey Guryanov - electronics solo Grisha Mumrikov - bass clarinet, electronics duo: Axel Dörner - trumpet Alexander Markvart - guitar, objects Logs: Darya Zvezdina - electronics Andrey Guryanov - electronics Entrance in the courtyard, Aufgang II, 1OG Doors 19:00, music a bit later | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 28. | 12. | 26 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
@@ -74,7 +64,7 @@
 | | | | | | | | | |
 | | 31. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Thursday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks duo: Lorena Izquierdo - voice, actions Axel Dörner - trumpet, electronics + DJ`s TBA 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
+| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks duo: Lorena Izquierdo - voice, actions Axel Dörner - trumpet, electronics duo: Matthias Koole - guitar Marina Cyrino - flutes BUSÆXUS: Dr.Nexus - voice Marcello S. Busato - drums + DJ`s: DJ Coco Batata DJ I. L. F. 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
