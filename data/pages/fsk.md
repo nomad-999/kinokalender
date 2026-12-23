@@ -1,13 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Di., 22. 12.
-
-* [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 17:45
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 18:00
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 20:00
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
-
 ### Mi., 23. 12.
 
 * [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 17:45

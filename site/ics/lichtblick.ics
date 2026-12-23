@@ -11,7 +11,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261213T123000Z
 DTEND:20261213T143000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:fc53433bcc110bef52b6@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -23,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:fbf08ed7ce86aaf460fd@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -36,7 +36,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261213T161500Z
 DTEND:20261213T181500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:05a7afe239dbc6579994@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -49,7 +49,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261213T180000Z
 DTEND:20261213T200000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:d0df08b1a9b96b2b7e2e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nin Anwesenheit der Filmemacherin Ulrike Ottinger\nInfo: h
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:306ce27c7c1647813176@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -73,7 +73,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261214T160000Z
 DTEND:20261214T180000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:f6d4318ef2a883fd6b84@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -86,7 +86,7 @@ BEGIN:VEVENT
 SUMMARY:Crass: The Sound of Free Speech (OV) · Lichtblick-Kino
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:61ef2ff79f4816d6e776@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Soundwatch Bonus Tracks\; Q&A with director Brandon Spivey\nQ&
@@ -100,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:4cb3c2c6fbd4e2d8f327@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Barrio Triste (OmU) · Lichtblick-Kino
 DTSTART:20261214T213000Z
 DTEND:20261214T233000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:98277666f9dcd6fd4a66@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/barrio-triste/
@@ -123,7 +123,7 @@ SUMMARY:Le città di pianura – Eine letzte Runde (OmU) · Lichtblick-Kin
  o
 DTSTART:20261215T161500Z
 DTEND:20261215T181500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:695782d4252fee60ff28@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/le-citta-di-pianura/
@@ -134,7 +134,7 @@ BEGIN:VEVENT
 SUMMARY:Career Girls (OmU) · Lichtblick-Kino
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:eb97ed94846a2144ca5c@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Mike Leigh\nInfo: https://lichtblick-kino.org/career-girls/
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:Gestern Mitte Morgen (OmeU) · Lichtblick-Kino
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:3d394a0348dfdaf95ca4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nin Anwesenheit des Regisse
@@ -157,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:Die Blutgräfin · Lichtblick-Kino
 DTSTART:20261215T211500Z
 DTEND:20261215T231500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:640637e5d0f4ceddccc0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Ulrike Ottinger\nInfo: https://lichtblick-kino.org/die-blutgra
@@ -170,7 +170,7 @@ SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
  m 1. Juli 1990 · Lichtblick-Kino
 DTSTART:20261216T163000Z
 DTEND:20261216T183000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:131cd618cf4d0f89d23d@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nOmeU\nInfo: https://lichtb
@@ -185,7 +185,7 @@ BEGIN:VEVENT
 SUMMARY:Music is a Frame – Manos Tsangaris · Lichtblick-Kino
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:be4f31e14c95191fd6b1@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/music-is-a-frame/\nTic
@@ -197,7 +197,7 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:aae5698f87be5d4b12c7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:in Anwesenheit der Regisseurin Luise Donschen\nInfo: https://l
@@ -210,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Der Himmel über Berlin · Lichtblick-Kino
 DTSTART:20261216T211500Z
 DTEND:20261216T231500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:37d5a04db20dba1eccc5@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
@@ -223,7 +223,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
 DTSTART:20261217T170000Z
 DTEND:20261217T190000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:284f33fa77e6d704d448@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261217T184500Z
 DTEND:20261217T204500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:a46a0ec7af96f94d8490@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -245,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:39bede18e79ec91b28f3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -257,7 +257,7 @@ BEGIN:VEVENT
 SUMMARY:Lebewohl\, meine Konkubine (OmU) · Lichtblick-Kino
 DTSTART:20261219T171500Z
 DTEND:20261219T191500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:c3268f8b918fa9e22799@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Grandfilm RE:VISITED\nWiederaufführung in 4K\nInfo: h
@@ -271,7 +271,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261219T201500Z
 DTEND:20261219T221500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:5474577c0f4dcdf87571@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
@@ -282,7 +282,7 @@ BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:045486e4d9823008c844@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -294,7 +294,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261220T123000Z
 DTEND:20261220T143000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:c623dd3a01b43161703e@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -306,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Das geträumte Abenteuer · Lichtblick-Kino
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:29feb3c0cb8e9e78e7dc@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.
@@ -318,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:Vaterland · Lichtblick-Kino
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:9dd248f49e0591928d03@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
@@ -329,7 +329,7 @@ BEGIN:VEVENT
 SUMMARY:Morgen vor langer Zeit · Lichtblick-Kino
 DTSTART:20261220T183000Z
 DTEND:20261220T203000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:73ead1559d5bb68a64ea@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/morgen-vor-langer-zeit/
@@ -340,7 +340,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261220T201500Z
 DTEND:20261220T221500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:9d46ce305eaa7e2afed7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -351,7 +351,7 @@ BEGIN:VEVENT
 SUMMARY:Achtung\, fertig\, Abflug! · Lichtblick-Kino
 DTSTART:20261221T160000Z
 DTEND:20261221T180000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:d17470487b8708ecccff@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDie DEFA-Stiftung präsentiert\nInfo:
@@ -366,7 +366,7 @@ BEGIN:VEVENT
 SUMMARY:Alles in Bewegung · Lichtblick-Kino
 DTSTART:20261221T171500Z
 DTEND:20261221T191500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:73f42439b044fabfdc00@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDie Deutsche Kinemathek präsentiert
@@ -382,7 +382,7 @@ SUMMARY:I miss you. Perspectives on absence\, loss and memories. · Lichtb
  lick-Kino
 DTSTART:20261221T190000Z
 DTEND:20261221T210000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:0636b81f1b1b3dd2c4f8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nDas achtung berlin filmfestival präs
@@ -398,7 +398,7 @@ SUMMARY:Unless We Dance – Queere Filme zur längsten Nacht · Lichtblick
  -Kino
 DTSTART:20261221T213000Z
 DTEND:20261221T233000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:06b4634490b4eae36f59@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Der Kurzfilmtag\nOmU\nInfo: https://lichtblick-kino.or
@@ -413,7 +413,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261222T143000Z
 DTEND:20261222T163000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:87178a620f606c83b4c8@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -426,7 +426,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261222T161500Z
 DTEND:20261222T181500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:d0c68884e519c5cd63da@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -439,7 +439,7 @@ BEGIN:VEVENT
 SUMMARY:La bola negra · Lichtblick-Kino
 DTSTART:20261222T181500Z
 DTEND:20261222T201500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:72ba882f3d11da4151c0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/la-bola-negra/
@@ -450,7 +450,7 @@ BEGIN:VEVENT
 SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
 DTSTART:20261222T210000Z
 DTEND:20261222T230000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:8c7b516f26f34e278707@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
@@ -461,7 +461,7 @@ BEGIN:VEVENT
 SUMMARY:Edmund und Luzie – Winterabenteuer · Lichtblick-Kino
 DTSTART:20261227T110000Z
 DTEND:20261227T130000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:9cbb8eadedefae128709@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -473,7 +473,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261227T120000Z
 DTEND:20261227T140000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:f24a8b4b8eae2d7b72cf@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -482,13 +482,13 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/papayas-grosse-reise/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vaterland · Lichtblick-Kino
+SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20261227T133000Z
 DTEND:20261227T153000Z
-DTSTAMP:20261222T131945Z
-UID:ec38b7a945691ab3de16@kinokalender
+DTSTAMP:20261223T052221Z
+UID:2c0b26c9be08fe9fd844@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
+DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/vaterland/
 END:VEVENT
@@ -496,7 +496,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261227T150000Z
 DTEND:20261227T170000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:da0a785fa65dda19bbb9@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -504,26 +504,27 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/biermann/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lebewohl\, meine Konkubine · Lichtblick-Kino
+SUMMARY:Lebewohl\, meine Konkubine (OmeU) · Lichtblick-Kino
 DTSTART:20261227T170000Z
 DTEND:20261227T190000Z
-DTSTAMP:20261222T131945Z
-UID:de04a85ca5b43d3a329c@kinokalender
+DTSTAMP:20261223T052221Z
+UID:0c23a100fadb73fe04ec@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Grandfilm RE:VISITED\nOmeU\nInfo: https://lichtblick-k
- ino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Grandfilm Re:visite
+ d\nInfo: https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-mein
+ e-konkubine/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
  kubine/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La bola negra · Lichtblick-Kino
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261227T200000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261222T131945Z
-UID:7cdbd1733721499a68b5@kinokalender
+DTSTAMP:20261223T052221Z
+UID:f11a3ff55b81d1bc65a1@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-bola-negra/
 END:VEVENT
@@ -531,7 +532,7 @@ BEGIN:VEVENT
 SUMMARY:L’AmoreKasper · Lichtblick-Kino
 DTSTART:20261228T153000Z
 DTEND:20261228T173000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:71f4233a3286e39e5926@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:in Anwesenheit des Regisseurs Albrecht Hirche\nInfo: https://l
@@ -543,7 +544,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20261228T171500Z
 DTEND:20261228T191500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:191510cd6ad830ef4036@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -552,25 +553,25 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Broken English – Marianne Faithfull · Lichtblick-Kino
+SUMMARY:Broken English – Marianne Faithfull (OmU) · Lichtblick-Kino
 DTSTART:20261228T193000Z
 DTEND:20261228T213000Z
-DTSTAMP:20261222T131945Z
-UID:d0525bddcceff43f24fe@kinokalender
+DTSTAMP:20261223T052221Z
+UID:bbe2e4c3ac9046bf01e5@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/broken-english/
+DESCRIPTION:Info: https://lichtblick-kino.org/broken-english/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/broken-english/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hass – La Haine · Lichtblick-Kino
+SUMMARY:Hass – La Haine (OmeU) · Lichtblick-Kino
 DTSTART:20261228T211500Z
 DTEND:20261228T231500Z
-DTSTAMP:20261222T131945Z
-UID:6f518ef497ae78ad3819@kinokalender
+DTSTAMP:20261223T052221Z
+UID:7ae3537d6f7cdb1091bd@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino – Mathieu Kassovitz
- \nOmeU\nInfo: https://lichtblick-kino.org/la-haine-wa/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/la-haine-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-haine-wa/
 END:VEVENT
@@ -578,7 +579,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20261229T153000Z
 DTEND:20261229T173000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:3d5f23281775adf7a4cb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -590,7 +591,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20261229T173000Z
 DTEND:20261229T193000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:fc72bfe8d5e97fb350e4@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -604,7 +605,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20261229T191500Z
 DTEND:20261229T211500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:fcabb520208dd0f2348a@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -614,13 +615,14 @@ URL:https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlic
  ht/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le città di pianura – Eine letzte Runde · Lichtblick-Kino
+SUMMARY:Le città di pianura – Eine letzte Runde (OmU) · Lichtblick-Kin
+ o
 DTSTART:20261229T211500Z
 DTEND:20261229T231500Z
-DTSTAMP:20261222T131945Z
-UID:226875c15cc9c3019e8e@kinokalender
+DTSTAMP:20261223T052221Z
+UID:d80e714de4afe1c728ac@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/le-citta-di-pianura/
+DESCRIPTION:Info: https://lichtblick-kino.org/le-citta-di-pianura/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/le-citta-di-pianura/
 END:VEVENT
@@ -628,7 +630,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20261230T150000Z
 DTEND:20261230T170000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:195d8a07177dfd01da34@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -637,101 +639,97 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/papayas-grosse-reise/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Der Himmel über Berlin · Lichtblick-Kino
+SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
 DTSTART:20261230T163000Z
 DTEND:20261230T183000Z
-DTSTAMP:20261222T131945Z
-UID:51375c09885441ee29f3@kinokalender
+DTSTAMP:20261223T052221Z
+UID:ac9db93aa8db44126dcb@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
- r Stadt\, Wim Wenders\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-
- ueber-berlin-wa/
+ r Stadt\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Eternity · Lichtblick-Kino
+SUMMARY:Eternity (OmU) · Lichtblick-Kino
 DTSTART:20261230T184500Z
 DTEND:20261230T204500Z
-DTSTAMP:20261222T131945Z
-UID:08932d51d55cfdc5cb1b@kinokalender
+DTSTAMP:20261223T052221Z
+UID:507a3ddcec6f7d3b194a@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Florentina Holzinger\nOmU\nInfo: https://lichtblick-ki
- no.org/eternity/
+DESCRIPTION:Info: https://lichtblick-kino.org/eternity/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/eternity/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La bola negra · Lichtblick-Kino
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261222T131945Z
-UID:2a7675568e94d4a91fde@kinokalender
+DTSTAMP:20261223T052221Z
+UID:28b7e12645e780e45d65@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-bola-negra/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
- m 1. Juli 1990 · Lichtblick-Kino
+ m 1. Juli 1990 (OmeU) · Lichtblick-Kino
 DTSTART:20270102T140000Z
 DTEND:20270102T160000Z
-DTSTAMP:20261222T131945Z
-UID:317ea4e8cfbfdc8e409b@kinokalender
+DTSTAMP:20261223T052221Z
+UID:d92266b1bb3d97021596@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Berlin – Filme der Stadt\nOmeU\nInfo: https://lichtb
- lick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-de
- m-1-juli-1990/
+DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
+ ino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-ju
+ li-1990/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwische
  n-dem-1-mai-und-dem-1-juli-1990/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Das geträumte Abenteuer · Lichtblick-Kino
+SUMMARY:Das geträumte Abenteuer (OmU) · Lichtblick-Kino
 DTSTART:20270102T153000Z
 DTEND:20270102T173000Z
-DTSTAMP:20261222T131945Z
-UID:48e307e3015d6bf8c85b@kinokalender
+DTSTAMP:20261223T052221Z
+UID:e6f41a81cec2668666cf@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Valeska Grisebach\nOmU\nInfo: https://lichtblick-kino.
- org/das-getraeumte-abenteuer/
+DESCRIPTION:Info: https://lichtblick-kino.org/das-getraeumte-abenteuer/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/das-getraeumte-abenteuer/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La bola negra · Lichtblick-Kino
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
 DTSTART:20270102T183000Z
 DTEND:20270102T203000Z
-DTSTAMP:20261222T131945Z
-UID:8cea8e431a36207cd841@kinokalender
+DTSTAMP:20261223T052221Z
+UID:76ccdd45e063ae508bc7@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/la-bola-negra/
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-bola-negra/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hass – La Haine · Lichtblick-Kino
+SUMMARY:Hass – La Haine (OmeU) · Lichtblick-Kino
 DTSTART:20270102T211500Z
 DTEND:20270102T231500Z
-DTSTAMP:20261222T131945Z
-UID:083abc38eb46f36a8306@kinokalender
+DTSTAMP:20261223T052221Z
+UID:47d477740277ef77206c@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino – Mathieu Kassovitz
- \nOmeU\nInfo: https://lichtblick-kino.org/la-haine-wa/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/la-haine-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-haine-wa/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Casablanca · Lichtblick-Kino
+SUMMARY:Casablanca (OV) · Lichtblick-Kino
 DTSTART:20270102T230000Z
 DTEND:20270103T010000Z
-DTSTAMP:20261222T131945Z
-UID:af403dfedc6c6fa7f02b@kinokalender
+DTSTAMP:20261223T052221Z
+UID:aef343445d453d8a06cb@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nAngegeben als 24
- :00 am 02.01.\; Beginn Mitternacht zum 03.01.\nInfo: https://lichtblick-ki
- no.org/casablanca/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nListed as 24:00 on S
+ a 02.01.\nInfo: https://lichtblick-kino.org/casablanca/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/casablanca/
 END:VEVENT
@@ -739,7 +737,7 @@ BEGIN:VEVENT
 SUMMARY:Papayas große Reise · Lichtblick-Kino
 DTSTART:20270103T120000Z
 DTEND:20270103T140000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:d4f83aa8940e9ee19824@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
@@ -752,7 +750,7 @@ SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
  -Kino
 DTSTART:20270103T131500Z
 DTEND:20270103T151500Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:4c984ad43b33012572f0@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
@@ -765,7 +763,7 @@ BEGIN:VEVENT
 SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
 DTSTART:20270103T150000Z
 DTEND:20270103T170000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:5cd634ac695f8d779b94@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
@@ -774,72 +772,72 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Eternity · Lichtblick-Kino
+SUMMARY:Eternity (OmU) · Lichtblick-Kino
 DTSTART:20270103T171500Z
 DTEND:20270103T191500Z
-DTSTAMP:20261222T131945Z
-UID:aef4a5b3a9a195d61c99@kinokalender
+DTSTAMP:20261223T052221Z
+UID:8dea0e4f958e3dea6b8c@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Florentina Holzinger\nOmU\nInfo: https://lichtblick-ki
- no.org/eternity/
+DESCRIPTION:Info: https://lichtblick-kino.org/eternity/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/eternity/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mulholland Drive · Lichtblick-Kino
+SUMMARY:Mulholland Drive (OmU) · Lichtblick-Kino
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
-DTSTAMP:20261222T131945Z
-UID:dde16eccb57066e6c8a8@kinokalender
+DTSTAMP:20261223T052221Z
+UID:b0003c26239f412f3497@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino – David Lynch\nOmU
- \nInfo: https://lichtblick-kino.org/mulholland-drive-wa/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/mulholland-drive-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/mulholland-drive-wa/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lebewohl\, meine Konkubine · Lichtblick-Kino
+SUMMARY:Lebewohl\, meine Konkubine (OmeU) · Lichtblick-Kino
 DTSTART:20270103T210000Z
 DTEND:20270103T230000Z
-DTSTAMP:20261222T131945Z
-UID:0245c19d9017f9088071@kinokalender
+DTSTAMP:20261223T052221Z
+UID:0908cc5148e3729d8e8d@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Grandfilm RE:VISITED\nOmeU\nInfo: https://lichtblick-k
- ino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Grandfilm Re:visite
+ d\nInfo: https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-mein
+ e-konkubine/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
  kubine/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Vaterland · Lichtblick-Kino
+SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
 DTSTART:20270104T170000Z
 DTEND:20270104T190000Z
-DTSTAMP:20261222T131945Z
-UID:5ecb7c0e8a2a79f14422@kinokalender
+DTSTAMP:20261223T052221Z
+UID:0531d36a729eb6d62a12@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmeU\nInfo: https://lichtblick-kino.org/vaterland/
+DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/vaterland/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Fence · Lichtblick-Kino
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270104T183000Z
 DTEND:20270104T203000Z
-DTSTAMP:20261222T131945Z
-UID:965312d669655fbc84d9@kinokalender
+DTSTAMP:20261223T052221Z
+UID:dd204cb990500e6ca6af@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/the-fence/
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/the-fence/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La bola negra · Lichtblick-Kino
+SUMMARY:La bola negra (OmU) · Lichtblick-Kino
 DTSTART:20270104T203000Z
 DTEND:20270104T223000Z
-DTSTAMP:20261222T131945Z
-UID:72e6e1f12eefa274500c@kinokalender
+DTSTAMP:20261223T052221Z
+UID:11b6c4f1f0507be6ad65@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/la-bola-negra/
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-bola-negra/
 END:VEVENT
@@ -847,7 +845,7 @@ BEGIN:VEVENT
 SUMMARY:Biermann · Lichtblick-Kino
 DTSTART:20270105T163000Z
 DTEND:20270105T183000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:46bb4cd333530755d5db@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
@@ -855,25 +853,25 @@ LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/biermann/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Fence · Lichtblick-Kino
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270105T183000Z
 DTEND:20270105T203000Z
-DTSTAMP:20261222T131945Z
-UID:2b51c0114db15bba3891@kinokalender
+DTSTAMP:20261223T052221Z
+UID:2f23ea57e5188fa6a258@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/the-fence/
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/the-fence/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Carrie – Des Satans jüngste Tochter · Lichtblick-Kino
+SUMMARY:Carrie – Des Satans jüngste Tochter (OmU) · Lichtblick-Kino
 DTSTART:20270105T203000Z
 DTEND:20270105T223000Z
-DTSTAMP:20261222T131945Z
-UID:08a72cca9521b93d1215@kinokalender
+DTSTAMP:20261223T052221Z
+UID:5b0cd6a6f94bff593439@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Best of Cinema\nOmU
- \nInfo: https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/carrie-des-satans-juengste-tochter/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/
 END:VEVENT
@@ -882,7 +880,7 @@ SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
  o
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
-DTSTAMP:20261222T131945Z
+DTSTAMP:20261223T052221Z
 UID:08b96e13774341ed07b3@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
@@ -892,38 +890,1014 @@ URL:https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlic
  ht/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Fence · Lichtblick-Kino
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
 DTSTART:20270106T190000Z
 DTEND:20270106T210000Z
-DTSTAMP:20261222T131945Z
-UID:2dfb48eafaa7ea28bddf@kinokalender
+DTSTAMP:20261223T052221Z
+UID:1f274d5ab508f5ef9bb4@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/the-fence/
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/the-fence/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Der Himmel über Berlin · Lichtblick-Kino
+SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
 DTSTART:20270106T210000Z
 DTEND:20270106T230000Z
-DTSTAMP:20261222T131945Z
-UID:dc22b0b7998315fb1f9c@kinokalender
+DTSTAMP:20261223T052221Z
+UID:35d4bb5f38a1dc7450d7@kinokalender
 CATEGORIES:Lichtblick-Kino
 DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
- r Stadt\nOmeU\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-w
- a/
+ r Stadt\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:La bola negra · Lichtblick-Kino
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270107T170000Z
+DTEND:20270107T190000Z
+DTSTAMP:20261223T052221Z
+UID:abb5aee17154b6ce0ce9@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmU) · Lichtblick-Kino
 DTSTART:20270107T184500Z
 DTEND:20270107T204500Z
-DTSTAMP:20261222T131945Z
-UID:4aaf4b8c6be482f0193a@kinokalender
+DTSTAMP:20261223T052221Z
+UID:1a1b16c09a8345ab64d8@kinokalender
 CATEGORIES:Lichtblick-Kino
-DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/la-bola-negra/
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
 LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
 URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papayas große Reise · Lichtblick-Kino
+DTSTART:20270109T123000Z
+DTEND:20270109T143000Z
+DTSTAMP:20261223T052221Z
+UID:3c72e049aa85628f06bd@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
+ k-kino.org/papayas-grosse-reise/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/papayas-grosse-reise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Der Himmel über Berlin (OmeU) · Lichtblick-Kino
+DTSTART:20270109T140000Z
+DTEND:20270109T160000Z
+DTSTAMP:20261223T052221Z
+UID:74b36d5a7243af737102@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Berlin – Filme de
+ r Stadt\nInfo: https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
+DTSTART:20270109T161500Z
+DTEND:20270109T181500Z
+DTSTAMP:20261223T052221Z
+UID:6dc1a24d11e96040c75f@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+DTSTAMP:20261223T052221Z
+UID:9119964d677aef07db46@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270109T210000Z
+DTEND:20270109T230000Z
+DTSTAMP:20261223T052221Z
+UID:699dfd4a0899221f08ca@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Casablanca (OV) · Lichtblick-Kino
+DTSTART:20270109T230000Z
+DTEND:20270110T010000Z
+DTSTAMP:20261223T052221Z
+UID:56165550e02f14928766@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nListed as 24:00 on S
+ a 09.01.\nInfo: https://lichtblick-kino.org/casablanca/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/casablanca/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papayas große Reise · Lichtblick-Kino
+DTSTART:20270110T130000Z
+DTEND:20270110T150000Z
+DTSTAMP:20261223T052221Z
+UID:348514168aabe5ec95f3@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
+ k-kino.org/papayas-grosse-reise/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/papayas-grosse-reise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
+DTSTART:20270110T141500Z
+DTEND:20270110T161500Z
+DTSTAMP:20261223T052221Z
+UID:ce1387ffee4283161ba6@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eternity (OmU) · Lichtblick-Kino
+DTSTART:20270110T170000Z
+DTEND:20270110T190000Z
+DTSTAMP:20261223T052221Z
+UID:6dcfcf8a26e7ddcc6f4f@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/eternity/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/eternity/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270110T183000Z
+DTEND:20270110T203000Z
+DTSTAMP:20261223T052221Z
+UID:be488cfd46ec2e13100c@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270110T201500Z
+DTEND:20270110T221500Z
+DTSTAMP:20261223T052221Z
+UID:619f38fb4391952db7bd@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
+DTSTART:20270111T170000Z
+DTEND:20270111T190000Z
+DTSTAMP:20261223T052221Z
+UID:048114ab895122bed70e@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/vaterland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270111T183000Z
+DTEND:20270111T203000Z
+DTSTAMP:20261223T052221Z
+UID:b9815968973bbc08c709@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270111T203000Z
+DTEND:20270111T223000Z
+DTSTAMP:20261223T052221Z
+UID:10461548f8e8c98e08ae@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmU) · Lichtblick-Kino
+DTSTART:20270112T171500Z
+DTEND:20270112T191500Z
+DTSTAMP:20261223T052221Z
+UID:62845b70fc41f7fe5e4a@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lebewohl\, meine Konkubine (OmeU) · Lichtblick-Kino
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+DTSTAMP:20261223T052221Z
+UID:b188be7ffee5bc1c40e8@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Grandfilm Re:visite
+ d\nInfo: https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-mein
+ e-konkubine/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
+ kubine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
+DTSTART:20270113T173000Z
+DTEND:20270113T193000Z
+DTSTAMP:20261223T052221Z
+UID:f499d3ace163f36484cd@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/vaterland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Berlinized (OmU) · Lichtblick-Kino
+DTSTART:20270113T190000Z
+DTEND:20270113T210000Z
+DTSTAMP:20261223T052221Z
+UID:e42de99574bc63888c96@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Berlin – Filme der Stadt\nin Anwesenheit des Regisse
+ urs Lucian Busse\nInfo: https://lichtblick-kino.org/berlinized/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/berlinized/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270113T204500Z
+DTEND:20270113T224500Z
+DTSTAMP:20261223T052221Z
+UID:bf8d83a50a6c2694f47b@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lebewohl\, meine Konkubine (OmU) · Lichtblick-Kino
+DTSTART:20270114T163000Z
+DTEND:20270114T183000Z
+DTSTAMP:20261223T052221Z
+UID:797a436483120dc826ca@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino / Grandfilm Re:visite
+ d\nInfo: https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-mein
+ e-konkubine/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-kon
+ kubine/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+DTSTAMP:20261223T052221Z
+UID:5eccfd00a932bf1c4296@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papayas große Reise · Lichtblick-Kino
+DTSTART:20270116T133000Z
+DTEND:20270116T153000Z
+DTSTAMP:20261223T052221Z
+UID:bb51c36a402c8cbd9f74@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
+ k-kino.org/papayas-grosse-reise/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/papayas-grosse-reise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vaterland (OmeU) · Lichtblick-Kino
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+DTSTAMP:20261223T052221Z
+UID:a7319c8e022b2090d0b3@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/vaterland/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/vaterland/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
+ -Kino
+DTSTART:20270116T163000Z
+DTEND:20270116T183000Z
+DTSTAMP:20261223T052221Z
+UID:30099537f932b70c096c@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
+ deutschland-gefunden/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-ge
+ funden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Biermann · Lichtblick-Kino
+DTSTART:20270116T181500Z
+DTEND:20270116T201500Z
+DTSTAMP:20261223T052221Z
+UID:dfeed614476ccb6b5d5a@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/biermann/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
+DTSTART:20270116T201500Z
+DTEND:20270116T221500Z
+DTSTAMP:20261223T052221Z
+UID:1452e60c0f81d735d050@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Casablanca (OV) · Lichtblick-Kino
+DTSTART:20270116T230000Z
+DTEND:20270117T010000Z
+DTSTAMP:20261223T052221Z
+UID:7912ce30c966618b9dc0@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nListed as 24:00 on S
+ a 16.01.\nInfo: https://lichtblick-kino.org/casablanca/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/casablanca/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Papayas große Reise · Lichtblick-Kino
+DTSTART:20270117T123000Z
+DTEND:20270117T143000Z
+DTSTAMP:20261223T052221Z
+UID:3fdcd773e6c94ee8df4f@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
+ k-kino.org/papayas-grosse-reise/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/papayas-grosse-reise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und de
+ m 1. Juli 1990 (OmeU) · Lichtblick-Kino
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
+DTSTAMP:20261223T052221Z
+UID:e9cd9f4b999deff44812@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
+ ino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-ju
+ li-1990/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwische
+ n-dem-1-mai-und-dem-1-juli-1990/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Das geträumte Abenteuer (OmU) · Lichtblick-Kino
+DTSTART:20270117T153000Z
+DTEND:20270117T173000Z
+DTSTAMP:20261223T052221Z
+UID:6b1aa0d7329be058e0ad@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/das-getraeumte-abenteuer/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/das-getraeumte-abenteuer/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270117T183000Z
+DTEND:20270117T203000Z
+DTSTAMP:20261223T052221Z
+UID:334d8c88e80dc2aec4a6@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hass – La Haine (OmeU) · Lichtblick-Kino
+DTSTART:20270117T203000Z
+DTEND:20270117T223000Z
+DTSTAMP:20261223T052221Z
+UID:f9b75d71b64343be2cf0@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/la-haine-wa/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-haine-wa/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
+ o
+DTSTART:20270118T170000Z
+DTEND:20270118T190000Z
+DTSTAMP:20261223T052221Z
+UID:9c8959e0a43385482de0@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
+ n-im-rampenlicht/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlic
+ ht/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Audre Lorde – The Berlin Years 1984 to 1992 (OmeU) · Lichtblick
+ -Kino
+DTSTART:20270118T190000Z
+DTEND:20270118T210000Z
+DTSTAMP:20261223T052221Z
+UID:8ffc20394f66dfa489b1@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Berlin – Filme der Stadt\n+ Vorfilm: »Witness Histo
+ ry – Ilka Hügel«\nInfo: https://lichtblick-kino.org/special/audre-lord
+ e-the-berlin-years-1984-1992-witness-history/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/special/audre-lorde-the-berlin-years-1984-
+ 1992-witness-history/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La bola negra (OmeU) · Lichtblick-Kino
+DTSTART:20270118T203000Z
+DTEND:20270118T223000Z
+DTSTAMP:20261223T052221Z
+UID:34ae62fb9aa218cc483b@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/la-bola-negra/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/la-bola-negra/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte (OmeU) · Lichtblick-Kino
+DTSTART:20270119T171500Z
+DTEND:20270119T191500Z
+DTSTAMP:20261223T052221Z
+UID:f5c42e2361eb173751fb@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gestern Mitte Morgen (OmeU) · Lichtblick-Kino
+DTSTART:20270119T190000Z
+DTEND:20270119T210000Z
+DTSTAMP:20261223T052221Z
+UID:802b3e0be82e96216881@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Berlin – Filme der Stadt\nin Anwesenheit des Regisse
+ urs Peter Zach\nInfo: https://lichtblick-kino.org/gestern-mitte-morgen/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/gestern-mitte-morgen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270119T204500Z
+DTEND:20270119T224500Z
+DTSTAMP:20261223T052221Z
+UID:77c86734547e447a6b20@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Übergang – Ein Film für Thomas Heise · Lichtblick-Kino
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+DTSTAMP:20261223T052221Z
+UID:6677d31d6e0a1e0eeb90@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Berlin – Filme der Stadt\nInfo: https://lichtblick-k
+ ino.org/uebergang-ein-film-fuer-thomas-heise/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Fence (OmU) · Lichtblick-Kino
+DTSTART:20270120T191500Z
+DTEND:20270120T211500Z
+DTSTAMP:20261223T052221Z
+UID:ed0fd8830776c2e43ae7@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/the-fence/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/the-fence/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Carrie – Des Satans jüngste Tochter (OmU) · Lichtblick-Kino
+DTSTART:20270120T211500Z
+DTEND:20270120T231500Z
+DTSTAMP:20261223T052221Z
+UID:1f86e1c811d5dff9bdf3@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/carrie-des-satans-juengste-tochter/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270121T170000Z
+DTEND:20270121T190000Z
+DTSTAMP:20261223T052221Z
+UID:6c76b274a375c8d0b018@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270121T183000Z
+DTEND:20270121T203000Z
+DTSTAMP:20261223T052221Z
+UID:57f4a7f763b2df1d561e@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a (OmU) · Lichtblick-Kino
+DTSTART:20270121T203000Z
+DTEND:20270121T223000Z
+DTSTAMP:20261223T052221Z
+UID:dc9a189d9bccc6cf6751@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Helene Weigel – Revolutionärin im Rampenlicht · Lichtblick-Kin
+ o
+DTSTART:20270123T133000Z
+DTEND:20270123T153000Z
+DTSTAMP:20261223T052221Z
+UID:aa9c5b0e1d391ee1c3b1@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/helene-weigel-revolutionaeri
+ n-im-rampenlicht/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlic
+ ht/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270123T153000Z
+DTEND:20270123T173000Z
+DTSTAMP:20261223T052221Z
+UID:6d0015356543f973cda3@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plan F (OmeU) · Lichtblick-Kino
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+DTSTAMP:20261223T052221Z
+UID:55ff1fcf35df834ffce8@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:in Anwesenheit der Regisseurin Ina Balon\nInfo: https://lichtb
+ lick-kino.org/plan-f/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/plan-f/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270123T191500Z
+DTEND:20270123T211500Z
+DTSTAMP:20261223T052221Z
+UID:be5421cfd6becf701c92@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a (OmU) · Lichtblick-Kino
+DTSTART:20270123T211500Z
+DTEND:20270123T231500Z
+DTSTAMP:20261223T052221Z
+UID:ed2ec47c49273b613c03@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Casablanca (OV) · Lichtblick-Kino
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+DTSTAMP:20261223T052221Z
+UID:eee198ff0947747af4fc@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nListed as 24:00 on S
+ a 23.01.\nInfo: https://lichtblick-kino.org/casablanca/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/casablanca/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Einar Schleef – Ich habe kein Deutschland gefunden · Lichtblick
+ -Kino
+DTSTART:20270124T131500Z
+DTEND:20270124T151500Z
+DTSTAMP:20261223T052221Z
+UID:22e97167dba5c5208be0@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/einar-schleef-ich-habe-kein-
+ deutschland-gefunden/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-ge
+ funden/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Biermann · Lichtblick-Kino
+DTSTART:20270124T150000Z
+DTEND:20270124T170000Z
+DTSTAMP:20261223T052221Z
+UID:91f9bf1a8724e1cb1022@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/biermann/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/biermann/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Plan F (OmeU) · Lichtblick-Kino
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+DTSTAMP:20261223T052221Z
+UID:2af72734a5a908f9c08e@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/plan-f/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/plan-f/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270124T183000Z
+DTEND:20270124T203000Z
+DTSTAMP:20261223T052221Z
+UID:b9f71f8e8772217682f1@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270124T200000Z
+DTEND:20270124T220000Z
+DTSTAMP:20261223T052221Z
+UID:d99707a703d86712860a@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+DTSTAMP:20261223T052221Z
+UID:10d4b3de957ac82de665@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270125T183000Z
+DTEND:20270125T203000Z
+DTSTAMP:20261223T052221Z
+UID:eb1aa1f9fcdaf9e59356@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a (OmU) · Lichtblick-Kino
+DTSTART:20270125T203000Z
+DTEND:20270125T223000Z
+DTSTAMP:20261223T052221Z
+UID:9671867da1c5feabecd0@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270126T170000Z
+DTEND:20270126T190000Z
+DTSTAMP:20261223T052221Z
+UID:1867f7a1809c39552961@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Soundwatch Bonus Tracks x transmediale/CTM Vorspiel – 50 Jahre C
+ harta 77: Rockmusik und Opposition · Lichtblick-Kino
+DTSTART:20270126T190000Z
+DTEND:20270126T210000Z
+DTSTAMP:20261223T052221Z
+UID:29117cdd746da607657f@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Kurzdokus\, Underground- und Experimentalfilme – mit Plastic
+  People of the Universe\, DG37\, Marta Kubišová\, Jachým Topol u.a.\nIn
+ fo: https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a (OmU) · Lichtblick-Kino
+DTSTART:20270126T204500Z
+DTEND:20270126T224500Z
+DTSTAMP:20261223T052221Z
+UID:2f8a8b5aacca72e6f394@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270127T170000Z
+DTEND:20270127T190000Z
+DTSTAMP:20261223T052221Z
+UID:87da44a412ce62898a75@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270127T190000Z
+DTEND:20270127T210000Z
+DTSTAMP:20261223T052221Z
+UID:9bb89efce630d650cd5f@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a (OmU) · Lichtblick-Kino
+DTSTART:20270127T203000Z
+DTEND:20270127T223000Z
+DTSTAMP:20261223T052221Z
+UID:ff06d39395a92bcb2100@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Caché (OmU) · Lichtblick-Kino
+DTSTART:20270128T170000Z
+DTEND:20270128T190000Z
+DTSTAMP:20261223T052221Z
+UID:f39c59eb80b7a9429730@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nInfo: https://lichtb
+ lick-kino.org/cache/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/cache/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Ideen · Lichtblick-Kino
+DTSTART:20270128T190000Z
+DTEND:20270128T210000Z
+DTSTAMP:20261223T052221Z
+UID:01bc7f5910b10110f554@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/die-ideen/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/die-ideen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Das NEINhorn – Der Film! · Lichtblick-Kino
+DTSTART:20270130T133000Z
+DTEND:20270130T153000Z
+DTSTAMP:20261223T052221Z
+UID:f552661ca9254cdca769@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/das-neinhorn/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/das-neinhorn/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy (OmU) · Lichtblick-Kino
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+DTSTAMP:20261223T052221Z
+UID:d9dc9136b11c0bcfc53d@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Animationsfilm für die ganze Familie\nInfo: https://l
+ ichtblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit (OmU) · Li
+ chtblick-Kino
+DTSTART:20270130T163000Z
+DTEND:20270130T183000Z
+DTSTAMP:20261223T052221Z
+UID:d4f694dd09e3d6c971c8@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/rehearsals-for-a-revolution/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Ideen · Lichtblick-Kino
+DTSTART:20270130T183000Z
+DTEND:20270130T203000Z
+DTSTAMP:20261223T052221Z
+UID:af074de4e60121b18bb9@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:in Anwesenheit des Regisseurs Fabian Stumm\nInfo: https://lich
+ tblick-kino.org/die-ideen/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/die-ideen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Warnung vor einer heiligen Nutte · Lichtblick-Kino
+DTSTART:20270130T211500Z
+DTEND:20270130T231500Z
+DTSTAMP:20261223T052221Z
+UID:91bd3d5a86c3bf9478e4@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOmeU\nInfo: https://
+ lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Casablanca · Lichtblick-Kino
+DTSTART:20270130T230000Z
+DTEND:20270131T010000Z
+DTSTAMP:20261223T052221Z
+UID:546c55364929445a565d@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOV\nInfo: https://li
+ chtblick-kino.org/casablanca/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/casablanca/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Das NEINhorn – Der Film! · Lichtblick-Kino
+DTSTART:20270131T133000Z
+DTEND:20270131T153000Z
+DTSTAMP:20261223T052221Z
+UID:779b4b166af933a95c44@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nInfo: https://lichtblic
+ k-kino.org/das-neinhorn/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/das-neinhorn/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rehearsals for a Revolution – Fragmente der Freiheit · Lichtbli
+ ck-Kino
+DTSTART:20270131T150000Z
+DTEND:20270131T170000Z
+DTSTAMP:20261223T052221Z
+UID:1f2c4f87813569b51090@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/rehearsals-for-a-revolu
+ tion/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/rehearsals-for-a-revolution/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy · Lichtblick-Kino
+DTSTART:20270131T170000Z
+DTEND:20270131T190000Z
+DTSTAMP:20261223T052221Z
+UID:2904d7ff2fcc5f57ee6e@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nOmU\nInfo: https://lich
+ tblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Ideen · Lichtblick-Kino
+DTSTART:20270131T183000Z
+DTEND:20270131T203000Z
+DTSTAMP:20261223T052221Z
+UID:269a37d3ea971669b35a@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/die-ideen/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/die-ideen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Caché · Lichtblick-Kino
+DTSTART:20270131T203000Z
+DTEND:20270131T223000Z
+DTSTAMP:20261223T052221Z
+UID:7a8c8357003e49a44dd7@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Series: Filmklassiker im Lichtblick-Kino\nOmU\nInfo: https://l
+ ichtblick-kino.org/cache/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/cache/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Iron Boy · Lichtblick-Kino
+DTSTART:20270201T160000Z
+DTEND:20270201T180000Z
+DTSTAMP:20261223T052221Z
+UID:d4c3876e0f91d9206325@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Animationsfilm für die ganze Familie\nOmU\nInfo: https://lich
+ tblick-kino.org/iron-boy/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/iron-boy/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Die Ideen · Lichtblick-Kino
+DTSTART:20270201T173000Z
+DTEND:20270201T193000Z
+DTSTAMP:20261223T052221Z
+UID:720f7359de235113397a@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:Info: https://lichtblick-kino.org/die-ideen/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/die-ideen/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeder Acker\, jede Fabrik · Lichtblick-Kino
+DTSTART:20270201T193000Z
+DTEND:20270201T213000Z
+DTSTAMP:20261223T052221Z
+UID:33f6c8f592813482ab71@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:in Anwesenheit der Filmemacherin Johanna Schellhagen\nInfo: ht
+ tps://lichtblick-kino.org/jeder-acker-jede-fabrik/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/jeder-acker-jede-fabrik/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Objet a · Lichtblick-Kino
+DTSTART:20270201T210000Z
+DTEND:20270201T230000Z
+DTSTAMP:20261223T052221Z
+UID:0e3e23a0873885c6de54@kinokalender
+CATEGORIES:Lichtblick-Kino
+DESCRIPTION:OmU\nInfo: https://lichtblick-kino.org/objet-a/
+LOCATION:Lichtblick-Kino\, Kastanienallee 77\, 10435 Berlin
+URL:https://lichtblick-kino.org/objet-a/
 END:VEVENT
 END:VCALENDAR

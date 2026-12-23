@@ -23,9 +23,9 @@ Unknown Pleasures #16 –  American Independent Film Festival
 
 Magical History Tour –  freeze frames, photographs, and photo-films
 
-Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
-
 transmediale RFC 40 – 40 years of transmediale
+
+Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
 Flipbook cinema – Program for Children
 
@@ -34,8 +34,6 @@ CTM Festival 2027 – „Process...ing“
 A Genre of His Very Own –  The Films of Kleber Mendonça Filho
 
 (Anti-)Fascist Afterimages (I)
-
-70 mm: GREMLINS
 
 FU Seminar: Listening to film — music and sound in talkies
 
@@ -72,19 +70,6 @@ Reset filters
 
 ## Found 73 results
 
-* Tue 22.12. 20:00
-
-[70 mm: GREMLINS](https://www.arsenal-berlin.de/en/cinema/film-series/70-mm-gremlins/)
-
-### [Gremlins](https://www.arsenal-berlin.de/en/cinema/film-screening/gremlins-6120/)
-
-Joe Dante USA 1984
-
-70 mm Original version 108 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9834)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/gremlins-6120/calendar.ics)
 * Wed 23.12. 19:30
 + Fri 25.12. 17:00
 
@@ -235,18 +220,8 @@ DCP Original version with English subtitles 161 min.
 Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9845)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/o-agente-secreto-6142/calendar.ics)
-* Wed 30.12. 14:00
-
-[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
-
-### [Residents Sharing Session](https://www.arsenal-berlin.de/en/cinema/film-screening/residents-sharing-session-6271/)
-
-Artist talk with Atefeh Kheirabadi and Mehrad Sepahnia (Realillusion), Cosbata (Juhee Jang and Hyeoksu Cho), Sara Bissen, moderated by Anna-Lena Panter (in English language)
-
-Arsenal
-
-[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/residents-sharing-session-6271/calendar.ics)
 * Wed 30.12. 20:00
++ Mon 28.12. 19:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -971,6 +946,17 @@ DCP Original version 88 min.
 Arsenal
 
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6261/calendar.ics)
+* Sat 30.01. 14:00
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [Residents Sharing Session](https://www.arsenal-berlin.de/en/cinema/film-screening/residents-sharing-session-6271/)
+
+Artist talk with Atefeh Kheirabadi and Mehrad Sepahnia (Realillusion), Cosbata (Juhee Jang and Hyeoksu Cho), Sara Bissen, moderated by Anna-Lena Panter (in English language)
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/residents-sharing-session-6271/calendar.ics)
 * Sat 30.01. 16:00
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
@@ -984,6 +970,17 @@ DCP Original version with English subtitles 87 min.
 Arsenal
 
 [Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6263/calendar.ics)
+* Sat 30.01. 18:00
+
+[transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)
+
+### [The "open film" in South Korea (1984-1987)](https://www.arsenal-berlin.de/en/cinema/film-screening/the-open-film-in-south-korea-1984-1987-6277/)
+
+Followed by a discussion with Stefanie Schulte Strathaus and Florian Wüst
+
+Arsenal
+
+[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-open-film-in-south-korea-1984-1987-6277/calendar.ics)
 * Sat 30.01. 20:30
 
 [transmediale RFC 40 – 40 years of transmediale](https://www.arsenal-berlin.de/en/cinema/film-series/transmediale-rfc-40-40-jahre-transmediale/)

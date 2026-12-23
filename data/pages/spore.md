@@ -128,47 +128,6 @@ Sun
 
 31
 
-## Tuesday, 22. December 2026
-
-[BEWEGUNGSBAUSTELLE
-
-A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
-
-Tue 22.12.26 15:00-18:00
-
-For free
-For children
-multilingual
-public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
-
-Ovaherero and Nama Claims for Intergenerational Justice
-
-Tue 22.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,in English
-public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
-
-Shaping Spaces for Gathering and Learning
-
-Tue 22.12.26 15:00-19:00
-
-For free
-All ages welcome
-in German,multilingual
-public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
-
-Songs of Refusal, Thread Returnings |
-نسيج ألحان العصيان والعودة
-
-Tue 22.12.26 15:00-19:00
-
-For free
-All ages welcome
-in English,in Arabic
-public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
-
 ## 23. December 2026 – 04. January 2027
 
 Winter break
@@ -794,5 +753,47 @@ For free
 All ages welcome
 in English,in Arabic
 public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
+## Friday, 22. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Fri 22.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Fri 22.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Fri 22.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Soil Assembly #4
+
+An International Hybrid Conference
+
+Fri 22.01.27 15:00-19:00
+
+Spore hosts
+For free
+All ages welcome
+in English
+public](https://spore-initiative.org/en/programming/participate/spore-hosts-soil-assembly-4)
 
 undefined
