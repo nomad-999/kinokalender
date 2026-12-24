@@ -2716,28 +2716,9 @@
   ]
  },
  "echtzeitmusik": {
-  "hash": "8299cc70ea7faef9de76f0ba096f800b2d5e383ccad46234e7017bc317f20f52",
-  "updated": "2026-12-24T06:17:57.418522+01:00",
+  "hash": "85f1c5e244a44cb47c26abbcec73c8f98ec6f12944f67ab963feb42201dc4842",
+  "updated": "2026-12-24T14:17:51.979328+01:00",
   "events": [
-   {
-    "uid": "905723b921b7036067ac@kinokalender",
-    "source": "echtzeitmusik",
-    "title": "Improvised & Experimental No. 316 (sound installation)",
-    "start": "2026-12-24T19:30:00+01:00",
-    "end": "2026-12-24T21:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": "Doors 19:00, start 19:30. Suggested donation 10 € at the doors.",
-    "description": "Set 1: GubbiAnn (electronics, no-input), Lun Ário (live sampling, processing), Winona Lin (electronics, resonators). Set 2: Irene Bianco (percussion, found objects, movement sensors), Lone Aagot Meinich (campanula quinton, violin, found objects, movement sensors), Tomás Gubbins (guitars, found objects, movement sensors).",
-    "venue": "Hošek Contemporary",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.facebook.com/events/1109369995214541",
-    "ticket_url": null
-   },
    {
     "uid": "17836929868fce7f9a74@kinokalender",
     "source": "echtzeitmusik",
@@ -2779,7 +2760,7 @@
    {
     "uid": "411bfac62464d486738c@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Akt-Produkt label party! Two new releases presentation: SIC!",
+    "title": "Akt-Produkt label party! Two new releases presentation: SIC!+",
     "start": "2026-12-28T19:00:00+01:00",
     "end": "2026-12-28T21:00:00+01:00",
     "all_day": false,
@@ -2811,7 +2792,7 @@
     "venue": "Madame Claude",
     "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
     "cancelled": false,
-    "url": "https://madameclaude.de",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -2825,8 +2806,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Supported by the GEMA Stiftung.",
-    "description": "Set 1: Isabel Anders - piano solo, \"24 IMPROVISED PRÉLUDES\" (after Scriabin). Set 2: Julia Biłat - cello solo, \"Absolutely disgraceful XXX\". Music: Britten, Penderecki, Saariaho, Biłat.",
+    "note": "Project supported by the GEMA Stiftung.",
+    "description": "Set 1: Isabel Anders - piano solo, \"24 IMPROVISED PRÉLUDES\" (inspired by Scriabin). Set 2: Julia Biłat - cello solo, \"Absolutely disgraceful XXX\" (music by Britten, Penderecki, Saariaho, Biłat).",
     "venue": "Kühlspot Social Club",
     "address": "Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee",
     "cancelled": false,
@@ -2901,8 +2882,8 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Entrance in the courtyard, Aufgang II, 1OG. Doors 17:00. Full program very soon.",
-    "description": "Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics; Maurice Louca - keyboard, electronics; Tony Elieh - bass, electronics; Samuel Hall - drums; Polivoks trio; Lorena Izquierdo - voice, actions; Axel Dörner - trumpet, electronics; Matthias Koole - guitar; Marina Cyrino - flutes; BUSÆXUS: Dr.Nexus - voice, Marcello S. Busato - drums; DJs Coco Batata, I. L. F.",
+    "note": "Entrance in the courtyard, Aufgang II, 1OG. Doors 17:00",
+    "description": "Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics; Maurice Louca - keyboard, electronics; Tony Elieh - bass, electronics; Samuel Hall - drums; Polivoks trio (Samuel Hall, Adam Asnan, Alexander Markvart); Lorena Izquierdo - voice, actions; Axel Dörner - trumpet, electronics; Matthias Koole - guitar; Marina Cyrino - flutes; BUSÆXUS (Dr.Nexus - voice, Marcello S. Busato -…",
     "venue": "PAS",
     "address": "Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II",
     "cancelled": false,
@@ -2944,7 +2925,7 @@
     "venue": "Madame Claude",
     "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
     "cancelled": false,
-    "url": "https://madameclaude.de",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -2986,17 +2967,17 @@
     "ticket_url": null
    },
    {
-    "uid": "3d8b884c3544611ef55b@kinokalender",
+    "uid": "9cd943ee204c8ee1c01f@kinokalender",
     "source": "echtzeitmusik",
     "title": "Concerts at: LUISEN105",
-    "start": "2027-01-06T20:15:00+01:00",
-    "end": "2027-01-06T22:15:00+01:00",
+    "start": "2027-01-06T20:30:00+01:00",
+    "end": "2027-01-06T22:30:00+01:00",
     "all_day": false,
     "series": null,
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Doors 8.15pm / Concert 8:30",
+    "note": "Doors 20:15 / Concert 20:30",
     "description": "First set: Chris Pitsiokos - solo saxophone. Second set: Dan Peter Sunderland (bass) and Joss Turnball (percussion).",
     "venue": "Luisen105",
     "address": "Gierkeplatz, 10585 Berlin Charlottenburg",
@@ -3015,7 +2996,7 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "Admission 15/12/6 €. Box office opens 19:30, cash only. Main entrance via restaurant Mokja.",
+    "note": "Admission 15/12/6 € (cash only). Box office opens 19:30. Main entrance via restaurant Mokja.",
     "description": "Lauren Newton (US/DE): voice; Joëlle Léandre (FR): double bass. 19:00–19:45 soundwalk with Thomas Gerwin.",
     "venue": "exploratorium berlin",
     "address": "Zossener Straße 24 10961 Berlin Kreuzberg",
@@ -3043,9 +3024,9 @@
     "ticket_url": null
    },
    {
-    "uid": "f756bde9f55df75339cb@kinokalender",
+    "uid": "311004e46f285123b8a1@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Sherlock Jr. (Buster Keaton, 1924) with live organ improvisation",
+    "title": "Sherlock Jr. (Buster Keaton, 1924) with improvised organ music",
     "start": "2027-01-09T17:00:00+01:00",
     "end": "2027-01-09T19:00:00+01:00",
     "all_day": false,
@@ -3054,7 +3035,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Free entry, collection at the exit.",
-    "description": "Jack Day (organ, improvised). Part of the series Heiligenseer Kirchenmusiken.",
+    "description": "Jack Day (organ, improvised). Silent comedy with live improvised organ music, in the series Heiligenseer Kirchenmusiken.",
     "venue": "Dorfkirche Heiligensee",
     "address": "Alt-Heiligensee 45/47, 13503 Berlin Heiligensee (on the village green)",
     "cancelled": false,
@@ -3073,7 +3054,7 @@
     "country_year": null,
     "language_version": null,
     "note": "Donations sliding scale 10-20 Euro",
-    "description": "Catherine Lorent – vocal, drums; Tom Früchtl – guitar. Pop/Rock/Jazz/Death Metal.",
+    "description": "Catherine Lorent – vocal, drums; Tom Früchtl – guitar. (Pop/Rock/Jazz/Death Metal)",
     "venue": "Alter Schwede",
     "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
@@ -3115,7 +3096,7 @@
     "venue": "Madame Claude",
     "address": "Lübbener Straße 19 10997 Berlin Kreuzberg",
     "cancelled": false,
-    "url": "https://madameclaude.de",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -3153,7 +3134,7 @@
     "venue": "PANDA platforma",
     "address": "Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin",
     "cancelled": false,
-    "url": "https://panda-platforma.berlin/",
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -3168,11 +3149,30 @@
     "country_year": null,
     "language_version": null,
     "note": "Donation-based admission. Main entrance via restaurant Mokja.",
-    "description": "Ksenia Sova: visuals; Fyodor Stepanov: sound; Quentin Tolimieri: piano (solo).",
+    "description": "TraumaZone: Ksenia Sova (visuals), Fyodor Stepanov (sound); Quentin Tolimieri - solo piano.",
     "venue": "exploratorium berlin",
     "address": "Zossener Straße 24 10961 Berlin Kreuzberg",
     "cancelled": false,
     "url": "https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/",
+    "ticket_url": null
+   },
+   {
+    "uid": "54b653492b845ee5088b@kinokalender",
+    "source": "echtzeitmusik",
+    "title": "DIE ENTTÄUSCHUNG",
+    "start": "2027-01-14T20:30:00+01:00",
+    "end": "2027-01-14T22:30:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": "doors 20:00, concert 20:30",
+    "description": "Rudi Mahall - clarinet, bass clarinet; Axel Dörner - trumpet; Jan Roder - bass; Kasper Tom - drums",
+    "venue": "PANDA platforma",
+    "address": "Knaackstraße 97, 10435 Berlin",
+    "cancelled": false,
+    "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
    },
    {
@@ -3195,9 +3195,9 @@
     "ticket_url": null
    },
    {
-    "uid": "c5575c0627fd031c77b4@kinokalender",
+    "uid": "8a097435655213277ee4@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Henrik Walsdorff - Altsaxophon, Bela Meinberg - Piano, Ben Lehmann - Kontrabass, Oli Steidle - Drums",
+    "title": "Henrik Walsdorff Quartet",
     "start": "2027-01-16T20:00:00+01:00",
     "end": "2027-01-16T22:00:00+01:00",
     "all_day": false,
@@ -3206,7 +3206,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Henrik Walsdorff (alto sax), Bela Meinberg (piano), Ben Lehmann (double bass), Oli Steidle (drums).",
+    "description": "Henrik Walsdorff - alto sax; Bela Meinberg - piano; Ben Lehmann - double bass; Oli Steidle - drums.",
     "venue": "Alten Schweden",
     "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
     "cancelled": false,
@@ -3233,9 +3233,9 @@
     "ticket_url": null
    },
    {
-    "uid": "e64153f15a76cfcfc7e4@kinokalender",
+    "uid": "985bcb9ad344ad9f6916@kinokalender",
     "source": "echtzeitmusik",
-    "title": "Alten Schweden",
+    "title": "Henrik Walsdorff - Altsaxophon, Bela Meinberg, Ben Lehmann, Oli Steidle",
     "start": "2027-01-16T20:00:00+01:00",
     "end": "2027-01-16T22:00:00+01:00",
     "all_day": false,
@@ -3246,7 +3246,7 @@
     "note": null,
     "description": "Henrik Walsdorff - alto saxophone; Bela Meinberg - piano; Ben Lehmann - double bass; Oli Steidle - drums",
     "venue": "Alten Schweden",
-    "address": "Schwedenstraße 11A, 13357 Berlin Wedding",
+    "address": "Schwedenstraße 11A, 13357 Berlin",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
@@ -3300,7 +3300,7 @@
     "director": null,
     "country_year": null,
     "language_version": null,
-    "note": "doors 20:00, concert 20:30; suggested donation 10-15 €",
+    "note": "doors 20:00; no entry during sets; suggested donation 10-15 € at the door",
     "description": "Seiji Morimoto - electronics; Eric Wong - electronics; Magda Mayas - clavinet; Sarmen Almond - voice & electronics",
     "venue": "Experimentik",
     "address": "tik - Theater im Kino, Rigaerstraße 77, 10247 Berlin",
@@ -3322,7 +3322,7 @@
     "note": "doors 20:00, concert 20:30",
     "description": "Roberta Andersen - guitar; Niko Meinhold - piano; Tobias Schirmer - saxophone; Kay Lübke - drums",
     "venue": "PANDA platforma",
-    "address": "Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin",
+    "address": "Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8), 10435 Berlin",
     "cancelled": false,
     "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
     "ticket_url": null
@@ -6464,8 +6464,8 @@
   ]
  },
  "field-notes": {
-  "hash": "509ea091558858f57d86055a3ab61a8a8f97d9b6bdfdf967c1e0d36bab0f9ff4",
-  "updated": "2026-12-24T06:17:57.418522+01:00",
+  "hash": "8505e2741ffd1fa4eb8cbd46328f7f8e2848293076c7dc7297aea16b2d8ecc3a",
+  "updated": "2026-12-24T14:17:51.979328+01:00",
   "events": [
    {
     "uid": "4f38903e627028105d7d@kinokalender",
@@ -6483,7 +6483,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-26",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-26",
     "ticket_url": null
    },
    {
@@ -6502,7 +6502,7 @@
     "venue": "English Theatre Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/its-gonna-rain-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/its-gonna-rain-0",
     "ticket_url": null
    },
    {
@@ -6521,7 +6521,7 @@
     "venue": "Berliner Kabarett Anstalt (BKA-Theater)",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/hedda-studies-intimacy-ii",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/hedda-studies-intimacy-ii",
     "ticket_url": null
    },
    {
@@ -6540,7 +6540,7 @@
     "venue": "Lettrétage",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/sonic-borderlines-2026-listening-series-teil-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/sonic-borderlines-2026-listening-series-teil-1",
     "ticket_url": null
    },
    {
@@ -6559,7 +6559,7 @@
     "venue": "Studio DB",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/unraveling-song",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/unraveling-song",
     "ticket_url": null
    },
    {
@@ -6578,7 +6578,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-27",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-27",
     "ticket_url": null
    },
    {
@@ -6597,7 +6597,7 @@
     "venue": "Deutsche Oper Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/80-tagen-um-die-welt-2",
     "ticket_url": null
    },
    {
@@ -6616,7 +6616,7 @@
     "venue": "Metropol",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/solistenensemble-kaleidoskop-x-whatwhy-art-seoul-x-konstantin-heuer",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/solistenensemble-kaleidoskop-x-whatwhy-art-seoul-x-konstantin-heuer",
     "ticket_url": null
    },
    {
@@ -6635,7 +6635,7 @@
     "venue": "English Theatre Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/its-gonna-rain-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/its-gonna-rain-1",
     "ticket_url": null
    },
    {
@@ -6654,7 +6654,7 @@
     "venue": "Kuppelhalle silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-1",
     "ticket_url": null
    },
    {
@@ -6673,7 +6673,7 @@
     "venue": "PANDA Platforma",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/acm",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/acm",
     "ticket_url": null
    },
    {
@@ -6692,7 +6692,7 @@
     "venue": "Luisenkirche",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/luisen105-9-reulecke-muller-okuda-hall",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/luisen105-9-reulecke-muller-okuda-hall",
     "ticket_url": null
    },
    {
@@ -6711,7 +6711,7 @@
     "venue": "Deutsche Oper Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/80-tagen-um-die-welt-3",
     "ticket_url": null
    },
    {
@@ -6730,7 +6730,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-28",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-28",
     "ticket_url": null
    },
    {
@@ -6749,7 +6749,7 @@
     "venue": "Kuppelhalle silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-2",
     "ticket_url": null
    },
    {
@@ -6768,7 +6768,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-30",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-30",
     "ticket_url": null
    },
    {
@@ -6787,7 +6787,7 @@
     "venue": "Tieranatomisches Theater",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/elshan-ghasimi-reinterpretation-des-radif-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/elshan-ghasimi-reinterpretation-des-radif-3",
     "ticket_url": null
    },
    {
@@ -6806,7 +6806,7 @@
     "venue": "[NYT] art space",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/attunement",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/attunement",
     "ticket_url": null
    },
    {
@@ -6825,7 +6825,7 @@
     "venue": "Schlossplatztheater",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/future-now-4",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/future-now-4",
     "ticket_url": null
    },
    {
@@ -6844,7 +6844,7 @@
     "venue": null,
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/moving-silence-film-konzert-mit-jimi-tenor-und-marco-brosolo",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/moving-silence-film-konzert-mit-jimi-tenor-und-marco-brosolo",
     "ticket_url": null
    },
    {
@@ -6863,7 +6863,7 @@
     "venue": "exploratorium berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/serious-series-14",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/serious-series-14",
     "ticket_url": null
    },
    {
@@ -6882,7 +6882,7 @@
     "venue": "English Theatre Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/its-gonna-rain-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/its-gonna-rain-2",
     "ticket_url": null
    },
    {
@@ -6901,7 +6901,7 @@
     "venue": "ausland",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/sounding-ways-being-2-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/sounding-ways-being-2-1",
     "ticket_url": null
    },
    {
@@ -6920,7 +6920,7 @@
     "venue": "Kuppelhalle silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-3",
     "ticket_url": null
    },
    {
@@ -6939,7 +6939,7 @@
     "venue": "Kühlspot Social Club",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/hassfurther-kneer-borges",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/hassfurther-kneer-borges",
     "ticket_url": null
    },
    {
@@ -6958,7 +6958,7 @@
     "venue": "Tieranatomisches Theater",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/elshan-ghasimi-reinterpretation-des-radif-4",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/elshan-ghasimi-reinterpretation-des-radif-4",
     "ticket_url": null
    },
    {
@@ -6977,7 +6977,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-31",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-31",
     "ticket_url": null
    },
    {
@@ -6996,7 +6996,7 @@
     "venue": "Hamburger Bahnhof",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/music-many",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/music-many",
     "ticket_url": null
    },
    {
@@ -7015,7 +7015,7 @@
     "venue": "Spektral-Raumohr",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/fumdefou",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/fumdefou",
     "ticket_url": null
    },
    {
@@ -7034,7 +7034,7 @@
     "venue": "Schlossplatztheater",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/future-now-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/future-now-3",
     "ticket_url": null
    },
    {
@@ -7053,7 +7053,7 @@
     "venue": "Ida Nowhere",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/concert-no-4",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/concert-no-4",
     "ticket_url": null
    },
    {
@@ -7072,7 +7072,7 @@
     "venue": "Acker Stadt Palast",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/little-sae-transforms",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/little-sae-transforms",
     "ticket_url": null
    },
    {
@@ -7091,7 +7091,7 @@
     "venue": "ausland",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/lin-macia-zustand-d",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/lin-macia-zustand-d",
     "ticket_url": null
    },
    {
@@ -7110,7 +7110,7 @@
     "venue": "English Theatre Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/its-gonna-rain-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/its-gonna-rain-3",
     "ticket_url": null
    },
    {
@@ -7129,7 +7129,7 @@
     "venue": "exploratorium berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/serious-series-14-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/serious-series-14-0",
     "ticket_url": null
    },
    {
@@ -7148,7 +7148,7 @@
     "venue": "Hamburger Bahnhof",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/music-many-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/music-many-0",
     "ticket_url": null
    },
    {
@@ -7167,7 +7167,7 @@
     "venue": "Flutgraben e.V.",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/macro-micro-vernissage",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/macro-micro-vernissage",
     "ticket_url": null
    },
    {
@@ -7186,7 +7186,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-32",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-32",
     "ticket_url": null
    },
    {
@@ -7205,7 +7205,7 @@
     "venue": "Hamburger Bahnhof",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/music-many-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/music-many-2",
     "ticket_url": null
    },
    {
@@ -7224,7 +7224,7 @@
     "venue": "Philharmonie, Kammermusiksaal",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/klavierabend-mit-mitsuko-uchida",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/klavierabend-mit-mitsuko-uchida",
     "ticket_url": null
    },
    {
@@ -7243,7 +7243,7 @@
     "venue": "exploratorium berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/clone-serious-series-14",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/clone-serious-series-14",
     "ticket_url": null
    },
    {
@@ -7262,7 +7262,7 @@
     "venue": "Kühlspot Social Club",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/sunswept-sunday-crystal-ballroom-stories",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/sunswept-sunday-crystal-ballroom-stories",
     "ticket_url": null
    },
    {
@@ -7281,7 +7281,7 @@
     "venue": "Hamburger Bahnhof",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/music-many-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/music-many-1",
     "ticket_url": null
    },
    {
@@ -7300,7 +7300,7 @@
     "venue": "Flutgraben e.V.",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/macro-micro",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/macro-micro",
     "ticket_url": null
    },
    {
@@ -7319,7 +7319,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-33",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-33",
     "ticket_url": null
    },
    {
@@ -7338,7 +7338,7 @@
     "venue": "Kammermusiksaal der Philharmonie",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/iv-konzert-der-38-saison-von-spectrum-concerts-berlin",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/iv-konzert-der-38-saison-von-spectrum-concerts-berlin",
     "ticket_url": null
    },
    {
@@ -7357,7 +7357,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-34",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-34",
     "ticket_url": null
    },
    {
@@ -7376,7 +7376,7 @@
     "venue": "Akademie der Künste, Hanseatenweg",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/music-frame",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/music-frame",
     "ticket_url": null
    },
    {
@@ -7395,7 +7395,7 @@
     "venue": "Pierre Boulez Saal",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/they-have-waited-long-enough-works-soprano-and-string-quartet",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/they-have-waited-long-enough-works-soprano-and-string-quartet",
     "ticket_url": null
    },
    {
@@ -7414,7 +7414,7 @@
     "venue": "KM28",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/jae-shin-and-jared-redmond",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/jae-shin-and-jared-redmond",
     "ticket_url": null
    },
    {
@@ -7433,7 +7433,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-35",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-35",
     "ticket_url": null
    },
    {
@@ -7452,7 +7452,7 @@
     "venue": "20nine30 at Ölbergkirche",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/vertixe-sonora-percussion-quartet",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/vertixe-sonora-percussion-quartet",
     "ticket_url": null
    },
    {
@@ -7471,7 +7471,7 @@
     "venue": "PANDA Platforma",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/ikr-i-know-ruins",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/ikr-i-know-ruins",
     "ticket_url": null
    },
    {
@@ -7490,7 +7490,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-36",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-36",
     "ticket_url": null
    },
    {
@@ -7509,7 +7509,7 @@
     "venue": "Deutsche Oper Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-4",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/80-tagen-um-die-welt-4",
     "ticket_url": null
    },
    {
@@ -7528,7 +7528,7 @@
     "venue": "exploratorium berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/new-schlippenbach-trio-winterreise-2026",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/new-schlippenbach-trio-winterreise-2026",
     "ticket_url": null
    },
    {
@@ -7547,7 +7547,7 @@
     "venue": "FELD Theater für junges Publikum",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/monsterama-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/monsterama-2",
     "ticket_url": null
    },
    {
@@ -7566,7 +7566,7 @@
     "venue": "Flutgraben e.V.",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/macro-micro-performances",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/macro-micro-performances",
     "ticket_url": null
    },
    {
@@ -7585,7 +7585,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-37",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-37",
     "ticket_url": null
    },
    {
@@ -7604,7 +7604,7 @@
     "venue": "Sophienkirche",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/my-hearts-highlands",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/my-hearts-highlands",
     "ticket_url": null
    },
    {
@@ -7623,7 +7623,7 @@
     "venue": "KUKUMU",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/nexus-28",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/nexus-28",
     "ticket_url": null
    },
    {
@@ -7642,7 +7642,7 @@
     "venue": "World in a Room",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/inselkonzert-mit-4-solos",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/inselkonzert-mit-4-solos",
     "ticket_url": null
    },
    {
@@ -7661,7 +7661,7 @@
     "venue": "Akademie der Künste, Hanseatenweg",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/love-diversity",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/love-diversity",
     "ticket_url": null
    },
    {
@@ -7680,7 +7680,7 @@
     "venue": "20nine30 ehem. / fmr. Ölbergkirche",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/schreien-screaming-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/schreien-screaming-0",
     "ticket_url": null
    },
    {
@@ -7699,7 +7699,7 @@
     "venue": "silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/kontext-pres-rezzett-ludwig-wandinger",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/kontext-pres-rezzett-ludwig-wandinger",
     "ticket_url": null
    },
    {
@@ -7718,7 +7718,7 @@
     "venue": "Kühlspot Social Club",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/van-huffel-kneer-dimitriadis-henkel-sundland-schroteler",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/van-huffel-kneer-dimitriadis-henkel-sundland-schroteler",
     "ticket_url": null
    },
    {
@@ -7736,8 +7736,8 @@
     "description": null,
     "venue": "UdK Berlin",
     "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/verschoben-auf-april-27-abschluss-mykhailo-chedryk",
+    "cancelled": true,
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/verschoben-auf-april-27-abschluss-mykhailo-chedryk",
     "ticket_url": null
    },
    {
@@ -7756,7 +7756,7 @@
     "venue": "FELD Theater für junges Publikum",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/monsterama-3",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/monsterama-3",
     "ticket_url": null
    },
    {
@@ -7775,7 +7775,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-38",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-38",
     "ticket_url": null
    },
    {
@@ -7794,7 +7794,7 @@
     "venue": "Kuppelhalle silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/30-jahre-domizil-records",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/30-jahre-domizil-records",
     "ticket_url": null
    },
    {
@@ -7813,7 +7813,7 @@
     "venue": "Akademie der Künste, Hanseatenweg",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/love-diversity-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/love-diversity-0",
     "ticket_url": null
    },
    {
@@ -7832,7 +7832,7 @@
     "venue": "FAHRBEREITSCHAFT – teilelager",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/reading-music-repeat",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/reading-music-repeat",
     "ticket_url": null
    },
    {
@@ -7851,7 +7851,7 @@
     "venue": "Acker Stadt Palast",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/empty",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/empty",
     "ticket_url": null
    },
    {
@@ -7870,7 +7870,7 @@
     "venue": "Galerie ADAMA",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/alexander-frangenheim-x-jung-jae-kim",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/alexander-frangenheim-x-jung-jae-kim",
     "ticket_url": null
    },
    {
@@ -7889,7 +7889,7 @@
     "venue": "exploratorium berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/rts-claudia-risch-anais-tuerlinckx-wolfgang-schliemann",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/rts-claudia-risch-anais-tuerlinckx-wolfgang-schliemann",
     "ticket_url": null
    },
    {
@@ -7908,7 +7908,7 @@
     "venue": "FAHRBEREITSCHAFT – teilelager",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/reading-music-repeat-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/reading-music-repeat-0",
     "ticket_url": null
    },
    {
@@ -7927,7 +7927,7 @@
     "venue": "FELD Theater für junges Publikum",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/monsterama-4",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/monsterama-4",
     "ticket_url": null
    },
    {
@@ -7946,7 +7946,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-39",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-39",
     "ticket_url": null
    },
    {
@@ -7965,7 +7965,7 @@
     "venue": "Acker Stadt Palast",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/empty-0",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/empty-0",
     "ticket_url": null
    },
    {
@@ -7984,7 +7984,7 @@
     "venue": "Tischlerei der Deutschen Oper Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/jazz-lyrics-special-mit-tom-hickox",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/jazz-lyrics-special-mit-tom-hickox",
     "ticket_url": null
    },
    {
@@ -8003,7 +8003,7 @@
     "venue": "Lettrétage",
     "address": null,
     "cancelled": true,
-    "url": "https://www.field-notes.berlin/kalender/abgesagt-sonic-borderlines-2026-listening-series-teil-2",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/abgesagt-sonic-borderlines-2026-listening-series-teil-2",
     "ticket_url": null
    },
    {
@@ -8022,7 +8022,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-40",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-40",
     "ticket_url": null
    },
    {
@@ -8041,7 +8041,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-41",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-41",
     "ticket_url": null
    },
    {
@@ -8060,7 +8060,7 @@
     "venue": "silent green",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/mink-pres-return-sender",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/mink-pres-return-sender",
     "ticket_url": null
    },
    {
@@ -8079,7 +8079,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-42",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-42",
     "ticket_url": null
    },
    {
@@ -8098,7 +8098,7 @@
     "venue": "after - community space for audiophile listening",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/listening-session-gamut-incs-new-album-music-air",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/listening-session-gamut-incs-new-album-music-air",
     "ticket_url": null
    },
    {
@@ -8117,7 +8117,7 @@
     "venue": "Theater im Delphi",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/widmann-kammerkonzert",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/widmann-kammerkonzert",
     "ticket_url": null
    },
    {
@@ -8136,7 +8136,7 @@
     "venue": "Philharmonie, Kammermusiksaal",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker",
     "ticket_url": null
    },
    {
@@ -8155,7 +8155,7 @@
     "venue": "TIK-Theater im Kino (Nord)",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/experimentik-99",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/experimentik-99",
     "ticket_url": null
    },
    {
@@ -8174,7 +8174,7 @@
     "venue": "PANDA Platforma",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/schlippenbachwalsdorff-quartett-1",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/schlippenbachwalsdorff-quartett-1",
     "ticket_url": null
    },
    {
@@ -8193,7 +8193,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-43",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-43",
     "ticket_url": null
    },
    {
@@ -8212,7 +8212,7 @@
     "venue": "Institut francais Berlin, Maison de France",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/ohrknacker-betsy-jolas-trio-catch",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/ohrknacker-betsy-jolas-trio-catch",
     "ticket_url": null
    },
    {
@@ -8231,7 +8231,7 @@
     "venue": "Galerie im Saalbau",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-44",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/neukolln-oliwa-sonic-portrait-44",
     "ticket_url": null
    },
    {
@@ -8250,11 +8250,11 @@
     "venue": "Haus der Kulturen der Welt",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/cantadoras-ii-derya-yildirim",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/cantadoras-ii-derya-yildirim",
     "ticket_url": null
    },
    {
-    "uid": "2ef4c80b2ac89fc830a6@kinokalender",
+    "uid": "8eb66f83c2cb71107b08@kinokalender",
     "source": "field-notes",
     "title": "untergrün #00048",
     "start": "2026-12-18T20:00:00+01:00",
@@ -8266,314 +8266,10 @@
     "language_version": null,
     "note": null,
     "description": null,
-    "venue": null,
-    "address": "Kastanienallee 77 10435 Berlin",
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/untergrun-00048",
-    "ticket_url": null
-   },
-   {
-    "uid": "c32d0ce67381952279c3@kinokalender",
-    "source": "field-notes",
-    "title": "SONIC SHIFT",
-    "start": "2026-12-19T12:00:00+01:00",
-    "end": "2026-12-19T14:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Cybernetic Relations and Generative Sound",
-    "venue": "Kapelle99",
-    "address": "Boxhagener Straße 99 10245 Berlin",
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/sonic-shift",
-    "ticket_url": null
-   },
-   {
-    "uid": "728b9a0465df4914ae31@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-19T17:00:00+01:00",
-    "end": "2026-12-19T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
+    "venue": "Kastanienallee 77 10435 Berlin",
     "address": null,
     "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-45",
-    "ticket_url": null
-   },
-   {
-    "uid": "16c6b8306c356ae2ac1c@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-20T17:00:00+01:00",
-    "end": "2026-12-20T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-46",
-    "ticket_url": null
-   },
-   {
-    "uid": "97cdc8458c355171fc6e@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-21T17:00:00+01:00",
-    "end": "2026-12-21T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-47",
-    "ticket_url": null
-   },
-   {
-    "uid": "a133e190aa3a83c2befd@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-22T17:00:00+01:00",
-    "end": "2026-12-22T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-48",
-    "ticket_url": null
-   },
-   {
-    "uid": "8c3064ef85b726403fd4@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-23T17:00:00+01:00",
-    "end": "2026-12-23T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-49",
-    "ticket_url": null
-   },
-   {
-    "uid": "d4cba2a38500fe921aac@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-24T17:00:00+01:00",
-    "end": "2026-12-24T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-50",
-    "ticket_url": null
-   },
-   {
-    "uid": "e9efe44a990487e59dbd@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-25T17:00:00+01:00",
-    "end": "2026-12-25T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-51",
-    "ticket_url": null
-   },
-   {
-    "uid": "514ad59ec05b074b35a2@kinokalender",
-    "source": "field-notes",
-    "title": "Olivier Messiaen: La Nativité du Seigneur",
-    "start": "2026-12-25T17:00:00+01:00",
-    "end": "2026-12-25T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Neuf méditations pour orgue (1936)",
-    "venue": "Kaiser- Friedrich-Gedächtniskirche",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/olivier-messiaen-la-nativite-du-seigneur",
-    "ticket_url": null
-   },
-   {
-    "uid": "3a8480877fd33512a82c@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-26T17:00:00+01:00",
-    "end": "2026-12-26T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-52",
-    "ticket_url": null
-   },
-   {
-    "uid": "ecde742c590474e5a4de@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-27T17:00:00+01:00",
-    "end": "2026-12-27T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-53",
-    "ticket_url": null
-   },
-   {
-    "uid": "1db461fa0280cff5b7e4@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-28T17:00:00+01:00",
-    "end": "2026-12-28T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-54",
-    "ticket_url": null
-   },
-   {
-    "uid": "2b65442f8f638b17fcd4@kinokalender",
-    "source": "field-notes",
-    "title": "Improvisation and the Reimagining of Classical Traditions",
-    "start": "2026-12-28T20:30:00+01:00",
-    "end": "2026-12-28T22:30:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": "Kühlspot Social Club",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/improvisation-and-reimagining-classical-traditions",
-    "ticket_url": null
-   },
-   {
-    "uid": "08e2d435be559c1103e0@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-29T17:00:00+01:00",
-    "end": "2026-12-29T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-55",
-    "ticket_url": null
-   },
-   {
-    "uid": "ec0bc094859e74355542@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-30T17:00:00+01:00",
-    "end": "2026-12-30T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-56",
-    "ticket_url": null
-   },
-   {
-    "uid": "0fd0749b380a07dd00cb@kinokalender",
-    "source": "field-notes",
-    "title": "Neukölln. Oliwa. Sonic Portrait.",
-    "start": "2026-12-31T17:00:00+01:00",
-    "end": "2026-12-31T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Soundinstallation by Bea Targosz and Marcin Dymiter",
-    "venue": "Galerie im Saalbau",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-57",
+    "url": "https://www.field-notes.berlin/index%2Ephp/kalender/untergrun-00048",
     "ticket_url": null
    },
    {
@@ -8683,7 +8379,7 @@
     "country_year": null,
     "language_version": null,
     "note": null,
-    "description": "Unerhörte Musik",
+    "description": null,
     "venue": "Berliner Kabarett Anstalt (BKA-Theater)",
     "address": null,
     "cancelled": false,
@@ -8707,6 +8403,25 @@
     "address": null,
     "cancelled": false,
     "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-63",
+    "ticket_url": null
+   },
+   {
+    "uid": "8a9aefbcc39f5daac9a9@kinokalender",
+    "source": "field-notes",
+    "title": "LICHTWESEN",
+    "start": "2027-01-06T19:00:00+01:00",
+    "end": "2027-01-06T21:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "Electronic Music with Liquid Light Projection",
+    "venue": "Reformationskirche Moabit",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/lichtwesen",
     "ticket_url": null
    },
    {
@@ -8881,25 +8596,6 @@
     "ticket_url": null
    },
    {
-    "uid": "f173fcbd3a89e2a66927@kinokalender",
-    "source": "field-notes",
-    "title": "Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe",
-    "start": "2027-01-12T20:00:00+01:00",
-    "end": "2027-01-12T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "Auf Einladung der Berliner Philharmoniker",
-    "venue": "Philharmonie, Kammermusiksaal",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe",
-    "ticket_url": null
-   },
-   {
     "uid": "38ddf070d0e64f46f108@kinokalender",
     "source": "field-notes",
     "title": "Sampling: Aktuelle Werke für Percussion und Live-Elektronik",
@@ -8916,6 +8612,25 @@
     "address": null,
     "cancelled": false,
     "url": "https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik",
+    "ticket_url": null
+   },
+   {
+    "uid": "f173fcbd3a89e2a66927@kinokalender",
+    "source": "field-notes",
+    "title": "Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe",
+    "start": "2027-01-12T20:00:00+01:00",
+    "end": "2027-01-12T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "Auf Einladung der Berliner Philharmoniker",
+    "venue": "Philharmonie, Kammermusiksaal",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe",
     "ticket_url": null
    },
    {
@@ -9166,25 +8881,6 @@
     "ticket_url": null
    },
    {
-    "uid": "b9efda107f5ecee99761@kinokalender",
-    "source": "field-notes",
-    "title": "Sonic Borderlines – Listening Series 2026 concert part 2",
-    "start": "2027-01-17T17:00:00+01:00",
-    "end": "2027-01-17T19:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "New Performance Practice with Cross-Listening",
-    "venue": "Lettrétage",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/sonic-borderlines-listening-series-2026-concert-part-2",
-    "ticket_url": null
-   },
-   {
     "uid": "df69814aa9ba2c729fb4@kinokalender",
     "source": "field-notes",
     "title": "Neukölln. Oliwa. Sonic Portrait.",
@@ -9201,6 +8897,25 @@
     "address": null,
     "cancelled": false,
     "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-74",
+    "ticket_url": null
+   },
+   {
+    "uid": "b9efda107f5ecee99761@kinokalender",
+    "source": "field-notes",
+    "title": "Sonic Borderlines – Listening Series 2026 concert part 2",
+    "start": "2027-01-17T17:00:00+01:00",
+    "end": "2027-01-17T19:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": "New Performance Practice with Cross-Listening",
+    "venue": "Lettrétage",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/sonic-borderlines-listening-series-2026-concert-part-2",
     "ticket_url": null
    },
    {
@@ -9242,6 +8957,25 @@
     "ticket_url": null
    },
    {
+    "uid": "e67fa440bcab49be7dfb@kinokalender",
+    "source": "field-notes",
+    "title": "MAM test kitchen #6",
+    "start": "2027-01-19T20:00:00+01:00",
+    "end": "2027-01-19T22:00:00+01:00",
+    "all_day": false,
+    "series": null,
+    "director": null,
+    "country_year": null,
+    "language_version": null,
+    "note": null,
+    "description": null,
+    "venue": "Konzerthaus Berlin, Werner-Otto-Saal",
+    "address": null,
+    "cancelled": false,
+    "url": "https://www.field-notes.berlin/kalender/mam-test-kitchen-6",
+    "ticket_url": null
+   },
+   {
     "uid": "b62ea504346fb7431752@kinokalender",
     "source": "field-notes",
     "title": "Duo Klexs | ABSURDITÄT",
@@ -9258,25 +8992,6 @@
     "address": null,
     "cancelled": false,
     "url": "https://www.field-notes.berlin/kalender/duo-klexs-absurditat",
-    "ticket_url": null
-   },
-   {
-    "uid": "e67fa440bcab49be7dfb@kinokalender",
-    "source": "field-notes",
-    "title": "MAM test kitchen #6",
-    "start": "2027-01-19T20:00:00+01:00",
-    "end": "2027-01-19T22:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": "grünen",
-    "venue": "Konzerthaus Berlin, Werner-Otto-Saal",
-    "address": null,
-    "cancelled": false,
-    "url": "https://www.field-notes.berlin/kalender/mam-test-kitchen-6",
     "ticket_url": null
    },
    {
