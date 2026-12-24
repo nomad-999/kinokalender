@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[zechteitmusik](https://www.echtzeitmusik.de/index.php)
+[sikmutzeitech](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 23. | 12. | 26 | | | Frankfurter Allee 23, 10247 Berlin | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| YSY Bar | | | | | | Bruno Bode (alto sax) Jojo Mann (guitar) by donation, suggested 10-20€ | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 23. | 12. | 26 | | | Köpenicker Straße 147 10997 Berlin Kreuzberg (Hinterhof 1. Etage) | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=67) [*web\_asset*](http://morphinerecords.com/) [*place*](https://www.google.com/maps/place/K%C3%B6penicker+Str.+147,+10997+Berlin/@52.5066092,13.4263888,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e37eb757f0f:0xae63399f6455b1c!8m2!3d52.506606!4d13.4289637!16s%2Fg%2F11cpnlvgz0) |
-| [Morphine Raum](https://www.echtzeitmusik.de/index.php?page=venue&id=67) | | | | | | Fat Cat and Drunk Mouse - Live Recording Masahiko Ueji - piano Hui-Chun Lin - cello. Fat Cat and Drunk Mouse is the musical adventure of Hui-Chun Lin (cello, Taiwan) and Masahiko Ueji (piano, Japan). Their first encounter took place in Berlin-Neukölln – an intuitive dialogue of sound and movement through free improvisation. 10 - 15 Euro. Doors at 8pm | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 27. | 12. | 26 | | | Weichselstraße 49 12045 Berlin Neukölln | | |
 | | | | | | --- | --- | | Sunday | 14.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=21) [*web\_asset*](http://www.ohrenhoch.org/) [*place*](http://maps.google.com/maps?f=q&hl=de&geocode=&q=weichselstr.+49,+Berlin&sll=37.0625,-95.677068&sspn=38.41771,75.322266&ie=UTF8&z=16&iwloc=addr) |
 | [ohrenhoch](https://www.echtzeitmusik.de/index.php?page=venue&id=21) | | | | | | SOUNDGALLERY - ohrenhoch-Sonntage - ohrenhoch-Kids durchgehend 14:00 - 21:00 Uhr "Superfrösche und Kröten Music" (Superfrogs and Toad Music) von den ohrenhoch-Kids 2012 in Kooperation mit dem Museum für Naturkunde Berlin "Regenwurmstadt & Maulwurfgarten" (Rainworm City & Mole Garden) von den ohrenhoch-Kids 2009 http://www.ohrenhoch.org/de/ohrenhochkids.html | | |

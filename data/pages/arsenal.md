@@ -25,9 +25,9 @@ Magical History Tour –  freeze frames, photographs, and photo-films
 
 transmediale RFC 40 – 40 years of transmediale
 
-Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
-
 Flipbook cinema – Program for Children
+
+Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
 CTM Festival 2027 – „Process...ing“
 
@@ -68,24 +68,9 @@ Next month
 
 Reset filters
 
-## Found 73 results
+## Found 72 results
 
-* Wed 23.12. 19:30
-+ Fri 25.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [The Shop Around the Corner](https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around-the-corner-6122/)
-
-Ernst Lubitsch USA 1940
-
-35 mm Original version with German subtitles 97 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9835)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-shop-around-the-corner-6122/calendar.ics)
 * Fri 25.12. 17:00
-+ Wed 23.12. 19:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -235,6 +220,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9846)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/some-like-it-hot-6144/calendar.ics)
 * Fri 01.01. 17:00
++ Sat 02.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
 

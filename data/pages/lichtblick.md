@@ -193,12 +193,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 
 heute:
 
-#### Mi 23.12.
-
-keine Vorstellung
-
----
-
 #### Do 24.12.
 
 keine Vorstellung
