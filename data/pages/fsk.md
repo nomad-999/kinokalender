@@ -1,12 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Do., 24. 12.
-
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 18:30
-* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 19:00
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
-
 ### Fr., 25. 12.
 
 * [I Am Martin Parr](https://fsk-kino.peripherfilm.de/i-am-martin-parr/ "Zur Filmseite: I Am Martin Parr") 13:30

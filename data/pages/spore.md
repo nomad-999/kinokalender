@@ -838,4 +838,36 @@ All ages welcome
 in English
 public](https://spore-initiative.org/en/programming/participate/spore-hosts-soil-assembly-4)
 
+## Sunday, 24. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sun 24.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sun 24.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sun 24.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
 undefined

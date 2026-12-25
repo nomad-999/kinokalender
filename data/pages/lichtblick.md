@@ -193,12 +193,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 
 heute:
 
-#### Do 24.12.
-
-keine Vorstellung
-
----
-
 #### Fr 25.12.
 
 keine Vorstellung
@@ -1163,6 +1157,8 @@ Tickets](https://lichtblick-kino.org/die-ideen/)
 [20:30
 
 Jeder Acker, jede Fabrik
+
+Ideen für eine notwendige Revolution
 
 in Anwesenheit der Filmemacherin Johanna Schellhagen
 

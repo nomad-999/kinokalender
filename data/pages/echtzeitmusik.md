@@ -32,6 +32,11 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Improvisation and the Reimagining of Classical Traditions Set 1: Isabel Anders - Piano Solo: „24 IMPROVISED PRÉLUDES" 24 IMPROVISED PRÉLUDES is a cycle of 24 solo piano improvisations inspired by the composer Alexander Scriabin. Marked by a distinctly composed character, the preludes are characterized by harmonic ambiguity, color, and expressive intensity. Pages in different colors provide a framework reflecting the character of each section. The cycle unfolds in three parts: an opening, a central section, and a final group of preludes. From the central section onward, the atmosphere becomes increasingly intense. Rhythmic pulse and sharp accentuation emerge, creating a sense of urgency and dramatic expression. Set 2: Julia Biłat - Cello Solo: „Absolutely disgraceful XXX” Julia Biłat improvises intense musical forms in which sound and performative presence become inseparable. She expands the cello through voice and movement, and for this project she combines her own work with the late 20th-century cello repertoire, building a bridge between improvisation, performance, and the European classical music tradition. By uniting her various influences, she furthers the ongoing renaissance of the cello as an instrument open to new approaches, techniques, styles and improvisation. Music: Britten, Penderecki, Saariaho, Biłat This project is supported by the GEMA Stiftung. | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 29. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Tuesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Strange Loops - A series of concerts dedicated to performances which employ feedback as a creative device vol II, featuring: Edith Steyer sax, speaker Isaac Ray electronics, voice, poetry Peter Strickmann objects, winds, table [live visuals by DMITD] Artist Info: Edith Steyer https://www.edith-steyer.de/ Isaac Ray https://www.youtube.com/watch?v=OxAmuS3uA0g Peter Strickmann https://peterstrickmann.info/ DMITD https://www.instagram.com/dmitd/ doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 29. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | SPATZ Tobias Delius - tenor sax, clarinet Declan Forde - piano Jonas Westergaard - double bass Steve Heather - drums https://alterschwedewedding.de/ https://jazzassi.de/ Donations sliding scale 10-20 Euro | | |
@@ -49,7 +54,12 @@
 | | | | | | | | | |
 | | 31. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Thursday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS: Full program very soon! Dog Plug + Mazen Kerbaj - trumpet, crackle synth, toys, electronics Maurice Louca - keyboard, electronics Tony Elieh - bass, electronics Samuel Hall - drums PAS Cover Band: line-up soon Polivoks trio plays live dance music: Samuel Hall - drums Adam Asnan - polivoks Alexander Markvart - polivoks duo: Lorena Izquierdo - voice, actions Axel Dörner - trumpet, electronics duo: Matthias Koole - guitar Marina Cyrino - flutes BUSÆXUS: Dr.Nexus - voice Marcello S. Busato - drums + DJ`s: DJ Coco Batata DJ I. L. F. 3 different locations in PAS for you: One main stage with concert and DJ-s Second secret room with also live music and karaoke party Third location as food and talking room with cozy atmosphere and comfortable spots + exhibition and more. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
+| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Silvester 2027 at PAS Hey dear Friends and Berliners! Again we open PAS to celebrate the New 2027 Year. Come to us for a cozy party and great PAS atmosphere! Doors, exhibition, music, food open at 17:00 TICKETS: https://www.eventim-light.com/de/a/6581d04b7b600262a66d60f8/e/6b2d424977bf2695673aaabf Main stage (Black Room) schedule: 17:00 - 18:20 DJ LG Soul 18:20 - 18:50 Lorena Izquierdo (voice action) & Axel Dörner (trumpet, electronics) 18:50 - 19:20 ICNISP+: Matthias Koole (guitar), Marina Cyrino (flutes), Kaffe Matthews (electronics) 19:20 - 19:50 Zone Null+: Burkhard Beins (bass, electronics), Tony Elieh (bass), Carina Khorkhordina (trumpet) 19:50 - 20:10 BUSÆXUS: Dr.Nexus (voice) & Marcello S. Busato (drums) 20:10 - 20:50 DJ Jack & Louise 20:50 - 21:40 Dog Plug+: Mazen Kerbaj (trumpet, crackle synth, toys, electronics), Maurice Louca (keyboard, electronics), Tony Elieh (bass), Samuel Hall (drums) 21:40 - 22:10 Polivoks trio: Samuel Hall (drums), Adam Asnan (polivoks), Alexander Markvart (Polivoks) 21:10 - 22:30 Sir Black (few rap songs) 22:30 - 23:30 PAS Band: Quentin Tolimieri (piano), Joey Gavin (guitar), Boudewijn Verduin (guitar), Lasha Goginashvili (guitar), Barbarella (voice), Marcello S. Busato (drums), Alexander Markvart (bass), Stas Makovsky (synth), pani smuta (voice), Lorena Izquierdo (voice), Victoria (voice) and... 23:30 - 00:00 DJ Adam Asnan 00:00 - 01:30 DJ Coco Batata 01:30 - 03:00 DJ I. L. F. 03:00 - 04:00 DJ Cyclophren Karaoke room (T1): Opens at 23:20, self made Karaoke choose your song! Residency Space (White Room): open from 17:00 for food, chill and exhibition. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 31. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Thursday | 18.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Richten25Â´s annual NYE party. THIS IS AN RSVP ONLY EVENT, PLEASE EMAIL US at odamusik@gmail.com acts: Trio Larghissimo (Okuda, Hatipoglu, Virtaranta) Musica de Caballeros Max Arsava Alexander Kranabetter & Margaret Unknown Chris Pitsiokos & Raiga Hayashi DJ krispelclear Doors at 18h. What happens after is anyoneÂ´s guess. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
@@ -57,9 +67,19 @@
 | Alter Schwede | | | | | | VOODOO CHILD (Woodstock Rock) IT/USA Matteo Amadei – guitar / Tamar Iberri – vocal, keyboards Degian – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 02. | 01. | 27 | | | Jonasstraße 1, 12053 | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe HertensteinÂ´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
 | [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag Luca Atzori - overtone singing, ambient (IT) Mica Bloom - guitar, objects, experimental music (BER/IT) Amy & Her Quiet Experiments - vocals, electronics, improvised ambient (JP/BER) Poko Cox (DJ-Set) Donation Based. Doors: 19:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 05. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Tuesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Pitsiokos/Warelis/Rameau Chris Pitsiokos: alto saxophone Marta Warelis: piano/synth Emile Rameu: drums 2 sets doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 05. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
@@ -97,6 +117,11 @@
 | Alter Schwede | | | | | | HANNELORE (Pop/Rock/Jazz/Death Metal) Catherine Lorent – vocal, drums Tom Früchtl – guitar https://hnnnelore.com/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 09. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | Simon Chmel Quartet Max Diller – Trompete, Flügelhorn Enrico Olivanti – Gitarre Johannes Schauer – Bass Simon Chmel – Schlagzeug Presented by Pepp-Music | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 10. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
@@ -120,6 +145,11 @@
 | | 14. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 15. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | CÂ´mon³ Jasper Stadhauders - guitar Rieko Okuda - keys Christian Marien - drums Presented by Pepp-Music | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 16. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |
@@ -157,6 +187,11 @@
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | KARMELGEBACH Roberta Andersen - guitar Niko Meinhold - piano Tobias Schirmer - saxophone Kay Lübke - drums doors: 20:00 concert: 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 23. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | Igor Osypov IV Igor Osypov — Gitarre, Sampler Vinicius Cajado — Bass Philip Dornbusch — Schlagzeug Asger Nissen — Saxophon Ein Abend voller improvisierter Musik, gitarrengetriebener Klangforschung und unvorhersehbarer musikalischer Territorien. Presented by Pepp-Music | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 23. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Camatta/ Van Huffel & Mixed Martial Arts Set 1: Camatta/ Van Huffel Peter Van Huffel - saxophone Simon Camatta - drums Set 2: Mixed Martial Arts Lina Allemano - trumpet Matthias Müller - trombone Ulf Mengersen - double bass | | |
@@ -180,6 +215,11 @@
 | | 29. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | DROP Ralf Pel – guitar, electronics Marcel Wältermann – drums Jana Weiz – sax https://www.drop-berlin.de/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 29. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | GALLIUM CUT Axel Zajac - 8-string guitar Valentin Schuster - drums As liquid as they are powerful and as agile as they are widespread, Gallium Cut are a duo consisting of two individuals deeply rooted and experienced with improvisational music. With the added vocabulary and knowledge of a broad spectrum of modern metal styles, their live performances result in one of the most flexible and energetic improvised experiences imaginable. Presented by Pepp-Music | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 29. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
