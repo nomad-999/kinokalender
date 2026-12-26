@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
+[echsikzmueitt](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -67,6 +67,11 @@
 | Alter Schwede | | | | | | VOODOO CHILD (Woodstock Rock) IT/USA Matteo Amadei – guitar / Tamar Iberri – vocal, keyboards Degian – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 01. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Friday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Neujahrskonzert Set 1: Els Vandeweyer (SOLO) - trash guitar, monochord, percussion Set 2: SORB Edith Steyer – clarinet Rieko Okuda – piano Isabel Rößler – double bass Sofia Borges – percussion | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 02. | 01. | 27 | | | Jonasstraße 1, 12053 | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe HertensteinÂ´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
@@ -122,9 +127,19 @@
 | Little Stage Club | | | | | | Simon Chmel Quartet Max Diller – Trompete, Flügelhorn Enrico Olivanti – Gitarre Johannes Schauer – Bass Simon Chmel – Schlagzeug Presented by Pepp-Music | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 09. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | DEJAN TERZIĆ „AXIOM“ Chris Speed - saxophone Bojan Zulfikarpašić - piano Matt Penman - double bass Dejan Terzic - drums, compositions “...With their perfect balance between melodic and more complex sections, Terzić’s compositions alone create uninterrupted arcs of tension. Like him, his partners also demonstrate a strong instinct for finely detailed interaction. The individual artistic drive of everyone involved makes Axiom stand out clearly from the competition.” ( FAZ) Eigenveranstaltung von Dejan Terzic | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 10. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 10. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Sunday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Sassoon/ Schubert & Roder/ Rupp Set 1: Frank Paul Schubert - saxophone & Julie Sassoon - piano Set 2: Olaf Rupp - guitar & Jan Roder - double bass | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 11. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
@@ -142,6 +157,11 @@
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | DIE ENTTÄUSCHUNG Rudi Mahall - clarinet, bass clarinet Axel Dörner - trumpet Jan Roder - bass Kasper Tom - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 13. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Sáez/Rößler/Fischer Sandro Sáez - piano Isabel Rößler - double bass Florian Fischer - drums Sáez/Rößler/Fischer is a Berlin-based trio featuring Sandro Sáez (piano), Isabel Rößler (bass), and Flo Fischer (drums). Drawing on influences from jazz and new music, the trio creates a music of its own, unfolding through improvisation, interplay, and the curiosity to explore the unknown. https://boomslangrecords.bandcamp.com/album/abstract-emotions https://now-ezz-thetics.bandcamp.com/album/die-unwucht https://isabelroessler.bandcamp.com/album/obsidian | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 14. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
@@ -150,6 +170,11 @@
 | | 15. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | CÂ´mon³ Jasper Stadhauders - guitar Rieko Okuda - keys Christian Marien - drums Presented by Pepp-Music | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 15. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Friday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Astrup/ Szymonik/ Steidle Liam Szymonik - alto saxophone Jakob Astrup - guitar Oli Steidle - drums https://on.soundcloud.com/MPtsFmA5EjdZrv9slQ https://on.soundcloud.com/H5N4dJqu46UbyqIhbf | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 16. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |
@@ -177,6 +202,11 @@
 | Alter Schwede | | | | | | EEDEN x BIGGER PICTURE Pip van Eeden – guitar Irma Neumüller – vocal Tobias Bech Lauesen – trumpet https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 17. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Sunday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Set 1: Seidel/ Schmolling/ Lin Hui-Chun Lin - cello Wolfgang Seidel - synthesizer, drums Marc Schmolling - piano Set 2: Kühne/ Reulecke/ Möller/ Volkmann Almut Kühne - voice Luise Volkmann - saxophone Ingo Reulecke - dance Wieland Möller - drums | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 20. | 01. | 27 | | | tik - Theater im Kino, Rigaerstraße 77, 10247 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=58) [*web\_asset*](https://www.experimentik.com/) [*place*](https://www.google.de/maps/place/TiK+Nord/@52.51672,13.4622513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84e604906074d:0x3832ecf90372b254!8m2!3d52.51672!4d13.46444?hl=en) |
 | [Experimentik](https://www.echtzeitmusik.de/index.php?page=venue&id=58) | | | | | | Experimentik #100 !! 2 x duo: Seiji Morimoto - electronics Eric Wong - electronics Magda Mayas - clavinet Sarmen Almond - voice & electronics doors: 20:00 | concert: 20:30 \*no entry during sets admission: suggested donation 10-15 € at the door | | |
@@ -200,6 +230,11 @@
 | | 24. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
 | | | | | | --- | --- | | Sunday | 15.00 | | | | | | |
 | Industriesalon Schöneweide | | | | | | Basement Berlin Silke Eberhard - alto saxophone, bass clarinet Gebhard Ullmann - tenor saxophone Jerome Bugnon - trombone Igor Spalatti - bass Mia Ohlmeier - drums Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 25. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
+| | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
+| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Set 1: Turnbull/Sundland Joss Turnbull - percussion & electronics Dan Peter Sundland - bass & voice Turnbull/Sundland is the meeting of two strong creative improvisers on their respective electroacoustic instruments; Joss Turnbull on his integrated percussion- and electronics sound world and Dan Peter Sundland on his expanded concept of electric bass. The convergence of these expressions is a deep and energetic journey through a rich tapestry of textural exchanges and percussive statements, where percussion, bass, electronics and voices weave together and come apart as naturally and powerfully as water flowing Set 2: Bachmann/ Fischer/ Schick Ignaz Schick - alto saxophone Leo Bachmann - tuba Flo Fischer - drums Dieses Trio ist eine Wiedervereinigung der beiden Musiker Leo Bachmann und Ignaz Schick nachdem sie vor 30 Jahren intensiv in Berlin zusammen gearbeitet haben. Ergänzt durch den Schlagzeuger Flo Fischer ergibt sich ein spannendes Trio das zwischen kammermusiklaischer Improvisation und zeitgenössischem Jazz oszilliert. Die ungewöhnliche Besetzung von Tuba und Altsaxophon mit Schlagzeug verspricht spannende Klangfarben und rhythmisch präzise Interaktionen. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 27. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |

@@ -6,18 +6,6 @@ Titel, Sprache
 
 Regisseur\*in
 
-Fr. 25.12.
-
-20:00 Uhr
-
-## **Betriebs­fe­ri­en – *З НОВИМ*** ***РОКОМ!***
-
-Mehr Infos
-
-[Alle Termine](https://kino-krokodil.de/film/betriebsferien-%d0%b7-%d0%bd%d0%be%d0%b2%d0%b8%d0%bc-%d1%80%d0%be%d0%ba%d0%be%d0%bc/)
-
-Vom 21. Dezem­ber bis zum 2. Janu­ar bleibt unser Kino geschlos­sen. Wir wün­schen fro­he Festtage!
-
 Sa. 26.12.
 
 20:00 Uhr

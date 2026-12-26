@@ -27,9 +27,9 @@ transmediale RFC 40 – 40 years of transmediale
 
 Flipbook cinema – Program for Children
 
-Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
-
 CTM Festival 2027 – „Process...ing“
+
+Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
 A Genre of His Very Own –  The Films of Kleber Mendonça Filho
 
@@ -68,35 +68,8 @@ Next month
 
 Reset filters
 
-## Found 72 results
+## Found 70 results
 
-* Fri 25.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [The Shop Around the Corner](https://www.arsenal-berlin.de/en/cinema/film-screening/the-shop-around-the-corner-6124/)
-
-Ernst Lubitsch USA 1940
-
-35 mm Original version with German subtitles 97 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9836)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-shop-around-the-corner-6124/calendar.ics)
-* Fri 25.12. 19:30
-+ Sat 26.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [On connaît la chanson](https://www.arsenal-berlin.de/en/cinema/film-screening/on-connait-la-chanson-6126/)
-
-Alain Resnais France, CH, UK, Italy 1997
-
-35 mm Original version with German subtitles 119 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9837)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/on-connait-la-chanson-6126/calendar.ics)
 * Sat 26.12. 15:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -111,7 +84,6 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9838)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/eselshaut-6128/calendar.ics)
 * Sat 26.12. 17:00
-+ Fri 25.12. 19:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -234,6 +206,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9848)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6157/calendar.ics)
 * Fri 01.01. 20:00
++ Tue 19.01. 20:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 
@@ -249,6 +222,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9849)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6159/calendar.ics)
 * Sat 02.01. 14:30
++ Sun 03.01. 14:30
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
 
