@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echsikzmueitt](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@
 | | | | | | | | | |
 | | 31. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Thursday | 18.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Richten25Â´s annual NYE party. THIS IS AN RSVP ONLY EVENT, PLEASE EMAIL US at odamusik@gmail.com acts: Trio Larghissimo (Okuda, Hatipoglu, Virtaranta) Musica de Caballeros Max Arsava Alexander Kranabetter & Margaret Unknown Chris Pitsiokos & Raiga Hayashi DJ krispelclear Doors at 18h. What happens after is anyoneÂ´s guess. | | |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Richten25´s annual NYE party. THIS IS AN RSVP ONLY EVENT, PLEASE EMAIL US at odamusik@gmail.com acts: Trio Larghissimo (Okuda, Hatipoglu, Virtaranta) Musica de Caballeros Max Arsava Alexander Kranabetter & Margaret Unknown Chris Pitsiokos & Raiga Hayashi DJ krispelclear Doors at 18h. What happens after is anyone´s guess. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
@@ -72,9 +72,9 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Neujahrskonzert Set 1: Els Vandeweyer (SOLO) - trash guitar, monochord, percussion Set 2: SORB Edith Steyer – clarinet Rieko Okuda – piano Isabel Rößler – double bass Sofia Borges – percussion | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 02. | 01. | 27 | | | Jonasstraße 1, 12053 | | |
+| | 02. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
-| Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe HertensteinÂ´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
+| Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe Hertenstein´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
@@ -122,7 +122,7 @@
 | Alter Schwede | | | | | | HANNELORE (Pop/Rock/Jazz/Death Metal) Catherine Lorent – vocal, drums Tom Früchtl – guitar https://hnnnelore.com/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 09. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | 09. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | Simon Chmel Quartet Max Diller – Trompete, Flügelhorn Enrico Olivanti – Gitarre Johannes Schauer – Bass Simon Chmel – Schlagzeug Presented by Pepp-Music | | |
 | | | | | | | | | |
@@ -167,9 +167,9 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 15. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | 15. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
-| Little Stage Club | | | | | | CÂ´mon³ Jasper Stadhauders - guitar Rieko Okuda - keys Christian Marien - drums Presented by Pepp-Music | | |
+| Little Stage Club | | | | | | C´mon³ Jasper Stadhauders - guitar Rieko Okuda - keys Christian Marien - drums Presented by Pepp-Music | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 15. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
@@ -217,7 +217,17 @@
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | KARMELGEBACH Roberta Andersen - guitar Niko Meinhold - piano Tobias Schirmer - saxophone Kay Lübke - drums doors: 20:00 concert: 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 23. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | 21. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |
+| | | | | | --- | --- | | Thursday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=71) [*web\_asset*](https://liebig12.net/about/) [*place*](https://www.google.com/maps/place/Liebigstra%C3%9Fe+12,+10247+Berlin/@52.5175116,13.4545018,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e671906e453:0x93a293c95a04d368!8m2!3d52.5175084!4d13.4570767!16s%2Fg%2F11bw4j40jk?entry=ttu) |
+| [Liebig12](https://www.echtzeitmusik.de/index.php?page=venue&id=71) | | | | | | Straße 2 2nd edition of an audiovisual performance series around street photography Set 1: Carina Khorkhordina (trumpet) + Kevin Lee (photography) Set 2: Manuel Carbone (electronics and amplified objects) + Kevin Lee (photography) “Straße” is a new series of audiovisual performances exploring the synesthetic intersection of live sound and street photography. Photographers aren´t present in person, expressing themselves through their photographs. Portfolios :instagram.com/unseen\_under · manuelcarbone.com · khorkhordina.org Admission: 15€ / 10€ (reduced) Doors 19:00 / Performances Start -19:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 23. | 01. | 27 | | | Uferstraße 8-11, 13357 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 19.30 | | | | | | |
+| Studio dB | | | | | | KOTODAMA x SAGA Makoto Sakamoto + Asta D Nick Klein Forster Telesonic9000 Thrillseeker / Abraded Vision Izumi Yamamoto + Ruoff Two independent event series, KOTODAMA and SAGA, merge for a special collaboration as part of CTM Vorspiel 2027. Bringing together experimental live performances and audiovisual explorations at Studio dB, featuring Telesonic9000, Izumi Yamamoto+Ruoff (AV), Nick Klein, Forster, and Makoto Sakamoto + Asta D. doors : 19:30 / start : 20:00 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 23. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | Igor Osypov IV Igor Osypov — Gitarre, Sampler Vinicius Cajado — Bass Philip Dornbusch — Schlagzeug Asger Nissen — Saxophon Ein Abend voller improvisierter Musik, gitarrengetriebener Klangforschung und unvorhersehbarer musikalischer Territorien. Presented by Pepp-Music | | |
 | | | | | | | | | |
@@ -252,7 +262,7 @@
 | Alter Schwede | | | | | | DROP Ralf Pel – guitar, electronics Marcel Wältermann – drums Jana Weiz – sax https://www.drop-berlin.de/ https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 29. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin | | |
+| | 29. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | GALLIUM CUT Axel Zajac - 8-string guitar Valentin Schuster - drums As liquid as they are powerful and as agile as they are widespread, Gallium Cut are a duo consisting of two individuals deeply rooted and experienced with improvisational music. With the added vocabulary and knowledge of a broad spectrum of modern metal styles, their live performances result in one of the most flexible and energetic improvised experiences imaginable. Presented by Pepp-Music | | |
 | | | | | | | | | |
@@ -260,6 +270,11 @@
 | | 29. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
 | | | | | | --- | --- | | Friday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | TROUBLE IN THE EAST FESTIVAL day#2 (of 3) 1) THE RATAMACUES Els Vandeweyer – vibraphone, percussion Steve Heather – drums, percussion Christian Marien – drums, percussion 2) KOKO Taiko Saito – vibraphone, marimba Niko Meinhold – piano 3) ECHOES OF EVOLUTION Antje Messerschmidt – violin Gerhard Gschlößl – trombone Alberto Cavenati – guitar Steve Heather – drums doors: 20:00 concert: 20:30 tickets & more infos: https://panda-platforma.berlin/ https://www.troubleintheeast-records.com/trouble-in-the-east-festival-2027/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 30. | 01. | 27 | | | Gerichtstraße 45, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 11.00 | | | | | | |
+| Errant Sound | | | | | | Visceral Soundings - Workshop with Francisco Petrucci 11:00–14:30 Series of experimental encounters at Errant Sound throughout 2027, exploring the potential of sounding and listening to relate, attune, express, communicate, create and make meaning. Through play, movement, sound, art and thought, we will explore how individual and collective bodies can collaborate, connect and co-create. Inspired by P. Oliveros´ Deep Listening®, the practice brings listening and sounding into dialogue with somatic movement. https://errantsound.net/2026/12/visceral-soundings/ Cost: €30 (limited sliding scale places available) Participants: Limited to 16 Please bring comfortable clothes, a pen and notebook. Water and small snacks provided Registration: preshivers (at) gmail (dot) com | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 30. | 01. | 27 | | | Invalidenstraße 50, 10557 Berlin | | |
