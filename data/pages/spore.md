@@ -870,4 +870,45 @@ All ages welcome
 in English,in Arabic
 public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
 
+## Tuesday, 26. January 2027
+
+[BEWEGUNGSBAUSTELLE
+
+A Place for Building, Climbing, Balancing, Marveling and Trying Things Out for All our Young Visitors
+
+Tue 26.01.27 15:00-18:00
+
+For free
+For children
+multilingual
+public](https://spore-initiative.org/en/programming/participate/bewegungsbaustelle)[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Tue 26.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Tue 26.01.27 15:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Tue 26.01.27 15:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
+
 undefined

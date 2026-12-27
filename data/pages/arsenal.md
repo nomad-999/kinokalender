@@ -68,48 +68,8 @@ Next month
 
 Reset filters
 
-## Found 70 results
+## Found 67 results
 
-* Sat 26.12. 15:00
-
-[Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
-
-### [Eselshaut](https://www.arsenal-berlin.de/en/cinema/film-screening/eselshaut-6128/)
-
-Jacques Demy France 1970
-
-Digital file German version 89 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9838)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/eselshaut-6128/calendar.ics)
-* Sat 26.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [On connaît la chanson](https://www.arsenal-berlin.de/en/cinema/film-screening/on-connait-la-chanson-6130/)
-
-Alain Resnais France, CH, UK, Italy 1997
-
-35 mm Original version with German subtitles 119 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9839)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/on-connait-la-chanson-6130/calendar.ics)
-* Sat 26.12. 20:00
-+ Sun 27.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [The Gay Divorcee](https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorcee-6132/)
-
-Mark Sandrich USA 1934
-
-DCP Original version with Spanish subtitles 107 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9840)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-gay-divorcee-6132/calendar.ics)
 * Sun 27.12. 15:00
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
@@ -124,7 +84,6 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9841)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/drei-haselnuesse-fuer-aschenbroedel-6134/calendar.ics)
 * Sun 27.12. 17:00
-+ Sat 26.12. 20:00
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -236,6 +195,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9850)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6161/calendar.ics)
 * Sat 02.01. 17:00
++ Fri 01.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
 
@@ -249,6 +209,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9851)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6163/calendar.ics)
 * Sat 02.01. 20:00
++ Fri 15.01. 21:15
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 
@@ -264,6 +225,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9852)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6165/calendar.ics)
 * Sun 03.01. 14:30
++ Sat 02.01. 14:30
 
 [Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
 
