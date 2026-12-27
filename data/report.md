@@ -1,16 +1,16 @@
-# Calendar check, 27 Dec 2026 06:18
+# Calendar check, 27 Dec 2026 14:17
 
 | Source | This run | Upcoming | Last confirmed |
 |---|---|---:|---|
-| Kino Arsenal | read, 67 events | 67 | 2026-12-27 06:18 |
-| echtzeitmusik | read, 49 events | 49 | 2026-12-27 06:18 |
-| field notes | read, 181 events | 76 | 2026-12-27 06:18 |
-| fsk Kino | read, 59 events | 59 | 2026-12-27 06:18 |
-| KM28 | page unchanged, 6 events | 0 | 2026-12-27 06:18 |
-| Kino Krokodil | read, 35 events | 35 | 2026-12-27 06:18 |
-| Lichtblick-Kino | read, 33 events | 33 | 2026-12-27 06:18 |
-| Spore Initiative | read, 8 events | 8 | 2026-12-27 06:18 |
-| Zeughauskino | page unchanged, 86 events | 86 | 2026-12-27 06:18 |
+| Kino Arsenal | page unchanged, 67 events | 67 | 2026-12-27 14:17 |
+| echtzeitmusik | page unchanged, 49 events | 49 | 2026-12-27 14:17 |
+| field notes | page unchanged, 181 events | 76 | 2026-12-27 14:17 |
+| fsk Kino | read, 58 events | 58 | 2026-12-27 14:17 |
+| KM28 | page unchanged, 6 events | 0 | 2026-12-27 14:17 |
+| Kino Krokodil | page unchanged, 35 events | 35 | 2026-12-27 14:17 |
+| Lichtblick-Kino | page unchanged, 33 events | 32 | 2026-12-27 14:17 |
+| Spore Initiative | page unchanged, 8 events | 8 | 2026-12-27 14:17 |
+| Zeughauskino | page unchanged, 86 events | 86 | 2026-12-27 14:17 |
 
 No problems found.
 

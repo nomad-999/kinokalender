@@ -671,28 +671,9 @@
   ]
  },
  "fsk": {
-  "hash": "7f8eb263015a630183dc44b8e8ce80ab3ee849d4d55c0809b5c824d7e60856cf",
-  "updated": "2026-12-27T06:18:15.781839+01:00",
+  "hash": "7395c9983a3df9090933eb23f469d6aa6195c1bc28b89a5273d2a9968e02ee0e",
+  "updated": "2026-12-27T14:17:50.411329+01:00",
   "events": [
-   {
-    "uid": "9eb6d6ef945e91b7780f@kinokalender",
-    "source": "fsk",
-    "title": "I Am Martin Parr",
-    "start": "2026-12-27T13:00:00+01:00",
-    "end": "2026-12-27T15:00:00+01:00",
-    "all_day": false,
-    "series": null,
-    "director": null,
-    "country_year": null,
-    "language_version": null,
-    "note": null,
-    "description": null,
-    "venue": null,
-    "address": null,
-    "cancelled": false,
-    "url": "https://fsk-kino.peripherfilm.de/i-am-martin-parr/",
-    "ticket_url": null
-   },
    {
     "uid": "b68cae10028f401d80b8@kinokalender",
     "source": "fsk",

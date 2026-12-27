@@ -3,7 +3,6 @@
 
 ### So., 27. 12.
 
-* [I Am Martin Parr](https://fsk-kino.peripherfilm.de/i-am-martin-parr/ "Zur Filmseite: I Am Martin Parr") 13:00
 * [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 13:30
 * [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 14:30
 * [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 16:15
