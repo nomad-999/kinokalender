@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 27. | 12. | 26 | | | Weichselstraße 49 12045 Berlin Neukölln | | |
-| | | | | | --- | --- | | Sunday | 14.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=21) [*web\_asset*](http://www.ohrenhoch.org/) [*place*](http://maps.google.com/maps?f=q&hl=de&geocode=&q=weichselstr.+49,+Berlin&sll=37.0625,-95.677068&sspn=38.41771,75.322266&ie=UTF8&z=16&iwloc=addr) |
-| [ohrenhoch](https://www.echtzeitmusik.de/index.php?page=venue&id=21) | | | | | | SOUNDGALLERY - ohrenhoch-Sonntage - ohrenhoch-Kids durchgehend 14:00 - 21:00 Uhr "Superfrösche und Kröten Music" (Superfrogs and Toad Music) von den ohrenhoch-Kids 2012 in Kooperation mit dem Museum für Naturkunde Berlin "Regenwurmstadt & Maulwurfgarten" (Rainworm City & Mole Garden) von den ohrenhoch-Kids 2009 http://www.ohrenhoch.org/de/ohrenhochkids.html | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 27. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Sunday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | SUM: Michael Winter - sirens Burkhard Beins - bass Tony Elieh - bass Carina Khorkhordina - trumpet Bryan Eubanks - balloon bowl, pocket trumpet Samuel Hall - drums Joey Gavin - guitar Stas Makovsky - electronics Axel Dörner - trumpet Max Evstropov - voice, electronics Alexander Markvart - polivoks, drums, bass, voice Entrance in the courtyard, Aufgang II, 1OG Doors 19:30, concert a bit later. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 28. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Akt-Produkt label party! Two new releases presentation: SIC!+ Alexander Markvart - guitar, objects Stanislav Makovsky - piano, electronics Max Evstropov - voice, electronics + Darya Zvezdina - electronics, voice Grisha Mumrikov - bass clarinet Andrey Guryanov - electronics solo Grisha Mumrikov - bass clarinet, electronics duo: Axel Dörner - trumpet Alexander Markvart - guitar, objects Logs: Darya Zvezdina - electronics Andrey Guryanov - electronics Entrance in the courtyard, Aufgang II, 1OG Doors 19:00, music a bit later | | |

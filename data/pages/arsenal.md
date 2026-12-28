@@ -12,9 +12,9 @@ Cinema
 
 Event with guests
 
-Programmes for children & youth
-
 Discussion event
+
+Programmes for children & youth
 * Movie series
 
 Difficult Creatures –  Radu Jude's cinema
@@ -25,15 +25,15 @@ Magical History Tour –  freeze frames, photographs, and photo-films
 
 transmediale RFC 40 – 40 years of transmediale
 
-Flipbook cinema – Program for Children
-
 CTM Festival 2027 – „Process...ing“
+
+Flipbook cinema – Program for Children
 
 Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
-A Genre of His Very Own –  The Films of Kleber Mendonça Filho
-
 (Anti-)Fascist Afterimages (I)
+
+A Genre of His Very Own –  The Films of Kleber Mendonça Filho
 
 FU Seminar: Listening to film — music and sound in talkies
 
@@ -68,47 +68,8 @@ Next month
 
 Reset filters
 
-## Found 67 results
+## Found 64 results
 
-* Sun 27.12. 15:00
-
-[Flipbook cinema – Program for Children](https://www.arsenal-berlin.de/en/cinema/film-series/daumenkino/)
-
-### [Drei Haselnüsse für Aschenbrödel](https://www.arsenal-berlin.de/en/cinema/film-screening/drei-haselnuesse-fuer-aschenbroedel-6134/)
-
-Václav Vorlíček ČSSR, GDR 1973
-
-35 mm German version 75 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9841)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/drei-haselnuesse-fuer-aschenbroedel-6134/calendar.ics)
-* Sun 27.12. 17:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [The Gay Divorcee](https://www.arsenal-berlin.de/en/cinema/film-screening/the-gay-divorcee-6136/)
-
-Mark Sandrich USA 1934
-
-DCP Original version with Spanish subtitles 107 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9842)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/the-gay-divorcee-6136/calendar.ics)
-* Sun 27.12. 19:30
-
-[A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
-
-### [Retratos Fantasmas](https://www.arsenal-berlin.de/en/cinema/film-screening/retratos-fantasmas-6138/)
-
-Kleber Mendonça Filho Brazil 2023
-
-DCP Original version with English subtitles 93 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9843)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/retratos-fantasmas-6138/calendar.ics)
 * Mon 28.12. 19:30
 + Wed 30.12. 20:00
 

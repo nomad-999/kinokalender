@@ -45,14 +45,6 @@ Kurzdokus, Underground- und Experimentalfilme – mit Plastic People of the Univ
 
 ### Spielfilm
 
-[#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
-
-[#### Grandfilm RE:VISITED
-
-#### Lebewohl, meine Konkubine (OmeU/OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
-
-[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
-
 [#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
 
 [Filmklassiker im Lichtblick-Kino:
@@ -69,6 +61,8 @@ Wim Wenders:
 
 #### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
 
+[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
+
 [Valeska Grisebach:
 
 #### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
@@ -82,6 +76,12 @@ Wim Wenders:
 David Lynch:
 
 #### Mulholland Drive (OmU)](https://lichtblick-kino.org/mulholland-drive-wa/)
+
+[#### Grandfilm RE:VISITED
+
+#### Lebewohl, meine Konkubine (OmeU/OmU)](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
+
+[#### Vaterland (OmeU)](https://lichtblick-kino.org/vaterland/)
 
 [#### The Fence (OmU)](https://lichtblick-kino.org/the-fence/)
 
@@ -109,11 +109,11 @@ Michael Haneke:
 
 ### Dokumentarfilm
 
-[#### Biermann](https://lichtblick-kino.org/biermann/)
-
 [#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
 
 [#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
+
+[#### Biermann](https://lichtblick-kino.org/biermann/)
 
 [#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
 
@@ -163,10 +163,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 
 ### Kinderfilm
 
-[Animationsfilm für die ganze Familie
-
-#### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
-
 [#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
 [Animationsfilm für die ganze Familie
@@ -174,10 +170,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 #### Das NEINhorn – Der Film!](https://lichtblick-kino.org/das-neinhorn/)
 
 ### Animationsfilm
-
-[Animationsfilm für die ganze Familie
-
-#### Edmund und Luzie – Winterabenteuer](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
 
 [#### Papayas große Reise](https://lichtblick-kino.org/papayas-grosse-reise/)
 
@@ -192,47 +184,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 ---
 
 heute:
-
-#### So 27.12.
-
-[12:00
-
-Animationsfilm für die ganze Familie
-
-Edmund und Luzie – Winterabenteuer
-
-Tickets](https://lichtblick-kino.org/edmund-und-luzie-winterabenteuer/)
-[13:00
-
-Animationsfilm für die ganze Familie
-
-Papayas große Reise
-
-Tickets](https://lichtblick-kino.org/papayas-grosse-reise/)
-[14:30
-
-Vaterland (OmeU)
-
-Tickets](https://lichtblick-kino.org/vaterland/)
-[16:00
-
-Biermann
-
-Tickets](https://lichtblick-kino.org/biermann/)
-[18:00
-
-Filmklassiker im Lichtblick-Kino / Grandfilm Re:visited
-
-Lebewohl, meine Konkubine (OmeU)
-
-Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
-[21:00
-
-La bola negra (OmeU)
-
-Tickets](https://lichtblick-kino.org/la-bola-negra/)
-
----
 
 #### Mo 28.12.
 

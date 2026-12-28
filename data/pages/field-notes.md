@@ -1204,27 +1204,31 @@ Work by Zara Julius, Larissa Johnson, Gugulethu Duma, and Pedro Oliveira](https:
 
 Oper in drei Akten von John Adams](https://www.field-notes.berlin/kalender/nixon-china-4)
 
-[## Cantadoras III: Sainkho Namtchylak & HMOT
-
-20:00 Uhr | Tischlerei der Deutschen Oper Berlin
-
-Eine translokale Reihe in Kooperation mit Berliner Partner\*innen](https://www.field-notes.berlin/kalender/cantadoras-iii-sainkho-namtchylak-hmot)
-
-[## ELEKTRIK
-
-20:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/elektrik-0)
-
-[## Walk on Air-Festival - Essentials (Tag 3)
-
-20:00 Uhr](https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-3)
-
 [## CTM 2027: Colliding
 
 20:00 Uhr | Betonhalle silent green
 
 Dis Fig, Bilawa Respati, Karina Utomo & Süräle](https://www.field-notes.berlin/kalender/ctm-2027-colliding)
 
+[## Walk on Air-Festival - Essentials (Tag 3)
+
+20:00 Uhr](https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-3)
+
+[## ELEKTRIK
+
+20:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/elektrik-0)
+
+[## Cantadoras III: Sainkho Namtchylak & HMOT
+
+20:00 Uhr | Tischlerei der Deutschen Oper Berlin
+
+Eine translokale Reihe in Kooperation mit Berliner Partner\*innen](https://www.field-notes.berlin/kalender/cantadoras-iii-sainkho-namtchylak-hmot)
+
 Sonntag, 24.01.27
+
+[## Schrumpf! ELEKTRIK
+
+15:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/schrumpf-elektrik)
 
 [## Schrumpf! Elektrik
 
@@ -1232,19 +1236,15 @@ Sonntag, 24.01.27
 
 Ein musikalisches Experiment im Strom der Körper für alle ab 5 Jahre](https://www.field-notes.berlin/kalender/schrumpf-elektrik-0)
 
-[## Schrumpf! ELEKTRIK
-
-15:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/schrumpf-elektrik)
-
-[## CTM 2027: Genoël von Lilienstern + Zafraan Ensemble, Thomas Ankersmit
-
-17:00 Uhr | Paul-Gerhardt-Kirche Schöneberg](https://www.field-notes.berlin/kalender/ctm-2027-genoel-von-lilienstern-zafraan-ensemble-thomas-ankersmit)
-
 [## Neukölln. Oliwa. Sonic Portrait.
 
 17:00 Uhr | Galerie im Saalbau
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-80)
+
+[## CTM 2027: Genoël von Lilienstern + Zafraan Ensemble, Thomas Ankersmit
+
+17:00 Uhr | Paul-Gerhardt-Kirche Schöneberg](https://www.field-notes.berlin/kalender/ctm-2027-genoel-von-lilienstern-zafraan-ensemble-thomas-ankersmit)
 
 [## Ultraschall Berlin
 
@@ -1260,17 +1260,17 @@ Festival für neue Musik](https://www.field-notes.berlin/kalender/ultraschall-be
 
 18:00 Uhr | Kuppelhalle silent green](https://www.field-notes.berlin/kalender/ctm-2027-spatial-audio-experimentation-lab-finale)
 
-[## Harlem Gospel Singers
-
-20:00 Uhr | Philharmonie Berlin
-
-Biennale der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/harlem-gospel-singers)
-
 [## Ultraschall Berlin
 
 20:00 Uhr | Großer Sendesaal des rbb
 
 Festival für neue Musik](https://www.field-notes.berlin/kalender/ultraschall-berlin-10)
+
+[## Harlem Gospel Singers
+
+20:00 Uhr | Philharmonie Berlin
+
+Biennale der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/harlem-gospel-singers)
 
 [## CTM 2027: Genoël von Lilienstern + Zafraan Ensemble, Thomas Ankersmit
 
@@ -1308,11 +1308,11 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 19:00 Uhr | Konzerthaus Berlin, Werner-Otto-Saal](https://www.field-notes.berlin/kalender/stop-over-6-large-ensembles-part-1)
 
-[## Static Organism
+[## „Stille und Umkehr“
 
-20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
+20:00 Uhr | Philharmonie Berlin
 
-Unerhörte Musik](https://www.field-notes.berlin/kalender/static-organism)
+Bernd Alois Zimmermann in der Philharmonie](https://www.field-notes.berlin/kalender/stille-und-umkehr)
 
 [## CTM 2027: Kali Malone »Burning Song«
 
@@ -1320,11 +1320,11 @@ Unerhörte Musik](https://www.field-notes.berlin/kalender/static-organism)
 
 Featuring Lucy Railton and Stephen OMalley](https://www.field-notes.berlin/kalender/ctm-2027-kali-malone-burning-song-0)
 
-[## „Stille und Umkehr“
+[## Static Organism
 
-20:00 Uhr | Philharmonie Berlin
+20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
 
-Bernd Alois Zimmermann in der Philharmonie](https://www.field-notes.berlin/kalender/stille-und-umkehr)
+Unerhörte Musik](https://www.field-notes.berlin/kalender/static-organism)
 
 Mittwoch, 27.01.27
 
@@ -1334,19 +1334,19 @@ Mittwoch, 27.01.27
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-84)
 
-[## Sonic Art Bar #21
+[## CTM 2027: Stefan Schultze Distributed Ensemble »The Time Between Us«
 
-19:00 Uhr | Errant Sound / Miss Read
-
-Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/kalender/sonic-art-bar-21)
+19:00 Uhr | Radialsystem](https://www.field-notes.berlin/kalender/ctm-2027-stefan-schultze-distributed-ensemble-time-between-us)
 
 [## STOP OVER 6 – Large Ensembles | Part 2
 
 19:00 Uhr | Konzerthaus Berlin, Werner-Otto-Saal](https://www.field-notes.berlin/kalender/stop-over-6-large-ensembles-part-2)
 
-[## CTM 2027: Stefan Schultze Distributed Ensemble »The Time Between Us«
+[## Sonic Art Bar #21
 
-19:00 Uhr | Radialsystem](https://www.field-notes.berlin/kalender/ctm-2027-stefan-schultze-distributed-ensemble-time-between-us)
+19:00 Uhr | Errant Sound / Miss Read
+
+Gespräche und Klangkunst - diesmal mit Leo Bachmann (Tuba)](https://www.field-notes.berlin/kalender/sonic-art-bar-21)
 
 [## Good Vibes Only
 
@@ -1403,6 +1403,12 @@ Radie Peat, Klara Lewis](https://www.field-notes.berlin/kalender/ctm-2027-outlan
 für 9 Flöten, 3 Schlagzeuger, Bassgitarre, Kontrabass von Bára Gísladóttir](https://www.field-notes.berlin/kalender/viddir)
 
 Samstag, 30.01.27
+
+[## Visceral Soundings
+
+11:00 Uhr | Errant Sound / Miss Read
+
+A workshop by Francisco Petrucci](https://www.field-notes.berlin/kalender/visceral-soundings)
 
 [## Neukölln. Oliwa. Sonic Portrait.
 

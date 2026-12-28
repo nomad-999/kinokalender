@@ -1,15 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### So., 27. 12.
-
-* [Parallele Leben](https://fsk-kino.peripherfilm.de/parallele-leben/ "Zur Filmseite: Parallele Leben") 13:30
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 14:30
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 16:15
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 16:30
-* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 19:00
-* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 19:30
-
 ### Mo., 28. 12.
 
 * [Down And Out In Paris](https://fsk-kino.peripherfilm.de/down-and-out-in-paris/ "Zur Filmseite: Down And Out In Paris") 18:00
