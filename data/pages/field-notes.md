@@ -960,17 +960,17 @@ Dienstag, 12.01.27
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-69)
 
-[## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
-
-20:00 Uhr
-
-Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
-
 [## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
 
 20:00 Uhr | Philharmonie, Kammermusiksaal
 
 Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
+
+[## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
+
+20:00 Uhr
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
 
 Mittwoch, 13.01.27
 
@@ -1032,6 +1032,12 @@ silent green präsentiert](https://www.field-notes.berlin/kalender/lake-memory)
 
 20:00 Uhr | Philharmonie Berlin](https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker-0)
 
+[## Mr Vast live at British Shorts 2027
+
+22:00 Uhr | Sputnik Kino am Südstern
+
+Concert & Performance](https://www.field-notes.berlin/kalender/mr-vast-live-british-shorts-2027)
+
 Samstag, 16.01.27
 
 [## Neukölln. Oliwa. Sonic Portrait.
@@ -1043,6 +1049,10 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 [## Kirill Petrenko eröffnet die Biennale der Berliner Philharmoniker
 
 19:00 Uhr | Philharmonie Berlin](https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker-1)
+
+[## Evening Concert Series at encounters bookspace
+
+20:00 Uhr | encounters bookspace](https://www.field-notes.berlin/kalender/evening-concert-series-encounters-bookspace-16)
 
 [## Der Kafka-Code: TRANSFORMERS
 

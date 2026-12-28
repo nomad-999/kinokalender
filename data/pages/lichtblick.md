@@ -95,7 +95,7 @@ Rainer Werner Fassbinder:
 
 #### Warnung vor einer heiligen Nutte (OmeU)](https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/)
 
-[#### Objet a (OmU)](https://lichtblick-kino.org/objet-a/)
+[#### Objet a (OmeU)](https://lichtblick-kino.org/objet-a/)
 
 [#### Plan F (OmeU)](https://lichtblick-kino.org/plan-f/)
 
@@ -584,7 +584,7 @@ Tickets](https://lichtblick-kino.org/la-bola-negra/)
 
 Filmklassiker im Lichtblick-Kino / Grandfilm Re:visited
 
-Lebewohl, meine Konkubine (OmeU)
+Lebewohl, meine Konkubine (OmU)
 
 Tickets](https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/)
 
@@ -740,7 +740,7 @@ Audre Lorde – The Berlin Years 1984 to 1992 (OmeU)
 Tickets](https://lichtblick-kino.org/special/audre-lorde-the-berlin-years-1984-1992-witness-history/)
 [21:30
 
-La bola negra (OmeU)
+La bola negra (OmU)
 
 Tickets](https://lichtblick-kino.org/la-bola-negra/)
 
@@ -814,7 +814,7 @@ Rehearsals for a Revolution – Fragmente der Freiheit (OmU)
 Tickets](https://lichtblick-kino.org/rehearsals-for-a-revolution/)
 [21:30
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 
@@ -854,7 +854,7 @@ Rehearsals for a Revolution – Fragmente der Freiheit (OmU)
 Tickets](https://lichtblick-kino.org/rehearsals-for-a-revolution/)
 [22:15
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 [24:00
@@ -915,7 +915,7 @@ Rehearsals for a Revolution – Fragmente der Freiheit (OmU)
 Tickets](https://lichtblick-kino.org/rehearsals-for-a-revolution/)
 [21:30
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 
@@ -939,7 +939,7 @@ Rockmusik und Opposition
 Tickets](https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/)
 [21:45
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 
@@ -961,7 +961,7 @@ Iron Boy (OmU)
 Tickets](https://lichtblick-kino.org/iron-boy/)
 [21:30
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 
@@ -1104,7 +1104,7 @@ in Anwesenheit der Filmemacherin Johanna Schellhagen
 Tickets](https://lichtblick-kino.org/jeder-acker-jede-fabrik/)
 [22:00
 
-Objet a (OmU)
+Objet a (OmeU)
 
 Tickets](https://lichtblick-kino.org/objet-a/)
 

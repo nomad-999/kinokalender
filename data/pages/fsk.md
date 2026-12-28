@@ -75,9 +75,60 @@
 * [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 20:00
 * [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 20:30
 
+### Do., 7. 1.
+
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 17:30
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 17:45
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 20:30
+
+### Fr., 8. 1.
+
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 17:30
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 17:45
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 20:30
+
+### Sa., 9. 1.
+
+* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 12:00
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 14:45
+* [Warnung Vor Einer Heiligen Nutte](https://fsk-kino.peripherfilm.de/warnung-vor-einer-heiligen-nutte/ "Zur Filmseite: Warnung Vor Einer Heiligen Nutte") 15:15
+* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 17:00
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 17:30
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 20:30
+
+### So., 10. 1.
+
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 13:30
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 14:00
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 15:45
+* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 17:00
+* [Warnung Vor Einer Heiligen Nutte](https://fsk-kino.peripherfilm.de/warnung-vor-einer-heiligen-nutte/ "Zur Filmseite: Warnung Vor Einer Heiligen Nutte") 18:15
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
+
+### Mo., 11. 1.
+
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 17:45
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 18:00
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
+
+### Di., 12. 1.
+
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 17:45
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 18:00
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:30
+
 ### Mi., 13. 1.
 
+* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 17:45
 * [The Altar Boys](https://fsk-kino.peripherfilm.de/the-altar-boys/ "Zur Filmseite: The Altar Boys") 18:00
+* [Fjord](https://fsk-kino.peripherfilm.de/fjord/ "Zur Filmseite: Fjord") 20:00
+* [Die Venus Von Paris](https://fsk-kino.peripherfilm.de/die-venus-von-paris/ "Zur Filmseite: Die Venus Von Paris") 20:30
 
 ### Mi., 10. 2.
 

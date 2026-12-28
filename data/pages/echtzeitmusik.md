@@ -174,12 +174,12 @@
 | | | | | | | | | |
 | | 16. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
-| Alten Schweden | | | | | | Henrik Walsdorff - Altsaxophon Bela Meinberg - Piano Ben Lehmann - Kontrabass Oli Steidle - Drums | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 16. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | HENRIK WALSDORFF EXPERIENCE Henrik Walsdorff – tenor sax Bela Meinberg – piano Ben Lehmann – double bass Oli Steidle – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 16. | 01. | 27 | | | Prinzenallee 60, 13359 | | |
+| | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
+| encounters bookspace | | | | | | Evening Concert Series at encounters bookspace Solo: Kari Watson Solo: Min Yoon Doors: 20:00 Music: 20:30 Suggested donation: 10€-20€ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 17. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
