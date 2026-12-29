@@ -47,6 +47,11 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Neujahrskonzert Set 1: Els Vandeweyer (SOLO) - trash guitar, monochord, percussion Set 2: SORB Edith Steyer – clarinet Rieko Okuda – piano Isabel Rößler – double bass Sofia Borges – percussion | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 02. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Libero Mureddu - keys Nicola Hein - guitar Antti Virtaranta - bass Rieko Okuda - piano Roberta WJM Andreucci - CDJ and fx doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 02. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe Hertenstein´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
@@ -82,6 +87,11 @@
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" LAUREN NEWTON / JOËLLE LÉANDRE Lauren Newton (US/DE): voice Joëlle Léandre (FR): double bass 19:00–19:45 soundwalk with Thomas Gerwin Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 08. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Friday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Piña/Dyberg Eli Piña - Tenorsaxophone Mia Dyberg - Altosaxophone XENOFOX Olaf Rupp - electric guitar Rudi Fischerlehner - drums info musicians: https://www.rudifischerlehner.net/xenofox.html www.elipina.bandcamp.com www.miadyberg.com doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 08. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | THOMAS MACMILLAN, UK (ambient contemporary classical solo guitar) Thomas MacMillan – accoustic guitar https://thomasmacmillan.de/ https://alterschwedewedding.de Donations sliding scale 10-20 Euro | | |
@@ -90,6 +100,11 @@
 | | 09. | 01. | 27 | | | Alt-Heiligensee 45/47, 13503 Berlin Heiligensee (on the village green) | | |
 | | | | | | --- | --- | | Saturday | 17.00 | | | | | | |
 | Dorfkirche Heiligensee | | | | | | Jack Day (organ, improvised) Buster Keaton´s silent comedy "Sherlock Jr." (1924) with improvised live music on the organ, in the series Heiligenseer Kirchenmusiken. Free entry, collection at the exit. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 09. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Saturday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Eric Wong - guitar Hanna Schoerken - vocals // Leila Adu - solo artist info: https://www.leilaadu.com/ https://www.eric-wong.net/ doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 09. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
@@ -112,6 +127,11 @@
 | Industriesalon Schöneweide | | | | | | Off Season (Oslo–Berlin) Nathan Ott - drums Achim Kaufmann - piano Sigrid Aftret - tenor saxophone Mehr Infos unter www.jazzkeller69.de Einlass / doors: 15:00, Beginn / start: 15:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 10. | 01. | 27 | | | Köpenicker Straße 147 10997 Berlin Kreuzberg (Hinterhof 1. Etage) | | |
+| | | | | | --- | --- | | Sunday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=67) [*web\_asset*](http://morphinerecords.com/) [*place*](https://www.google.com/maps/place/K%C3%B6penicker+Str.+147,+10997+Berlin/@52.5066092,13.4263888,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e37eb757f0f:0xae63399f6455b1c!8m2!3d52.506606!4d13.4289637!16s%2Fg%2F11cpnlvgz0) |
+| [Morphine Raum](https://www.echtzeitmusik.de/index.php?page=venue&id=67) | | | | | | Matthias Müller (trombone) Andrea Parkins (accordion, electronics) Matthias Koole (guitar, no-input) Doors 20:00 | Concert 20:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 10. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Sunday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Sassoon/ Schubert & Roder/ Rupp Set 1: Frank Paul Schubert - saxophone & Julie Sassoon - piano Set 2: Olaf Rupp - guitar & Jan Roder - double bass | | |
@@ -127,6 +147,11 @@
 | Kunstfabrik Schlot | | | | | | Inside… Rieko Okuda // One artist - two projects Rieko Okuda Solo Rieko Okuda – piano, electronics Banquet of Consequences Pierre Borel – alto saxophone Tobias Delius – tenor saxophone Anil Eraslan – cello Rieko Okuda – piano Antonio Borghini – bass Steve Heather – drums Eintritt: 15 € / 10 € Gefördert von: Senatsverwaltung für Kultur und Gesellschaftlichen Zusammenhalt | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 13. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Wednesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Boer / Schlichting Laure Boer - Monochord, Electronics Almut Schlichting - Saxophone Buttlar / Francke Johannes von Buttlar - drums, percussions Annika Francke - HITA electronics, bass clarinet Artist Info: Laure Boer https://laureboer.com/ Almut Schlichting https://almutschlichting.de/ Buttlar/Francke https://buttlarfrancke.bandcamp.com/album/fisch doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 13. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | DIE ENTTÄUSCHUNG Rudi Mahall - clarinet, bass clarinet Axel Dörner - trumpet Jan Roder - bass Kasper Tom - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
@@ -137,9 +162,19 @@
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Sáez/Rößler/Fischer Sandro Sáez - piano Isabel Rößler - double bass Florian Fischer - drums Sáez/Rößler/Fischer is a Berlin-based trio featuring Sandro Sáez (piano), Isabel Rößler (bass), and Flo Fischer (drums). Drawing on influences from jazz and new music, the trio creates a music of its own, unfolding through improvisation, interplay, and the curiosity to explore the unknown. https://boomslangrecords.bandcamp.com/album/abstract-emotions https://now-ezz-thetics.bandcamp.com/album/die-unwucht https://isabelroessler.bandcamp.com/album/obsidian | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 14. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Thursday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Girilal Baars - voice Rieko Okuda - piano Antti Virtaranta - bass //// Gregor Forbes - piano Arian Robinson - drums LINKS https://www.artcore.com/release/147828/lab-h-tapes https://www.youtube.com/watch?v=XKpX5UfFZJM doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 14. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
 | | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
 | [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "explorations" TraumaZone Ksenia Sova: visuals Fyodor Stepanov: sound Quentin Tolimieri - solo Quentin Tolimieri: piano Admission is donation-based – donations go directly to the artists. Access: Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 15. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
+| | | | | | --- | --- | | Friday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
+| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | duo Carina Khorkhordina – trumpet Fabian Neubauer – drums duo Michael Thieke – clarinet Grgur Savić – saxophone solo Dávid Kovács – self-built instruments and piano Artist Info: https://www.fabianneubauer.com https://www.khorkhordina.org https://grgursavic.com https://thieke.klingt.org/about/ https://www.diverseintones.com/artists doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 15. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |

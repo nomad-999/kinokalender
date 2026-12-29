@@ -37,7 +37,9 @@ Berlin – Filme der Stadt
 
 + Short Documentary: Witness History – Ika Hügel-Marshall](https://lichtblick-kino.org/special/audre-lorde-the-berlin-years-1984-1992-witness-history/)
 
-[#### Soundwatch Bonus Tracks x transmediale/CTM Vorspiel
+[Musikfilm-Special
+
+#### Soundwatch Bonus Tracks x transmediale/CTM Vorspiel
 
 #### 50 Jahre Charta 77: Rockmusik und Opposition
 
@@ -137,10 +139,6 @@ Michael Haneke:
 
 [#### Rehearsals for a Revolution – Fragmente der Freiheit (OmU)](https://lichtblick-kino.org/rehearsals-for-a-revolution/)
 
-[#### Soundwatch Bonus Tracks x transmediale/CTM Vorspiel
-
-#### 50 Jahre Charta 77: Rockmusik und Opposition](https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/)
-
 [#### Jeder Acker, jede Fabrik
 
 Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-jede-fabrik/)
@@ -156,6 +154,12 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 [Florentina Holzinger:
 
 #### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
+
+### Kurzfilm
+
+[#### Soundwatch Bonus Tracks x transmediale/CTM Vorspiel
+
+#### 50 Jahre Charta 77: Rockmusik und Opposition](https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/)
 
 ### Kinderfilm
 
