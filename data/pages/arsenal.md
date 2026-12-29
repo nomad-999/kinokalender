@@ -29,8 +29,6 @@ CTM Festival 2027 – „Process...ing“
 
 Flipbook cinema – Program for Children
 
-Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
-
 (Anti-)Fascist Afterimages (I)
 
 A Genre of His Very Own –  The Films of Kleber Mendonça Filho
@@ -38,6 +36,8 @@ A Genre of His Very Own –  The Films of Kleber Mendonça Filho
 FU Seminar: Listening to film — music and sound in talkies
 
 Filmmakers’ Choice:  Seven women filmmakers
+
+Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
 
 The DEFA Foundation presents: Ralf Schenk and Konrad Wolf
 
@@ -68,22 +68,8 @@ Next month
 
 Reset filters
 
-## Found 64 results
+## Found 63 results
 
-* Mon 28.12. 19:30
-+ Wed 30.12. 20:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [Some Like It Hot](https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-it-hot-6140/)
-
-Billy Wilder USA 1959
-
-DCP Original version 122 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9844)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/some-like-it-hot-6140/calendar.ics)
 * Tue 29.12. 19:00
 
 [A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
@@ -98,7 +84,6 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9845)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/o-agente-secreto-6142/calendar.ics)
 * Wed 30.12. 20:00
-+ Mon 28.12. 19:30
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
 
@@ -200,6 +185,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9853)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6167/calendar.ics)
 * Sun 03.01. 17:00
++ Sun 17.01. 16:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
 

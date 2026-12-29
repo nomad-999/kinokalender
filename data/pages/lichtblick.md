@@ -45,14 +45,6 @@ Kurzdokus, Underground- und Experimentalfilme – mit Plastic People of the Univ
 
 ### Spielfilm
 
-[#### L’AmoreKasper](https://lichtblick-kino.org/lamore-kasper/)
-
-[Filmklassiker im Lichtblick-Kino:
-
-Mathieu Kassovitz:
-
-#### Hass – La Haine (OmeU)](https://lichtblick-kino.org/la-haine-wa/)
-
 [#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
 
 [Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
@@ -66,6 +58,12 @@ Wim Wenders:
 [Valeska Grisebach:
 
 #### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
+
+[Filmklassiker im Lichtblick-Kino:
+
+Mathieu Kassovitz:
+
+#### Hass – La Haine (OmeU)](https://lichtblick-kino.org/la-haine-wa/)
 
 [Filmklassiker im Lichtblick-Kino
 
@@ -109,10 +107,6 @@ Michael Haneke:
 
 ### Dokumentarfilm
 
-[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-
-[#### Broken English – Marianne Faithfull (OmU)](https://lichtblick-kino.org/broken-english/)
-
 [#### Biermann](https://lichtblick-kino.org/biermann/)
 
 [#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
@@ -126,6 +120,8 @@ Michael Haneke:
 [Berlin – Filme der Stadt
 
 #### Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
+
+[#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
 
 [Berlin – Filme der Stadt
 
@@ -184,37 +180,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 ---
 
 heute:
-
-#### Mo 28.12.
-
-[16:30
-
-L’AmoreKasper
-
-in Anwesenheit des Regisseurs Albrecht Hirche
-
-Tickets](https://lichtblick-kino.org/lamore-kasper/)
-[18:15
-
-Berlin – Filme der Stadt
-
-Übergang – Ein Film für Thomas Heise
-
-Tickets](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
-[20:30
-
-Broken English – Marianne Faithfull (OmU)
-
-Tickets](https://lichtblick-kino.org/broken-english/)
-[22:15
-
-Mathieu Kassovitz:
-
-Hass – La Haine (OmeU)
-
-Tickets](https://lichtblick-kino.org/la-haine-wa/)
-
----
 
 #### Di 29.12.
 

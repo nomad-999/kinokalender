@@ -944,6 +944,10 @@ Oper in drei Akten von John Adams](https://www.field-notes.berlin/kalender/nixon
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-67)
 
+[## Trio Müller-Parkins-Koole
+
+20:00 Uhr | Morphine Raum](https://www.field-notes.berlin/kalender/trio-muller-parkins-koole)
+
 Montag, 11.01.27
 
 [## Neukölln. Oliwa. Sonic Portrait.
@@ -960,17 +964,17 @@ Dienstag, 12.01.27
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-69)
 
-[## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
-
-20:00 Uhr | Philharmonie, Kammermusiksaal
-
-Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
-
 [## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
 
 20:00 Uhr
 
 Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
+
+[## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
+
+20:00 Uhr | Philharmonie, Kammermusiksaal
+
+Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
 
 Mittwoch, 13.01.27
 

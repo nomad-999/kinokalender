@@ -7,21 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 28. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Akt-Produkt label party! Two new releases presentation: SIC!+ Alexander Markvart - guitar, objects Stanislav Makovsky - piano, electronics Max Evstropov - voice, electronics + Darya Zvezdina - electronics, voice Grisha Mumrikov - bass clarinet Andrey Guryanov - electronics solo Grisha Mumrikov - bass clarinet, electronics duo: Axel Dörner - trumpet Alexander Markvart - guitar, objects Logs: Darya Zvezdina - electronics Andrey Guryanov - electronics Entrance in the courtyard, Aufgang II, 1OG Doors 19:00, music a bit later | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 28. | 12. | 26 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
-| | | | | | --- | --- | | Monday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=35) [*web\_asset*](https://madameclaude.de) [*place*](http://maps.google.com/maps?q=L%C3%BCbbener+Strasse+19+,+Berlin,+Deutschland&hl=en&ie=UTF8&sll=52.486537,13.429386&sspn=0.002734,0.004882&hnear=L%C3%BCbbener+Stra%C3%9Fe+19,+10997+Berlin,+Germany&t=m&z=16&iwloc=A) |
-| [Madame Claude](https://www.echtzeitmusik.de/index.php?page=venue&id=35) | | | | | | Experimontag HOTARU - guitar, electronics, ambient/noise (JP/BER) Mirco Magnani & Valentina Bardazzi - ambient, live audiovisual performance (IT) Jurassique Parque (DJ-Set) Donation Based. Doors: 19:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 28. | 12. | 26 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Improvisation and the Reimagining of Classical Traditions Set 1: Isabel Anders - Piano Solo: „24 IMPROVISED PRÉLUDES" 24 IMPROVISED PRÉLUDES is a cycle of 24 solo piano improvisations inspired by the composer Alexander Scriabin. Marked by a distinctly composed character, the preludes are characterized by harmonic ambiguity, color, and expressive intensity. Pages in different colors provide a framework reflecting the character of each section. The cycle unfolds in three parts: an opening, a central section, and a final group of preludes. From the central section onward, the atmosphere becomes increasingly intense. Rhythmic pulse and sharp accentuation emerge, creating a sense of urgency and dramatic expression. Set 2: Julia Biłat - Cello Solo: „Absolutely disgraceful XXX” Julia Biłat improvises intense musical forms in which sound and performative presence become inseparable. She expands the cello through voice and movement, and for this project she combines her own work with the late 20th-century cello repertoire, building a bridge between improvisation, performance, and the European classical music tradition. By uniting her various influences, she furthers the ongoing renaissance of the cello as an instrument open to new approaches, techniques, styles and improvisation. Music: Britten, Penderecki, Saariaho, Biłat This project is supported by the GEMA Stiftung. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 29. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Tuesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
 | [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Strange Loops - A series of concerts dedicated to performances which employ feedback as a creative device vol II, featuring: Edith Steyer sax, speaker Isaac Ray electronics, voice, poetry Peter Strickmann objects, winds, table [live visuals by DMITD] Artist Info: Edith Steyer https://www.edith-steyer.de/ Isaac Ray https://www.youtube.com/watch?v=OxAmuS3uA0g Peter Strickmann https://peterstrickmann.info/ DMITD https://www.instagram.com/dmitd/ doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
@@ -180,6 +165,11 @@
 | | 16. | 01. | 27 | | | Prinzenallee 60, 13359 | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | encounters bookspace | | | | | | Evening Concert Series at encounters bookspace Solo: Kari Watson Solo: Min Yoon Doors: 20:00 Music: 20:30 Suggested donation: 10€-20€ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 16. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
+| | | | | | --- | --- | | Saturday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
+| [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | Der Kafka-Code: TRANSFORMERS The composer-performer trio of Chatschatur Kanajan, Alexey Kokhanov and Natalia Pschenitschnikova, transforms Kafka’s unsettling world into a sonic experience of our present. Three musical perspectives. A trialogue between acoustic instruments, electronics, voices and sound objects. Silence becomes the fourth presence. Doors 20:00 - Start 20:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 17. | 01. | 27 | | | Reinbeckstraße 9, 12459 Berlin Schöneweide | | |
