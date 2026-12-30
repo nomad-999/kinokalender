@@ -31,8 +31,6 @@ Flipbook cinema – Program for Children
 
 (Anti-)Fascist Afterimages (I)
 
-A Genre of His Very Own –  The Films of Kleber Mendonça Filho
-
 FU Seminar: Listening to film — music and sound in talkies
 
 Filmmakers’ Choice:  Seven women filmmakers
@@ -68,21 +66,8 @@ Next month
 
 Reset filters
 
-## Found 63 results
+## Found 62 results
 
-* Tue 29.12. 19:00
-
-[A Genre of His Very Own –  The Films of Kleber Mendonça Filho](https://www.arsenal-berlin.de/en/cinema/film-series/ein-eigenes-genre-die-filme-von-kleber-mendonca-filho/)
-
-### [O Agente Secreto](https://www.arsenal-berlin.de/en/cinema/film-screening/o-agente-secreto-6142/)
-
-Kleber Mendonça Filho Brazil, France, Netherlands, Germany 2025
-
-DCP Original version with English subtitles 161 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9845)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/o-agente-secreto-6142/calendar.ics)
 * Wed 30.12. 20:00
 
 [Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
@@ -197,6 +182,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9854)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6169/calendar.ics)
 * Sun 03.01. 19:30
++ Thu 21.01. 21:00
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 

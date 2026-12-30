@@ -47,8 +47,6 @@ Kurzdokus, Underground- und Experimentalfilme – mit Plastic People of the Univ
 
 ### Spielfilm
 
-[#### Le città di pianura – Eine letzte Runde (OmU)](https://lichtblick-kino.org/le-citta-di-pianura/)
-
 [Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
 
 Wim Wenders:
@@ -109,12 +107,6 @@ Michael Haneke:
 
 ### Dokumentarfilm
 
-[#### Biermann](https://lichtblick-kino.org/biermann/)
-
-[#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
-
-[#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
-
 [Florentina Holzinger:
 
 #### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
@@ -123,7 +115,13 @@ Michael Haneke:
 
 #### Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
 
+[#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
+
 [#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
+
+[#### Biermann](https://lichtblick-kino.org/biermann/)
+
+[#### Helene Weigel – Revolutionärin im Rampenlicht](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
 
 [Berlin – Filme der Stadt
 
@@ -184,31 +182,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 ---
 
 heute:
-
-#### Di 29.12.
-
-[16:30
-
-Biermann
-
-Tickets](https://lichtblick-kino.org/biermann/)
-[18:30
-
-Einar Schleef – Ich habe kein Deutschland gefunden
-
-Tickets](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
-[20:15
-
-Helene Weigel – Revolutionärin im Rampenlicht
-
-Tickets](https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/)
-[22:15
-
-Le città di pianura – Eine letzte Runde (OmU)
-
-Tickets](https://lichtblick-kino.org/le-citta-di-pianura/)
-
----
 
 #### Mi 30.12.
 

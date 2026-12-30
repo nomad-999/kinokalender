@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 29. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Tuesday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Strange Loops - A series of concerts dedicated to performances which employ feedback as a creative device vol II, featuring: Edith Steyer sax, speaker Isaac Ray electronics, voice, poetry Peter Strickmann objects, winds, table [live visuals by DMITD] Artist Info: Edith Steyer https://www.edith-steyer.de/ Isaac Ray https://www.youtube.com/watch?v=OxAmuS3uA0g Peter Strickmann https://peterstrickmann.info/ DMITD https://www.instagram.com/dmitd/ doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 29. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Tuesday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | SPATZ Tobias Delius - tenor sax, clarinet Declan Forde - piano Jonas Westergaard - double bass Steve Heather - drums https://alterschwedewedding.de/ https://jazzassi.de/ Donations sliding scale 10-20 Euro | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 30. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | FAUSTROLL 4 Dirk Steglich - Klarinette Ruth Schepers - Klarinette Rolf Sudmann - Banjo Jason John Liebert - Sousaphon https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
@@ -352,6 +342,11 @@
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | LIP AND OUT Jordina Milla - piano John Edwards - bass Zlatko Kaučič - drums, percussion Harri Sjöström - soprano & sopranino saxophone doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 25. | 02. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" ACUTANCE: STROBL / GRAEWE / SANDERS Laura Strobl (AT): viola Georg Graewe (AT): piano Mark Sanders (UK): drums Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/acutance/ -- 19:00–19:45 Pre-concert soundwalk with Thomas Gerwin A guided soundwalk exploring the acoustic environment around the exploratorium berlin, inviting participants to discover everyday sounds through attentive listening. Participation is free of charge. Please register by 24.02. Meeting point: in front of the restaurant Mokja. | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 01. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Monday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Opening night of 2027 with Berlin Improvisers Orchestra (sound installation) Henrik Walsdorff (saxophone) Anna Kaluza (saxophone) Manuel Miethe (saxophone) Robert Würz (saxophone) Nikolaus Neuser (trumpet) Gerhard Gschlößl (trombone) Abigail Sanders (french horn) Marja von Kriegstein (electronics, objects) Amy Green (vocals) Tomas Becket (piano) Tommaso Vespo (piano) Roman Stolyar (piano, flute) Guilherme Rodrigues (cello) Vincent Laju (cello) Nick Parry (cello) Dietrich Petzold (viola) Gerhard Uebele (violin) Klaus Kürvers (double bass) Horst Nonnenmacher (double bass) Jan Roder (double bass) Ulf Mengersen (double bass) Willi Kellers (drums) Marcello Busato (drums) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1380328374172782 | | |
@@ -375,6 +370,11 @@
 | | 10. | 03. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=66) [*web\_asset*](https://panda-platforma.berlin/) [*place*](https://www.google.com/maps/place/Knaackstra%C3%9Fe+97,+10435+Berlin/@52.5403119,13.4120591,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851ffb8684a91:0x321f1fce9be96546!8m2!3d52.5403087!4d13.4142478) |
 | [PANDA platforma](https://www.echtzeitmusik.de/index.php?page=venue&id=66) | | | | | | THE MAKERS Simon Rose - baritone saxophone Matthias Bauer - bass Sofia Borges - drums doors 20:00 concert 20:30 more infos: https://panda-platforma.berlin/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 11. | 03. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" STANGL / HAUTZINGER: OXYMORA Burkhard Stangl (AT): guitar, electronics Franz Hautzinger (AT): quarter-tone trumpet, electronics JAAP BLONK / BIRGIT ULHER Jaap Blonk (NL): electronics, voice Birgit Ulher (DE): trumpet, radio, loudspeakers, objects Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/stangl-hautzinger-jaap-blonk-birgit-ulher/ -- 19:00–19:45 Pre-concert soundwalk with Thomas Gerwin A guided soundwalk exploring the acoustic environment around the exploratorium berlin, inviting participants to discover everyday sounds through attentive listening. Participation is free of charge. Please register by 10.03. Meeting point: in front of the restaurant Mokja. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 17. | 03. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
@@ -422,6 +422,11 @@
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 311 (sound installation) -Set 1- Hans Otto (drums) Nils Feldmann (saxophone) Marcel Siegel (bass) -Set 2- Korhan Erel (sound, electronics) Nicolas Wiese (visuals) Min Yoon (post-butoh dance) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/3493133494200243 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 11. | 04. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Sunday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" OTOMO YOSHIHIDE / CHRIS PITSIOKOS Otomo Yoshihide (JP): turntables, guitar Chris Pitsiokos (US/DE): laptop computer, alto saxophone + ERIKM / GAUDENZ BADRUTT ErikM (FR): electronic device (idiosyncrasy) Gaudenz Badrutt (CH): electronic device Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/otomo-yoshihide-chris-pitsiokos-erikm-gaudenz-badrutt/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 14. | 04. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 312 (sound installation) -Set 1- Edith Steyer (clarinet, alto saxophone) Sofia Salvo (baritone saxophone) Chris Heenan (soprano saxophone, contrabass clarinet) -Set 2- Isabelle Schad (movement) Chris Pitsiokos (saxophone) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1721420419583985 | | |
@@ -435,6 +440,11 @@
 | | 28. | 04. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 314 (sound installation) -Set 1- Angela Wingerath (vocal) Gerhard Gschlössl (trombone) Reiner Hess (alt-saxophone) -Set 2- he Noisebringers Maria Sappho Henry McPherson Brice Catherin Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1135207198920385 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 29. | 04. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" DEMIERRE / ERB / LONBERG-HOLM Jacques Demierre (CH): piano Christoph Erb (CH): saxophones Fred Lonberg-Holm (US): cello, electronics Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/demierre-erb-lonberg-holm/ -- 19:00–19:45 Pre-concert soundwalk with Thomas Gerwin A guided soundwalk exploring the acoustic environment around the exploratorium berlin, inviting participants to discover everyday sounds through attentive listening. Participation is free of charge. Please register by 28.04. Meeting point: in front of the restaurant Mokja. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 05. | 05. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
@@ -452,6 +462,11 @@
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 317 (sound installation) -Set 1- Ingolfur Vilhjalmsson (bass clarinet) Mariangela Tinelli (dance) Maria Rutanen (dance) -Set 2- Pudlax Jan Pudlák (piano, synth) Klára Pudláková (double bass) Jakub Švejnar (drum, objects, electronics) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1037648729335647 | | |
 | | | | | | | | | |
 | | | | | | | | | |
+| | 21. | 05. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert & Talk Series "Sound & Lecture" SOUND & LECTURE N° 31 PETER MICHAEL HAMEL – CONTINUOUS CREATION Peter Michael Hamel (DE): (prepared) piano Thelonious Hamel (DE/AT): electronics, sound objects, clarinet Jenny Szabo (AT/BE): physical theatre Moderation: Mathias Maschat Talk in German Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/think/sound-lecture-n31-peter-michael-hamel-continuous-creation/ -- 19:00–19:45 Pre-concert soundwalk with Thomas Gerwin A guided soundwalk exploring the acoustic environment around the exploratorium berlin, inviting participants to discover everyday sounds through attentive listening. Participation is free of charge. Please register by 20.05. Meeting point: in front of the restaurant Mokja. | | |
+| | | | | | | | | |
+| | | | | | | | | |
 | | 26. | 05. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 318 (sound installation) -Set 1- Duo Vellvm + special guest -Set 2- Ulysse Loup (electric bass, objects) Darius Heid (piano) Nana Pi (saxophone) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/2119092645418392 | | |
@@ -460,6 +475,11 @@
 | | 02. | 06. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 319 (sound installation) -Set 1- Matthias Bauer (double bass) Wolfgang Schliemann (percussion) Claudia Risch (bass clarinet, flute) -Set 2- Louise Chavanon (flute, electronics) Armand Pesnel (double bass) Ganesh García (piano) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1095090443317084 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 03. | 06. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Thursday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" BOB OSTERTAG: THE BOOK OF HOURS Audrey Chen (TW/US/DE): voice Phil Minton (UK): voice Bob Ostertag (US): samples, electronics, composition Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/bob-ostertag-the-book-of-hours/ -- 19:00–19:45 Pre-concert soundwalk with Thomas Gerwin A guided soundwalk exploring the acoustic environment around the exploratorium berlin, inviting participants to discover everyday sounds through attentive listening. Participation is free of charge. Please register via by 02.06. Meeting point: in front of the restaurant Mokja. | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 09. | 06. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
@@ -480,6 +500,16 @@
 | | 23. | 06. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
 | | | | | | --- | --- | | Wednesday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=64) [*web\_asset*](https://www.hosekcontemporary.com/) [*place*](https://www.google.com/maps/place/M%C3%A4rkisches+Ufer+1z,+10179+Berlin/@52.51373,13.4092551,475m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a84e2422a3dd9b:0xbd40c0b5923dd2ec!8m2!3d52.51373!4d13.41183!16s%2Fg%2F11hbn2tq0q?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw) |
 | [Hošek Contemporary](https://www.echtzeitmusik.de/index.php?page=venue&id=64) | | | | | | Improvised & Experimental No. 322 (sound installation) -Set 1- Ushara Dilrukshan (voice, cello, electronics) Aisling Marnane (viola) -Set 2- Selman Yücetürk (violin) Peter Bretsch (piano) Berglind Thrastardottir (voice) Admission: Suggested donation 10 € at the doors Doors: 19:00, Start: 19:30 https://www.facebook.com/events/1838690500491579 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 27. | 06. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Sunday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" EDDIE PRÉVOST 85 – ON PERCUSSION Liz Allbee (US/DE): trumpet Kai Fagaschinski (DE): clarinet Magda Mayas (DE): piano Eddie Prévost (UK): percussion Silvan Schmid (CH): trumpet Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The ticket is valid for both concerts at 17:00 and 20:00. The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/eddie-prevost-85-on-percussion/ | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 27. | 06. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
+| | | | | | --- | --- | | Sunday | 20.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=26) [*web\_asset*](http://www.exploratorium-berlin.de) [*place*](https://goo.gl/maps/rV2BeDHufssvDpaS9) |
+| [exploratorium berlin](https://www.echtzeitmusik.de/index.php?page=venue&id=26) | | | | | | Concert Series "Improvisation International" EDDIE PRÉVOST 85 – ON DRUMS Sounding-Out: Golding / Brice / Prévost feat. Silvan Schmid Binker Golding (UK): saxophone Olie Brice (UK): double bass Eddie Prévost (UK): drums Silvan Schmid (CH): trumpet Admission: 15/12/6 € (normal price/reduced price/Berechtigungsausweis) The ticket is valid for both concerts at 17:00 and 20:00. The box office opens at 19:30. Please pay in cash. Card payment is not possible. Main entrance (via the restaurant Mokja) https://exploratorium-berlin.de/en/events/stage/eddie-prevost-85-on-drums/ | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 30. | 06. | 27 | | | Motor Ship HEIMATLAND, Märkisches Ufer 1z, 10179 Berlin | | |
