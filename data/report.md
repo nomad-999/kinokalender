@@ -1,21 +1,18 @@
-# Calendar check, 30 Dec 2026 06:17
+# Calendar check, 30 Dec 2026 14:18
 
 | Source | This run | Upcoming | Last confirmed |
 |---|---|---:|---|
-| ⚠️ Kino Arsenal | read, 3 events, DROPPED from 39 to 3 upcoming | 3 | 2026-12-30 06:17 |
-| echtzeitmusik | read, 53 events | 53 | 2026-12-30 06:17 |
-| field notes | read, 104 events | 92 | 2026-12-30 06:17 |
-| fsk Kino | read, 77 events | 77 | 2026-12-30 06:17 |
-| KM28 | page unchanged, 6 events | 0 | 2026-12-30 06:17 |
-| Kino Krokodil | read, 95 events | 94 | 2026-12-30 06:17 |
-| ⚠️ Lichtblick-Kino | read, 4 events, DROPPED from 107 to 4 upcoming | 4 | 2026-12-30 06:17 |
-| Spore Initiative | read, 9 events | 9 | 2026-12-30 06:17 |
-| Zeughauskino | page unchanged, 86 events | 86 | 2026-12-30 06:17 |
+| Kino Arsenal | page unchanged, 3 events | 3 | 2026-12-30 14:18 |
+| echtzeitmusik | read, 52 events | 52 | 2026-12-30 14:18 |
+| field notes | page unchanged, 104 events | 92 | 2026-12-30 14:18 |
+| fsk Kino | page unchanged, 77 events | 77 | 2026-12-30 14:18 |
+| KM28 | page unchanged, 6 events | 0 | 2026-12-30 14:18 |
+| Kino Krokodil | page unchanged, 95 events | 94 | 2026-12-30 14:18 |
+| Lichtblick-Kino | page unchanged, 4 events | 4 | 2026-12-30 14:18 |
+| Spore Initiative | page unchanged, 9 events | 9 | 2026-12-30 14:18 |
+| Zeughauskino | page unchanged, 86 events | 86 | 2026-12-30 14:18 |
 
-## Needs a look
-
-- **Kino Arsenal**: read, 3 events, DROPPED from 39 to 3 upcoming. What the AI read is in `data/pages/arsenal.md`.
-- **Lichtblick-Kino**: read, 4 events, DROPPED from 107 to 4 upcoming. What the AI read is in `data/pages/lichtblick.md`.
+No problems found.
 
 ## Same source, same time and place
 Fine for cinemas with several screens; otherwise possibly a duplicate.
@@ -29,8 +26,8 @@ Fine for cinemas with several screens; otherwise possibly a duplicate.
 
 ## Merged across sources (5)
 
-- 2027-01-07 20:00 “Concert Series "Improvisation International": LAUREN NEWTON / JOËLLE LÉANDRE” (echtzeitmusik; also field notes)
+- 2027-01-07 20:00 “Concert Series "Improvisation International": Lauren Newton / Joëlle Léandre” (echtzeitmusik; also field notes)
 - 2027-01-10 20:30 “Matthias Müller / Andrea Parkins / Matthias Koole” (echtzeitmusik; also field notes)
 - 2027-01-13 20:30 “DIE ENTTÄUSCHUNG” (echtzeitmusik; also field notes)
-- 2027-01-16 20:00 “Evening Concert Series at encounters bookspace” (echtzeitmusik; also field notes)
 - 2027-01-16 20:30 “Der Kafka-Code: TRANSFORMERS” (echtzeitmusik; also field notes)
+- 2027-01-16 20:30 “Evening Concert Series at encounters bookspace” (echtzeitmusik; also field notes)
