@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
+[echzteitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,6 +65,11 @@
 | | 06. | 01. | 27 | | | Gierkeplatz, 10585 Berlin Charlottenburg | | |
 | | | | | | --- | --- | | Wednesday | 20.15 | | | | | | |
 | Luisen105 | | | | | | Concerts at: LUISEN105 First set: Chris Pitsiokos - solo saxophone Second set: Dan Peter Sunderland (bass) and Joss Turnball (percussion) LUISEN105 is a monthly series for improvised music. The concerts take place in the intimate choir hall behind the Luisenkirche Berlin-Charlottenburg, a space designed for focused listening Doors 8.15pm / Concert 8:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 07. | 01. | 27 | | | Turmstraße 10, 10559 Berlin Moabit | | |
+| | | | | | --- | --- | | Thursday | 19.30 | | | | | | |
+| JVB e.V. | | | | | | Home is an ecosystem: Vizinhanças + sonic meditation Marcelo Amorim (video art) · David Balica, Vidanova Ensemble (composition) · Sofia Grassi (cello) A listening evening by Circle Works. Marcelo AmorimÂ´s video installation Vizinhanças returns to 1940s Brazil, with a soundtrack by David Balica. Then a sonic meditation: Sofia Grassi performs a Balica composition live, followed by a recording of another. Bring a blanket. doors open at 19:30 / suggested donation 10-20 euros | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 07. | 01. | 27 | | | Zossener Straße 24 10961 Berlin Kreuzberg | | |
@@ -222,7 +227,7 @@
 | [Liebig12](https://www.echtzeitmusik.de/index.php?page=venue&id=71) | | | | | | Straße 2 2nd edition of an audiovisual performance series around street photography Set 1: Carina Khorkhordina (trumpet) + Kevin Lee (photography) Set 2: Manuel Carbone (electronics and amplified objects) + Kevin Lee (photography) “Straße” is a new series of audiovisual performances exploring the synesthetic intersection of live sound and street photography. Photographers aren´t present in person, expressing themselves through their photographs. Portfolios :instagram.com/unseen\_under · manuelcarbone.com · khorkhordina.org Admission: 15€ / 10€ (reduced) Doors 19:00 / Performances Start -19:30 | | |
 | | | | | | | | | |
 | | | | | | | | | |
-| | 22. | 01. | 27 | | | Jonasstraße 1, 12053 | | |
+| | 22. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | Maximilian Breu - Drums, voc David Birschel - Git Garaschig, punkig, metallig, blastig, krumm und gerade, proggigund fetzig ist alles dabei. Aber weil improvisieren Spaß macht, werden live auch weiterhin FreeMetal Fetzungen fabriziert. Da hat dann wirklich jede\*r was davon. Presented by Pepp-Music | | |
 | | | | | | | | | |
@@ -250,6 +255,16 @@
 | | 25. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
 | | | | | | --- | --- | | Monday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
 | [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Set 1: Turnbull/Sundland Joss Turnbull - percussion & electronics Dan Peter Sundland - bass & voice Turnbull/Sundland is the meeting of two strong creative improvisers on their respective electroacoustic instruments; Joss Turnbull on his integrated percussion- and electronics sound world and Dan Peter Sundland on his expanded concept of electric bass. The convergence of these expressions is a deep and energetic journey through a rich tapestry of textural exchanges and percussive statements, where percussion, bass, electronics and voices weave together and come apart as naturally and powerfully as water flowing Set 2: Bachmann/ Fischer/ Schick Ignaz Schick - alto saxophone Leo Bachmann - tuba Flo Fischer - drums Dieses Trio ist eine Wiedervereinigung der beiden Musiker Leo Bachmann und Ignaz Schick nachdem sie vor 30 Jahren intensiv in Berlin zusammen gearbeitet haben. Ergänzt durch den Schlagzeuger Flo Fischer ergibt sich ein spannendes Trio das zwischen kammermusiklaischer Improvisation und zeitgenössischem Jazz oszilliert. Die ungewöhnliche Besetzung von Tuba und Altsaxophon mit Schlagzeug verspricht spannende Klangfarben und rhythmisch präzise Interaktionen. | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 26. | 01. | 27 | | | Konzerthaus Berlin, Gendarmenmarkt 2, 10117 Berlin | | |
+| | | | | | --- | --- | | Tuesday | 19.00 | | | | | | |
+| Werner Otto Saal | | | | | | STOP OVER 6 – Large Ensembles | Part 1 Asian Art Ensemble : original works and compositions of Wolf Kerschek and Stefan Schultze | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 27. | 01. | 27 | | | Konzerthaus Berlin, Gendarmenmarkt 2, 10117 Berlin | | |
+| | | | | | --- | --- | | Wednesday | 19.00 | | | | | | |
+| Werner Otto Saal | | | | | | STOP OVER 6 – Large Ensembles | Part 2 Spielvereinigung Sued: works of Rebecca Trescher Frank GratkowskiÂ´s Uidhean Ensemble: Frank Gratkowski Cruinneachadh (UA) | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 27. | 01. | 27 | | | Knaackstraße 97 (i.d. Kulturbrauerei, Gebäude 8) 10435 Berlin | | |

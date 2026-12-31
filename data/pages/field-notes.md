@@ -759,7 +759,7 @@ Donnerstag, 31.12.26
 
 17:00 Uhr | Galerie im Saalbau
 
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-57)
+Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-57)
 
 <!-- https://www.field-notes.berlin/kalender?date=01.01.2027 -->
 * [Startseite](https://www.field-notes.berlin/)
