@@ -47,17 +47,11 @@ Kurzdokus, Underground- und Experimentalfilme – mit Plastic People of the Univ
 
 ### Spielfilm
 
-[Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
-
-Wim Wenders:
-
-#### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
-
-[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
-
 [Valeska Grisebach:
 
 #### Das geträumte Abenteuer (OmU)](https://lichtblick-kino.org/das-getraeumte-abenteuer/)
+
+[#### La bola negra (OmeU/OmU)](https://lichtblick-kino.org/la-bola-negra/)
 
 [Filmklassiker im Lichtblick-Kino:
 
@@ -87,6 +81,12 @@ David Lynch:
 
 #### Carrie – Des Satans jüngste Tochter (OmU)](https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/)
 
+[Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
+
+Wim Wenders:
+
+#### Der Himmel über Berlin (OmeU)](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
+
 [Filmklassiker im Lichtblick-Kino
 
 Rainer Werner Fassbinder:
@@ -107,10 +107,6 @@ Michael Haneke:
 
 ### Dokumentarfilm
 
-[Florentina Holzinger:
-
-#### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
-
 [Berlin – Filme der Stadt
 
 #### Berlin – Prenzlauer Berg: Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990 (OmeU)](https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/)
@@ -118,6 +114,10 @@ Michael Haneke:
 [#### Einar Schleef – Ich habe kein Deutschland gefunden](https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/)
 
 [#### Übergang – Ein Film für Thomas Heise](https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/)
+
+[Florentina Holzinger:
+
+#### Eternity (OmU)](https://lichtblick-kino.org/eternity/)
 
 [#### Biermann](https://lichtblick-kino.org/biermann/)
 
@@ -182,39 +182,6 @@ Ideen für eine notwendige Revolution](https://lichtblick-kino.org/jeder-acker-j
 ---
 
 heute:
-
-#### Mi 30.12.
-
-[16:00
-
-Animationsfilm für die ganze Familie
-
-Papayas große Reise
-
-Tickets](https://lichtblick-kino.org/papayas-grosse-reise/)
-[17:30
-
-Filmklassiker im Lichtblick-Kino / Berlin – Filme der Stadt
-
-*Wim Wenders:*
-
-Der Himmel über Berlin (OmeU)
-
-Tickets](https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/)
-[19:45
-
-Florentina Holzinger:
-
-Eternity (OmU)
-
-Tickets](https://lichtblick-kino.org/eternity/)
-[21:00
-
-La bola negra (OmeU)
-
-Tickets](https://lichtblick-kino.org/la-bola-negra/)
-
----
 
 #### Do 31.12.
 

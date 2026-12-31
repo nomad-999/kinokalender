@@ -1,13 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Mi., 30. 12.
-
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 17:30
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 18:00
-* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 20:00
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 20:45
-
 ### Fr., 1. 1.
 
 * [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 12:30

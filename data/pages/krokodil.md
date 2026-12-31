@@ -6,18 +6,6 @@ Titel, Sprache
 
 Regisseur\*in
 
-Mi. 30.12.
-
-20:00 Uhr
-
-## **Betriebs­fe­ri­en – *З НОВИМ*** ***РОКОМ!***
-
-Mehr Infos
-
-[Alle Termine](https://kino-krokodil.de/film/betriebsferien-%d0%b7-%d0%bd%d0%be%d0%b2%d0%b8%d0%bc-%d1%80%d0%be%d0%ba%d0%be%d0%bc/)
-
-Vom 21. Dezem­ber bis zum 2. Janu­ar bleibt unser Kino geschlos­sen. Wir wün­schen fro­he Festtage!
-
 Do. 31.12.
 
 20:00 Uhr
@@ -68,6 +56,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Finn­land / Deutsch­land / Nie­der­lan­de / Schwe­den 2026, 93 min, Fin­nisch mit deut­schen UT
 
 Regie: Mar­kus Leh­mus­ru­usu *Finn­lands offi­zi­el­ler Bei­trag für die Aca­de­my Awards® – Bes­ter inter­na­tio­na­ler Spielfilm*
@@ -91,6 +81,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -124,6 +116,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
 Regie: Peter Badel, Chris Wright
@@ -152,6 +146,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Öster­reich 2026, 86 min, deut­sche Originalfassung
 
 Regie: Tiz­za Covi, Rai­ner Frimmel
@@ -176,6 +172,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Finn­land / Deutsch­land / Nie­der­lan­de / Schwe­den 2026, 93 min, Fin­nisch mit deut­schen UT
 
 Regie: Mar­kus Leh­mus­ru­usu *Finn­lands offi­zi­el­ler Bei­trag für die Aca­de­my Awards® – Bes­ter inter­na­tio­na­ler Spielfilm*
@@ -197,6 +195,8 @@ Peter Badel, Chris Wright nach einer Idee von Tho­mas Heise
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -226,6 +226,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Öster­reich 2026, 86 min, deut­sche Originalfassung
 
 Regie: Tiz­za Covi, Rai­ner Frimmel
@@ -250,6 +252,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Finn­land / Deutsch­land / Nie­der­lan­de / Schwe­den 2026, 93 min, Fin­nisch mit deut­schen UT
 
 Regie: Mar­kus Leh­mus­ru­usu *Finn­lands offi­zi­el­ler Bei­trag für die Aca­de­my Awards® – Bes­ter inter­na­tio­na­ler Spielfilm*
@@ -271,6 +275,8 @@ Peter Badel, Chris Wright nach einer Idee von Tho­mas Heise
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -301,6 +307,8 @@ Fran­ces­co Sossai
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Ita­li­en / Deutsch­land 2025, 98 min, ita­lie­ni­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -330,6 +338,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Finn­land / Deutsch­land / Nie­der­lan­de / Schwe­den 2026, 93 min, Fin­nisch mit deut­schen UT
 
 Regie: Mar­kus Leh­mus­ru­usu *Finn­lands offi­zi­el­ler Bei­trag für die Aca­de­my Awards® – Bes­ter inter­na­tio­na­ler Spielfilm*
@@ -351,6 +361,8 @@ Peter Badel, Chris Wright nach einer Idee von Tho­mas Heise
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -381,6 +393,8 @@ Fran­ces­co Sossai
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Ita­li­en / Deutsch­land 2025, 98 min, ita­lie­ni­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -407,6 +421,8 @@ Peter Badel, Chris Wright nach einer Idee von Tho­mas Heise
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -437,6 +453,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -464,6 +482,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Öster­reich 2026, 86 min, deut­sche Originalfassung
 
 Regie: Tiz­za Covi, Rai­ner Frimmel
@@ -485,6 +505,8 @@ Ulri­ke Ottinger
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/die-blutgraefin/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Öster­reich / Luxem­burg / Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -509,6 +531,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -537,6 +561,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -572,6 +598,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -599,6 +627,8 @@ And­rei Kutsila
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/letters-from-the-silenced-country-listy-vorfilm-when-the-sea-was-calm-%e1%83%a0%e1%83%9d%e1%83%aa%e1%83%90-%e1%83%96%e1%83%a6%e1%83%95%e1%83%90-%e1%83%98%e1%83%a7%e1%83%9d-%e1%83%9b%e1%83%a8/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Gol­de­ne Tau­be – Inter­na­tio­na­ler Wett­be­werb Dokumentarfilm
 
@@ -630,6 +660,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
 Regie: Peter Badel, Chris Wright
@@ -659,6 +691,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -694,6 +728,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -719,6 +755,8 @@ Peter Badel, Chris Wright nach einer Idee von Tho­mas Heise
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/uebergang/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
@@ -750,6 +788,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -777,6 +817,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -811,6 +853,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -867,6 +911,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Ita­li­en / Deutsch­land 2025, 98 min, ita­lie­ni­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
 Regie: Fran­ces­co Sossai
@@ -893,6 +939,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/die-blutgraefin/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Öster­reich / Luxem­burg / Deutsch­land 2026, 119 min, deut­sche Originalfassung
 
 Regie: Ulri­ke Ottinger
@@ -916,6 +964,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -943,6 +993,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -968,6 +1020,8 @@ Andrzej Klamt
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
@@ -1005,6 +1059,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1033,6 +1089,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1060,6 +1118,8 @@ Andrzej Klamt
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
@@ -1097,6 +1157,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1122,6 +1184,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
@@ -1157,6 +1221,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1183,6 +1249,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1208,6 +1276,8 @@ Andrzej Klamt
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
@@ -1245,6 +1315,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
 Regie: Andrey Zvyagintsev
@@ -1279,6 +1351,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1304,6 +1378,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -1331,6 +1407,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -1367,6 +1445,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -1401,6 +1481,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1426,6 +1508,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -1455,6 +1539,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -1489,6 +1575,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1514,6 +1602,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -1543,6 +1633,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -1577,6 +1669,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1602,6 +1696,8 @@ Cris­ti­an Mungiu
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
@@ -1628,6 +1724,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -1697,6 +1795,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -1767,6 +1867,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
 Regie: Andrey Zvyagintsev
@@ -1801,6 +1903,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1826,6 +1930,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -1877,6 +1983,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 
 Regie: Andrey Zvyagintsev
@@ -1911,6 +2019,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -1936,6 +2046,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -1987,6 +2099,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -2020,6 +2134,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -2071,6 +2187,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -2104,6 +2222,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -2152,6 +2272,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -2247,6 +2369,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
 Regie: Ina Borrmann
@@ -2297,6 +2421,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
 Regie: Andrzej Klamt, Frank Ahmann
@@ -2330,6 +2456,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -2381,6 +2509,8 @@ Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/fjord/)
 
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
+
 Rumä­ni­en / Frank­reich / Nor­we­gen / Schwe­den / Däne­mark / Finn­land 2026
 
 Eng­lisch | Nor­we­gisch | Rumä­nisch OF mit deut­schen UT
@@ -2408,6 +2538,8 @@ Andrzej Klamt
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 94 min, Ukrai­nisch | Rus­sisch mit deut­schen UT
 
@@ -2442,6 +2574,8 @@ Ina Borr­mann
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/guten-abend-du-schoene/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Deutsch­land 2026, 99 min, deut­sche Originalfassung
 
@@ -2492,6 +2626,8 @@ Andrey Zvyag­int­s­ev
 Mehr Infos
 
 [Alle Termine](https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/)
+
+[Tickets](https://booking.cinetixx.de/frontend/?kino=2700718608 "Tickets")
 
 Frank­reich / Deutsch­land / Lett­land 2026. 141 min, rus­si­sche Ori­gi­nal­fas­sung mit deut­schen UT
 

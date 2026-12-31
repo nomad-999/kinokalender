@@ -35,8 +35,6 @@ FU Seminar: Listening to film — music and sound in talkies
 
 Filmmakers’ Choice:  Seven women filmmakers
 
-Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film
-
 The DEFA Foundation presents: Ralf Schenk and Konrad Wolf
 
 Date
@@ -66,21 +64,8 @@ Next month
 
 Reset filters
 
-## Found 62 results
+## Found 61 results
 
-* Wed 30.12. 20:00
-
-[Magical History Tour:  Of Forms, Colors and Figures – Choreographies in Film](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tourvon-formen-farben-und-figuren-choreografien-im-film/)
-
-### [Some Like It Hot](https://www.arsenal-berlin.de/en/cinema/film-screening/some-like-it-hot-6144/)
-
-Billy Wilder USA 1959
-
-DCP Original version 122 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9846)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/some-like-it-hot-6144/calendar.ics)
 * Fri 01.01. 17:00
 + Sat 02.01. 17:00
 
@@ -196,6 +181,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9855)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/maddies-secret-6171/calendar.ics)
 * Mon 04.01. 20:00
++ Thu 21.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 

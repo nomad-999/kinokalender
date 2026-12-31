@@ -908,12 +908,6 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 
 Konzertreihe Improvisation International](https://www.field-notes.berlin/kalender/lauren-newton-joelle-leandre-0)
 
-[## TraumaZone + Quentin Tolimieri
-
-20:00 Uhr | exploratorium berlin
-
-Konzertreihe explorations](https://www.field-notes.berlin/kalender/traumazone-quentin-tolimieri)
-
 Freitag, 08.01.27
 
 [## Neukölln. Oliwa. Sonic Portrait.
@@ -964,17 +958,17 @@ Dienstag, 12.01.27
 
 Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-69)
 
-[## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
-
-20:00 Uhr
-
-Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
-
 [## Lisa Batiashvili, Robin Ticciati und das Chamber Orchestra of Europe
 
 20:00 Uhr | Philharmonie, Kammermusiksaal
 
 Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe)
+
+[## Sampling: Aktuelle Werke für Percussion und Live-Elektronik
+
+20:00 Uhr
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik)
 
 Mittwoch, 13.01.27
 
@@ -1013,6 +1007,12 @@ Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.ber
 19:00 Uhr | Tischlerei der Deutschen Oper Berlin
 
 Balance zwischen Freiheit und Chaos von Barock bis Jazz: Wo endet die Struktur, wo beginnt die Freiheit?](https://www.field-notes.berlin/kalender/3-tischlereikonzert-improvisation)
+
+[## TraumaZone + Quentin Tolimieri
+
+20:00 Uhr | exploratorium berlin
+
+Konzertreihe explorations](https://www.field-notes.berlin/kalender/traumazone-quentin-tolimieri)
 
 [## Kirill Petrenko eröffnet die Biennale der Berliner Philharmoniker
 

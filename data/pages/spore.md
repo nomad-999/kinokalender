@@ -1053,4 +1053,56 @@ All ages welcome
 in English,in Arabic
 public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
 
+## Saturday, 30. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sat 30.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sat 30.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sat 30.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)[Field Notes on Policing in Berlin Schools, 2026
+
+Screening, Publication Launch and Conversation
+
+Sat 30.01.27 15:00-18:00
+
+Spore hosts
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/field-notes-on-policing-in-berlin-schools-2026)[Subkontinental Cinema Week: Opening Night with Rehmat
+
+Film Screening
+
+Sat 30.01.27 17:30-22:00
+
+Spore hosts
+For free
+For adults
+in English,multilingual
+public](https://spore-initiative.org/en/programming/participate/subkontinental-cinema-week-opening-night-with-rehmat)
+
 undefined

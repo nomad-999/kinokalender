@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[tmueitechsikz](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 30. | 12. | 26 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | FAUSTROLL 4 Dirk Steglich - Klarinette Ruth Schepers - Klarinette Rolf Sudmann - Banjo Jason John Liebert - Sousaphon https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 30. | 12. | 26 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
-| | | | | | --- | --- | | Wednesday | 20.00 | | | | | | |
-| Little Stage Club | | | | | | Peppis Jahresabschlusskonzert: SALVO / SCHICK / KNEER / STEIDLE Ignaz Schick (alto sax) Sofia Salvo (baritone sax) Meinrad Kneer (double bass) Oliver Steidle (drums) | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 31. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
 | | | | | | --- | --- | | Thursday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
 | [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Sylvester 2027 at PAS Hey dear Friends and Berliners! Again we open PAS to celebrate the New 2027 Year. Come to us for a cozy party and great PAS atmosphere! Doors, exhibition, music, food open at 17:00. Food is included to ticket from our great chef Georgy Varlamov! TICKETS>>> https://www.eventim-light.com/de/a/6581d04b7b600262a66d60f8/e/6b2d424977bf2695673aaabf Main stage (Black Room) schedule: 17:00 – 18:20 DJ LG Soul 18:20 – 18:50 Lorena Izquierdo & Axel Dörner 18:50 – 19:20 ICNISP+: Matthias Koole, Marina Cyrino, Kaffe Matthews 19:20 – 19:50 Zone Null+: Burkhard Beins, Tony Elieh, Carina Khorkhordina 19:50 – 20:10 BUSÆXUS: Dr.Nexus & Marcello S. Busato 20:10 – 20:50 DJ Jack & Louise 20:50 – 21:40 Dog Plug+: Mazen Kerbaj, Maurice Louca, Tony Elieh, Samuel Hall 21:40 – 22:10 Polivoks trio: Samuel Hall, Adam Asnan, Alexander Markvart 21:10 – 22:30 Sir Black 22:30 – 23:30 PAS Band: Quentin Tolimieri, Joey Gavin, Boudewijn Verduin, Lasha Goginashvili, Barbarella, Marcello S. Busato, Alexander Markvart, Stas Makovsky, pani smuta, Lorena Izquierdo, Victoria and… 23:30 – 00:00 DJ Adam Asnan 00:00 – 01:30 DJ Coco Batata 01:30 – 03:00 DJ I. L. F. 03:00 – 04:00 DJ Cyclophren Corridor from 17:00: An exhibition in the corridor, open all evening from 17:00. “Along the Spree”, curator mirettte Artists: Joy Lee: painting & poem Sir Black: video projection & sound Werner Levant: video projection & sound Anita: painting & installation Seko : installation Mirettte : drawings Vika : Painting And a space to express yourself Karaoke room (T1): Opens at 23:20, self made Karaoke choose your song and sing as you wish! Residency Space (White Room): open from 17:00 for food, chill and exhibition. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
@@ -45,6 +35,11 @@
 | | 02. | 01. | 27 | | | Jonasstraße 1, 12053 Berlin Neukölln | | |
 | | | | | | --- | --- | | Saturday | 20.00 | | | | | | |
 | Little Stage Club | | | | | | The Great Berlin-Winter-Antidepressant Pepp-Music Jahreseröffnungskonzert: Joe Hertenstein´s "The Great Berlin-Winter-Antidepressant" featuring Tobias Delius and Meinrad Kneer Joe Hertenstein drums Tobias Delius saxophone Meinrad Kneer bass | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 03. | 01. | 27 | | | Weichselstraße 49 12045 Berlin Neukölln | | |
+| | | | | | --- | --- | | Sunday | 14.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=21) [*web\_asset*](http://www.ohrenhoch.org/) [*place*](http://maps.google.com/maps?f=q&hl=de&geocode=&q=weichselstr.+49,+Berlin&sll=37.0625,-95.677068&sspn=38.41771,75.322266&ie=UTF8&z=16&iwloc=addr) |
+| [ohrenhoch](https://www.echtzeitmusik.de/index.php?page=venue&id=21) | | | | | | SOUNDGALLERY - ohrenhoch-Sonntage - ohrenhoch-Kids durchgehend 14:00 - 21:00 Uhr "Superfrösche und Kröten Music" (Superfrogs and Toad Music) von den ohrenhoch-Kids 2012 in Kooperation mit dem Museum für Naturkunde Berlin "Regenwurmstadt & Maulwurfgarten" (Rainworm City & Mole Garden) von den ohrenhoch-Kids 2009 http://www.ohrenhoch.org/de/ohrenhochkids.html | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 04. | 01. | 27 | | | Lübbener Straße 19 10997 Berlin Kreuzberg | | |
@@ -225,6 +220,11 @@
 | | 21. | 01. | 27 | | | Liebigstraße 12 10247 Berlin | | |
 | | | | | | --- | --- | | Thursday | 19.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=71) [*web\_asset*](https://liebig12.net/about/) [*place*](https://www.google.com/maps/place/Liebigstra%C3%9Fe+12,+10247+Berlin/@52.5175116,13.4545018,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84e671906e453:0x93a293c95a04d368!8m2!3d52.5175084!4d13.4570767!16s%2Fg%2F11bw4j40jk?entry=ttu) |
 | [Liebig12](https://www.echtzeitmusik.de/index.php?page=venue&id=71) | | | | | | Straße 2 2nd edition of an audiovisual performance series around street photography Set 1: Carina Khorkhordina (trumpet) + Kevin Lee (photography) Set 2: Manuel Carbone (electronics and amplified objects) + Kevin Lee (photography) “Straße” is a new series of audiovisual performances exploring the synesthetic intersection of live sound and street photography. Photographers aren´t present in person, expressing themselves through their photographs. Portfolios :instagram.com/unseen\_under · manuelcarbone.com · khorkhordina.org Admission: 15€ / 10€ (reduced) Doors 19:00 / Performances Start -19:30 | | |
+| | | | | | | | | |
+| | | | | | | | | |
+| | 22. | 01. | 27 | | | Jonasstraße 1, 12053 | | |
+| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
+| Little Stage Club | | | | | | Maximilian Breu - Drums, voc David Birschel - Git Garaschig, punkig, metallig, blastig, krumm und gerade, proggigund fetzig ist alles dabei. Aber weil improvisieren Spaß macht, werden live auch weiterhin FreeMetal Fetzungen fabriziert. Da hat dann wirklich jede\*r was davon. Presented by Pepp-Music | | |
 | | | | | | | | | |
 | | | | | | | | | |
 | | 23. | 01. | 27 | | | Uferstraße 8-11, 13357 Berlin Wedding | | |
