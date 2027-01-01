@@ -32,9 +32,9 @@ activity
 
 exhibition
 
-2026
+2027
 
-December
+January
 
 Mon
 
@@ -50,7 +50,7 @@ Sat
 
 Sun
 
-**December**2026
+**January**2027
 
 Mon
 
@@ -1104,5 +1104,37 @@ For free
 For adults
 in English,multilingual
 public](https://spore-initiative.org/en/programming/participate/subkontinental-cinema-week-opening-night-with-rehmat)
+
+## Sunday, 31. January 2027
+
+[Fractured Lifeworlds
+
+Ovaherero and Nama Claims for Intergenerational Justice
+
+Sun 31.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,in English
+public](https://spore-initiative.org/en/programming/participate/fractured-lifeworlds-exhibition)[Times in Common
+
+Shaping Spaces for Gathering and Learning
+
+Sun 31.01.27 12:00-19:00
+
+For free
+All ages welcome
+in German,multilingual
+public](https://spore-initiative.org/en/programming/participate/times-in-common-exhibition)[Loss Gives Rise to Longing
+
+Songs of Refusal, Thread Returnings |
+نسيج ألحان العصيان والعودة
+
+Sun 31.01.27 12:00-19:00
+
+For free
+All ages welcome
+in English,in Arabic
+public](https://spore-initiative.org/en/programming/participate/loss-gives-rise-to-longing)
 
 undefined

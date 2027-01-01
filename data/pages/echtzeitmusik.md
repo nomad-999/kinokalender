@@ -1,5 +1,5 @@
 <!-- https://www.echtzeitmusik.de/index.php?page=calendar -->
-[echzteitmusik](https://www.echtzeitmusik.de/index.php)
+[echtzeitmusik](https://www.echtzeitmusik.de/index.php)
 
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 31. | 12. | 26 | | | Kaiserin-Augusta-Allee 101, 10553 Berlin, HH Aufgang II | | |
-| | | | | | --- | --- | | Thursday | 17.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=60) [*web\_asset*](http://pas-berlin.org) [*place*](https://www.google.com/maps/place/Kaiserin-Augusta-Allee+101,+10553+Berlin/@52.5255149,13.3176659,17z/data=!3m1!4b1!4m5!3m4!1s0x47a851167eef9443:0x4bab891adf5eb230!8m2!3d52.5255149!4d13.3198546) |
-| [PAS](https://www.echtzeitmusik.de/index.php?page=venue&id=60) | | | | | | Sylvester 2027 at PAS Hey dear Friends and Berliners! Again we open PAS to celebrate the New 2027 Year. Come to us for a cozy party and great PAS atmosphere! Doors, exhibition, music, food open at 17:00. Food is included to ticket from our great chef Georgy Varlamov! TICKETS>>> https://www.eventim-light.com/de/a/6581d04b7b600262a66d60f8/e/6b2d424977bf2695673aaabf Main stage (Black Room) schedule: 17:00 – 18:20 DJ LG Soul 18:20 – 18:50 Lorena Izquierdo & Axel Dörner 18:50 – 19:20 ICNISP+: Matthias Koole, Marina Cyrino, Kaffe Matthews 19:20 – 19:50 Zone Null+: Burkhard Beins, Tony Elieh, Carina Khorkhordina 19:50 – 20:10 BUSÆXUS: Dr.Nexus & Marcello S. Busato 20:10 – 20:50 DJ Jack & Louise 20:50 – 21:40 Dog Plug+: Mazen Kerbaj, Maurice Louca, Tony Elieh, Samuel Hall 21:40 – 22:10 Polivoks trio: Samuel Hall, Adam Asnan, Alexander Markvart 21:10 – 22:30 Sir Black 22:30 – 23:30 PAS Band: Quentin Tolimieri, Joey Gavin, Boudewijn Verduin, Lasha Goginashvili, Barbarella, Marcello S. Busato, Alexander Markvart, Stas Makovsky, pani smuta, Lorena Izquierdo, Victoria and… 23:30 – 00:00 DJ Adam Asnan 00:00 – 01:30 DJ Coco Batata 01:30 – 03:00 DJ I. L. F. 03:00 – 04:00 DJ Cyclophren Corridor from 17:00: An exhibition in the corridor, open all evening from 17:00. “Along the Spree”, curator mirettte Artists: Joy Lee: painting & poem Sir Black: video projection & sound Werner Levant: video projection & sound Anita: painting & installation Seko : installation Mirettte : drawings Vika : Painting And a space to express yourself Karaoke room (T1): Opens at 23:20, self made Karaoke choose your song and sing as you wish! Residency Space (White Room): open from 17:00 for food, chill and exhibition. Entrance in the courtyard, Aufgang II, 1OG Doors 17:00 | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 31. | 12. | 26 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
-| | | | | | --- | --- | | Thursday | 18.00 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
-| [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Richten25´s annual NYE party. THIS IS AN RSVP ONLY EVENT, PLEASE EMAIL US at odamusik@gmail.com acts: Trio Larghissimo (Okuda, Hatipoglu, Virtaranta) Musica de Caballeros Max Arsava Alexander Kranabetter & Margaret Unknown Chris Pitsiokos & Raiga Hayashi DJ krispelclear Doors at 18h. What happens after is anyone´s guess. | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
 | | | | | | --- | --- | | Friday | 20.00 | | | | | | |
 | Alter Schwede | | | | | | VOODOO CHILD (Woodstock Rock) IT/USA Matteo Amadei – guitar / Tamar Iberri – vocal, keyboards Degian – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |

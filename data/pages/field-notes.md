@@ -1,766 +1,3 @@
-<!-- https://www.field-notes.berlin/kalender?date=01.12.2026 -->
-* [Startseite](https://www.field-notes.berlin/)
-* Kalender
-
-# Kalender
-
-* Dezember 2026
-* Januar 2027
-* November 2026
-
-←
-→
-
-Genres
-
-* Neue Musik / Komponierte Musik
-* Echtzeitmusik / Composer Performer
-* Improvisierte Musik
-* Musiktheater / Oper
-* Elektronische / Elektroakustische Musik
-* Klangkunst / Sound Art
-* Kirchenmusik
-* Transtraditionelle Musik
-
-Format
-
-* Konzert
-* Performance
-* Installation / Ausstellung
-* Kinder und Jugendliche
-* Diskurs
-* Festival
-* Konzertreihe
-* Offene Probe
-
-Bezirk
-
-* Charlottenburg
-* Charlottenburg - Cloned
-* Charlottenburg - Cloned
-* Dahlem
-* Friedrichshain
-* Kreuzberg
-* Lichtenberg
-* Marzahn-Hellersdorf
-* Mitte
-* Moabit
-* Neukölln
-* Oberschöneweide
-* Pankow
-* Potsdam
-* Prenzlauer Berg
-* Reinickendorf
-* Schöneberg
-* Spandau
-* Steglitz
-* Tempelhof-Schöneberg
-* Tiergarten
-* Treptow-Köpenick
-* Wannsee
-* Wedding
-* Weißensee
-* Wilmersdorf
-* Zehlendorf
-
-Genre (field\_genre)
-
-Veranstaltungsformat (field\_veranstaltungsformat)
-
-Stadtteil (field\_district)
-
-date - Start
-
-Dienstag, 01.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-26)
-
-[## It's Gonna Rain
-
-20:00 Uhr | English Theatre Berlin
-
-A new work of music and dance theatre by Opera Lab Berlin](https://www.field-notes.berlin/kalender/its-gonna-rain-0)
-
-[## Hedda | Studies in Intimacy II
-
-20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
-
-Unerhörte Musik](https://www.field-notes.berlin/kalender/hedda-studies-intimacy-ii)
-
-[## Sonic Borderlines 2026 – Listening Series / Teil 1
-
-20:00 Uhr | Lettrétage
-
-Poetry Reading und Listening Workshop über Metaphern und das Unübersetzbare](https://www.field-notes.berlin/kalender/sonic-borderlines-2026-listening-series-teil-1)
-
-[## Unraveling Song
-
-20:00 Uhr | Studio DB
-
-a web that sings, a sculpture you can play](https://www.field-notes.berlin/kalender/unraveling-song)
-
-Mittwoch, 02.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-27)
-
-[## In 80 Tagen um die Welt
-
-18:00 Uhr | Deutsche Oper Berlin
-
-Jonathan Dove](https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-2)
-
-[## Solistenensemble Kaleidoskop x WhatWhy Art (Seoul) x Konstantin Heuer
-
-19:30 Uhr | Metropol
-
-Cheop Cheop San Maek](https://www.field-notes.berlin/kalender/solistenensemble-kaleidoskop-x-whatwhy-art-seoul-x-konstantin-heuer)
-
-[## It's Gonna Rain
-
-20:00 Uhr | English Theatre Berlin
-
-A new work of music and dance theatre by Opera Lab Berlin](https://www.field-notes.berlin/kalender/its-gonna-rain-1)
-
-[## BEAM SPLITTER x XIU XIU present: DEDICATED PLAY FESTIVAL (day 1)
-
-20:00 Uhr | Kuppelhalle silent green](https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-1)
-
-[## ACM
-
-20:30 Uhr | PANDA Platforma](https://www.field-notes.berlin/kalender/acm)
-
-[## LUISEN105 #9: Reulecke · Müller · Okuda · Hall
-
-20:30 Uhr | Luisenkirche
-
-Reihe für improvisierte Musik im Chorsaal der Luisenkirche](https://www.field-notes.berlin/kalender/luisen105-9-reulecke-muller-okuda-hall)
-
-Donnerstag, 03.12.26
-
-[## In 80 Tagen um die Welt
-
-11:00 Uhr | Deutsche Oper Berlin
-
-Jonathan Dove](https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-3)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-28)
-
-[## BEAM SPLITTER x XIU XIU present: DEDICATED PLAY FESTIVAL (day 2)
-
-20:00 Uhr | Kuppelhalle silent green](https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-2)
-
-Freitag, 04.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-30)
-
-[## Elshan Ghasimi: Reinterpretation des Radīf
-
-19:00 Uhr | Tieranatomisches Theater
-
-Dastgāh-e Chahārgāh](https://www.field-notes.berlin/kalender/elshan-ghasimi-reinterpretation-des-radif-3)
-
-[## ATTUNEMENT
-
-19:00 Uhr | [NYT] art space
-
-Solo instrumental music & audiovisual improvisation](https://www.field-notes.berlin/kalender/attunement)
-
-[## Future is Now
-
-19:30 Uhr | Schlossplatztheater
-
-Musiktheaterperformance](https://www.field-notes.berlin/kalender/future-now-4)
-
-[## Moving Silence Film & Konzert mit Jimi Tenor und Marco Brosolo
-
-19:30 Uhr](https://www.field-notes.berlin/kalender/moving-silence-film-konzert-mit-jimi-tenor-und-marco-brosolo)
-
-[## Serious Series #14
-
-20:00 Uhr | exploratorium berlin
-
-Tag 1](https://www.field-notes.berlin/kalender/serious-series-14)
-
-[## It's Gonna Rain
-
-20:00 Uhr | English Theatre Berlin
-
-A new work of music and dance theatre by Opera Lab Berlin](https://www.field-notes.berlin/kalender/its-gonna-rain-2)
-
-[## sounding ways of being 2
-
-20:00 Uhr | ausland
-
-HYDRA](https://www.field-notes.berlin/kalender/sounding-ways-being-2-1)
-
-[## BEAM SPLITTER x XIU XIU present: DEDICATED PLAY FESTIVAL (day 3)
-
-20:00 Uhr | Kuppelhalle silent green](https://www.field-notes.berlin/kalender/beam-splitter-x-xiu-xiu-present-dedicated-play-festival-day-3)
-
-[## Hassfurther/ Kneer/ Borges
-
-20:30 Uhr | Kühlspot Social Club](https://www.field-notes.berlin/kalender/hassfurther-kneer-borges)
-
-Samstag, 05.12.26
-
-[## Elshan Ghasimi: Reinterpretation des Radīf
-
-16:00 Uhr | Tieranatomisches Theater
-
-Dastgāh-e Chahārgāh – Konzert und Gespräch mit Nahid Siamdoust (auf Englisch)](https://www.field-notes.berlin/kalender/elshan-ghasimi-reinterpretation-des-radif-4)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-31)
-
-[## Music of Many
-
-19:00 Uhr | Hamburger Bahnhof
-
-Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many)
-
-[## fumdefou
-
-19:00 Uhr | Spektral-Raumohr
-
-Album release: "Sathölderlin"](https://www.field-notes.berlin/kalender/fumdefou)
-
-[## Future is Now
-
-19:30 Uhr | Schlossplatztheater
-
-Musiktheaterperformance](https://www.field-notes.berlin/kalender/future-now-3)
-
-[## CONCERT № 4
-
-19:30 Uhr | Ida Nowhere
-
-DONG ZHOU x FRANK - UWE MOELLHUSEN x MIZUKI ISHIKAWA - MAXIMILIAN GLASS](https://www.field-notes.berlin/kalender/concert-no-4)
-
-[## Little Sae Transforms
-
-20:00 Uhr | Acker Stadt Palast
-
-Biliana Voutchkova](https://www.field-notes.berlin/kalender/little-sae-transforms)
-
-[## Lin / Maciá / Zustand D
-
-20:00 Uhr | ausland
-
-Frictive Frequencies](https://www.field-notes.berlin/kalender/lin-macia-zustand-d)
-
-[## It's Gonna Rain
-
-20:00 Uhr | English Theatre Berlin
-
-A new work of music and dance theatre by Opera Lab Berlin](https://www.field-notes.berlin/kalender/its-gonna-rain-3)
-
-[## Serious Series #14
-
-20:00 Uhr | exploratorium berlin
-
-Tag 2](https://www.field-notes.berlin/kalender/serious-series-14-0)
-
-[## Music of Many
-
-21:00 Uhr | Hamburger Bahnhof
-
-Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many-0)
-
-Sonntag, 06.12.26
-
-[## the MACRO of micro (Vernissage)
-
-16:00 Uhr | Flutgraben e.V.
-
-sound art exhibition on fragile systems, artificial intelligence, and the politics of listening](https://www.field-notes.berlin/kalender/macro-micro-vernissage)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-32)
-
-[## Music of Many
-
-19:00 Uhr | Hamburger Bahnhof
-
-Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many-2)
-
-[## Klavierabend mit Mitsuko Uchida
-
-20:00 Uhr | Philharmonie, Kammermusiksaal
-
-Auf Einladung der Berliner Philharmoniker](https://www.field-notes.berlin/kalender/klavierabend-mit-mitsuko-uchida)
-
-[## Clone of Serious Series #14
-
-20:00 Uhr | exploratorium berlin
-
-Tag 3](https://www.field-notes.berlin/kalender/clone-serious-series-14)
-
-[## Sunswept Sunday "Crystal Ballroom Stories"
-
-20:30 Uhr | Kühlspot Social Club](https://www.field-notes.berlin/kalender/sunswept-sunday-crystal-ballroom-stories)
-
-[## Music of Many
-
-21:00 Uhr | Hamburger Bahnhof
-
-Konzert-Happening mit Kompositionen von John Cage und Karlheinz Stockhausen in der Ausstellung «CHANEL Commission: Lina Lapelytė. We Make Years Out of Hours»](https://www.field-notes.berlin/kalender/music-many-1)
-
-Montag, 07.12.26
-
-[## the MACRO of micro
-
-16:00 Uhr | Flutgraben e.V.
-
-sound art exhibition on fragile systems, artificial intelligence, and the politics of listening](https://www.field-notes.berlin/kalender/macro-micro)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-33)
-
-[## IV. Konzert der 38. Saison von SPECTRUM CONCERTS BERLIN
-
-20:00 Uhr | Kammermusiksaal der Philharmonie
-
-Klavierquintette von Nikolai Karetnikov und MieczysŁaw Weinberg](https://www.field-notes.berlin/kalender/iv-konzert-der-38-saison-von-spectrum-concerts-berlin)
-
-Dienstag, 08.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-34)
-
-[## Music is a frame
-
-19:00 Uhr | Akademie der Künste, Hanseatenweg
-
-Film und Gespräch, Dokumentarfilm von Barbara Lubich über den Komponisten Manos Tsangaris, 2025, Untertitel DE/EN, 72. Min., Berlinpremiere](https://www.field-notes.berlin/kalender/music-frame)
-
-[## They Have Waited Long Enough: Works for Soprano and String Quartet
-
-19:30 Uhr | Pierre Boulez Saal
-
-Katharine Dain and Ragazze Quartet](https://www.field-notes.berlin/kalender/they-have-waited-long-enough-works-soprano-and-string-quartet)
-
-[## Jae A Shin and Jared Redmond
-
-20:30 Uhr | KM28
-
-Korean Voices: New Music for Violin and Piano](https://www.field-notes.berlin/kalender/jae-shin-and-jared-redmond)
-
-Mittwoch, 09.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-35)
-
-[## Vertixe Sonora Percussion Quartet
-
-19:30 Uhr | 20nine30 at Ölbergkirche
-
-Uraufführungen von Michelle Lou und Stefan Beyer](https://www.field-notes.berlin/kalender/vertixe-sonora-percussion-quartet)
-
-[## IKR / I Know Ruins
-
-20:30 Uhr | PANDA Platforma](https://www.field-notes.berlin/kalender/ikr-i-know-ruins)
-
-Donnerstag, 10.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-36)
-
-[## In 80 Tagen um die Welt
-
-18:00 Uhr | Deutsche Oper Berlin
-
-Jonathan Dove](https://www.field-notes.berlin/kalender/80-tagen-um-die-welt-4)
-
-[## New Schlippenbach Trio: Winterreise 2026
-
-20:00 Uhr | exploratorium berlin
-
-Konzertreihe Improvisation International](https://www.field-notes.berlin/kalender/new-schlippenbach-trio-winterreise-2026)
-
-Freitag, 11.12.26
-
-[## MONSTERAMA
-
-10:00 Uhr | FELD Theater für junges Publikum
-
-Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jahre](https://www.field-notes.berlin/kalender/monsterama-2)
-
-[## the MACRO of micro (Performances)
-
-16:00 Uhr | Flutgraben e.V.
-
-sound art exhibition on fragile systems, artificial intelligence, and the politics of listening](https://www.field-notes.berlin/kalender/macro-micro-performances)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-37)
-
-[## MY HEART’S IN THE HIGHLANDS
-
-18:30 Uhr | Sophienkirche
-
-re:organ LABOR FÜR NEUE ORGELKLÄNGE](https://www.field-notes.berlin/kalender/my-hearts-highlands)
-
-[## Nexus #28
-
-19:00 Uhr | KUKUMU](https://www.field-notes.berlin/kalender/nexus-28)
-
-[## inselkonzert mit 4 Solos
-
-19:00 Uhr | World in a Room
-
-Andreas Arend, Rudi Fischerlehner, Juliane Heise, Deborah Walker](https://www.field-notes.berlin/kalender/inselkonzert-mit-4-solos)
-
-[## Love & Diversity
-
-19:00 Uhr | Akademie der Künste, Hanseatenweg
-
-Musiktheater-Performance für kleines Ensemble von Manos Tsangaris](https://www.field-notes.berlin/kalender/love-diversity)
-
-[## Schreien (SCREAMING)
-
-20:00 Uhr | 20nine30 ehem. / fmr. Ölbergkirche
-
-Eine Performancereihe](https://www.field-notes.berlin/kalender/schreien-screaming-0)
-
-[## KONTEXT pres. Rezzett + Ludwig Wandinger
-
-20:00 Uhr | silent green](https://www.field-notes.berlin/kalender/kontext-pres-rezzett-ludwig-wandinger)
-
-[## Van Huffel / Kneer / Dimitriadis + Henkel / Sundland/ Schröteler
-
-20:30 Uhr | Kühlspot Social Club](https://www.field-notes.berlin/kalender/van-huffel-kneer-dimitriadis-henkel-sundland-schroteler)
-
-Samstag, 12.12.26
-
-[## VERSCHOBEN AUF APRIL 27: Abschluss Mykhailo Chedryk
-
-00:00 Uhr | UdK Berlin](https://www.field-notes.berlin/kalender/verschoben-auf-april-27-abschluss-mykhailo-chedryk)
-
-[## MONSTERAMA
-
-16:00 Uhr | FELD Theater für junges Publikum
-
-Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jahre](https://www.field-notes.berlin/kalender/monsterama-3)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-38)
-
-[## 30 Jahre domizil records
-
-19:00 Uhr | Kuppelhalle silent green
-
-An evening with friends](https://www.field-notes.berlin/kalender/30-jahre-domizil-records)
-
-[## Love & Diversity
-
-19:00 Uhr | Akademie der Künste, Hanseatenweg
-
-Musiktheater-Performance für kleines Ensemble von Manos Tsangaris](https://www.field-notes.berlin/kalender/love-diversity-0)
-
-[## reading music - repeat!
-
-19:00 Uhr | FAHRBEREITSCHAFT – teilelager](https://www.field-notes.berlin/kalender/reading-music-repeat)
-
-[## EMPTY
-
-20:00 Uhr | Acker Stadt Palast
-
-Matthias Erian](https://www.field-notes.berlin/kalender/empty)
-
-[## Alexander Frangenheim x Jung-Jae Kim
-
-20:00 Uhr | Galerie ADAMA
-
-An Evening Of Free Improvisation](https://www.field-notes.berlin/kalender/alexander-frangenheim-x-jung-jae-kim)
-
-[## RTS - Claudia Risch, Anaïs Tuerlinckx, Wolfgang Schliemann
-
-20:00 Uhr | exploratorium berlin
-
-Konzertreihe explorations](https://www.field-notes.berlin/kalender/rts-claudia-risch-anais-tuerlinckx-wolfgang-schliemann)
-
-Sonntag, 13.12.26
-
-[## reading music - repeat!
-
-15:00 Uhr | FAHRBEREITSCHAFT – teilelager
-
-Screening reading music #1-#13](https://www.field-notes.berlin/kalender/reading-music-repeat-0)
-
-[## MONSTERAMA
-
-16:00 Uhr | FELD Theater für junges Publikum
-
-Ein musikalisches Monstererweckungsritual für Kinder ab 8 Jahre](https://www.field-notes.berlin/kalender/monsterama-4)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-39)
-
-[## EMPTY
-
-18:00 Uhr | Acker Stadt Palast
-
-Matthias Erian](https://www.field-notes.berlin/kalender/empty-0)
-
-[## Jazz & Lyrics: Special mit Tom Hickox
-
-19:00 Uhr | Tischlerei der Deutschen Oper Berlin
-
-Die Fusion von Jazz mit Lyrik in der Tischlerei](https://www.field-notes.berlin/kalender/jazz-lyrics-special-mit-tom-hickox)
-
-[## Abgesagt — Sonic Borderlines 2026 – Listening Series / Teil 2
-
-20:00 Uhr | Lettrétage
-
-New Performance Practice through Cross-Listening](https://www.field-notes.berlin/kalender/abgesagt-sonic-borderlines-2026-listening-series-teil-2)
-
-Montag, 14.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-40)
-
-Dienstag, 15.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-41)
-
-[## Mink pres. Return To Sender
-
-20:00 Uhr | silent green](https://www.field-notes.berlin/kalender/mink-pres-return-sender)
-
-Mittwoch, 16.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-42)
-
-[## Listening session with gamut inc‘s new album "music for air"
-
-19:00 Uhr | after - community space for audiophile listening
-
-Nuanced automation and rhythms beyond the fixed grid](https://www.field-notes.berlin/kalender/listening-session-gamut-incs-new-album-music-air)
-
-[## Widmann Kammerkonzert
-
-19:30 Uhr | Theater im Delphi](https://www.field-notes.berlin/kalender/widmann-kammerkonzert)
-
-[## Weihnachtskonzert mit den Blechbläsern der Berliner Philharmoniker
-
-20:00 Uhr | Philharmonie, Kammermusiksaal](https://www.field-notes.berlin/kalender/weihnachtskonzert-mit-den-blechblasern-der-berliner-philharmoniker)
-
-[## Experimentik #99
-
-20:30 Uhr | TIK-Theater im Kino (Nord)
-
-Judith Hamann / Fyodor Stepanov](https://www.field-notes.berlin/kalender/experimentik-99)
-
-[## Schlippenbach/Walsdorff Quartett
-
-20:30 Uhr | PANDA Platforma](https://www.field-notes.berlin/kalender/schlippenbachwalsdorff-quartett-1)
-
-Donnerstag, 17.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-43)
-
-[## Ohrknacker: Betsy Jolas / Trio Catch
-
-20:00 Uhr | Institut francais Berlin, Maison de France
-
-bastille musique präsentiert](https://www.field-notes.berlin/kalender/ohrknacker-betsy-jolas-trio-catch)
-
-Freitag, 18.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-44)
-
-[## Cantadoras II: Derya Yıldırım
-
-20:00 Uhr | Haus der Kulturen der Welt
-
-Eine translokale Reihe in Kooperation mit Berliner Partner\*innen](https://www.field-notes.berlin/kalender/cantadoras-ii-derya-yildirim)
-
-[## untergrün #00048
-
-20:00 Uhr | Kastanienallee 77 10435 Berlin](https://www.field-notes.berlin/kalender/untergrun-00048)
-
-Samstag, 19.12.26
-
-[## SONIC SHIFT
-
-12:00 Uhr | Kapelle99 Boxhagener Straße 99 10245 Berlin
-
-Cybernetic Relations and Generative Sound](https://www.field-notes.berlin/kalender/sonic-shift)
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-45)
-
-Sonntag, 20.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-46)
-
-Montag, 21.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-47)
-
-Dienstag, 22.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-48)
-
-Mittwoch, 23.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-49)
-
-Donnerstag, 24.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-50)
-
-Freitag, 25.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-51)
-
-[## Olivier Messiaen: La Nativité du Seigneur
-
-17:00 Uhr | Kaiser- Friedrich-Gedächtniskirche
-
-Neuf méditations pour orgue (1936)](https://www.field-notes.berlin/kalender/olivier-messiaen-la-nativite-du-seigneur)
-
-Samstag, 26.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-52)
-
-Sonntag, 27.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-53)
-
-Montag, 28.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-54)
-
-[## Improvisation and the Reimagining of Classical Traditions
-
-20:30 Uhr | Kühlspot Social Club](https://www.field-notes.berlin/kalender/improvisation-and-reimagining-classical-traditions)
-
-Dienstag, 29.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-55)
-
-Mittwoch, 30.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-56)
-
-Donnerstag, 31.12.26
-
-[## Neukölln. Oliwa. Sonic Portrait.
-
-17:00 Uhr | Galerie im Saalbau
-
-Soundinstallation by Bea Targosz and Marcin Dymiter](https://www.field-notes.berlin/index%2ephp/kalender/neukolln-oliwa-sonic-portrait-57)
-
 <!-- https://www.field-notes.berlin/kalender?date=01.01.2027 -->
 * [Startseite](https://www.field-notes.berlin/)
 * Kalender
@@ -1475,3 +712,202 @@ Konzertreihe Improvisation International](https://www.field-notes.berlin/kalende
 [## Walk on Air-Festival - Essentials (Tag 6)
 
 20:00 Uhr](https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-6)
+
+<!-- https://www.field-notes.berlin/kalender?date=01.02.2027 -->
+* [Startseite](https://www.field-notes.berlin/)
+* Kalender
+
+# Kalender
+
+* Februar 2027
+* März 2027
+* Januar 2027
+
+←
+→
+
+Genres
+
+* Neue Musik / Komponierte Musik
+* Echtzeitmusik / Composer Performer
+* Improvisierte Musik
+* Musiktheater / Oper
+* Elektronische / Elektroakustische Musik
+* Klangkunst / Sound Art
+* Kirchenmusik
+* Transtraditionelle Musik
+
+Format
+
+* Konzert
+* Performance
+* Installation / Ausstellung
+* Kinder und Jugendliche
+* Diskurs
+* Festival
+* Konzertreihe
+* Offene Probe
+
+Bezirk
+
+* Charlottenburg
+* Charlottenburg - Cloned
+* Charlottenburg - Cloned
+* Dahlem
+* Friedrichshain
+* Kreuzberg
+* Lichtenberg
+* Marzahn-Hellersdorf
+* Mitte
+* Moabit
+* Neukölln
+* Oberschöneweide
+* Pankow
+* Potsdam
+* Prenzlauer Berg
+* Reinickendorf
+* Schöneberg
+* Spandau
+* Steglitz
+* Tempelhof-Schöneberg
+* Tiergarten
+* Treptow-Köpenick
+* Wannsee
+* Wedding
+* Weißensee
+* Wilmersdorf
+* Zehlendorf
+
+Genre (field\_genre)
+
+Veranstaltungsformat (field\_veranstaltungsformat)
+
+Stadtteil (field\_district)
+
+date - Start
+
+Dienstag, 02.02.27
+
+[## Woefully arrayed
+
+20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/woefully-arrayed)
+
+Mittwoch, 03.02.27
+
+[## Eerie Enterprise (upsammy & Piezo) + Jeena
+
+20:00 Uhr | silent green
+
+silent green präsentiert](https://www.field-notes.berlin/kalender/eerie-enterprise-upsammy-piezo-jeena)
+
+Samstag, 06.02.27
+
+[## Kerstin Steeb & Team | IT’S A MATCH! eine Oper in 8 Aufzügen
+
+18:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/kerstin-steeb-team-its-match-eine-oper-8-aufzugen)
+
+[## Good Vibes Only
+
+19:00 Uhr | Deutsche Oper Berlin
+
+Musiktheater von Bára Gísladóttir](https://www.field-notes.berlin/kalender/good-vibes-only-2)
+
+[## Kerstin Steeb & Team | IT’S A MATCH! eine Oper in 8 Aufzügen
+
+20:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/kerstin-steeb-team-its-match-eine-oper-8-aufzugen-1)
+
+Sonntag, 07.02.27
+
+[## Kerstin Steeb & Team | IT’S A MATCH! eine Oper in 8 Aufzügen
+
+16:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/kerstin-steeb-team-its-match-eine-oper-8-aufzugen-2)
+
+[## Kerstin Steeb & Team | IT’S A MATCH! eine Oper in 8 Aufzügen
+
+18:00 Uhr | Ballhaus Ost](https://www.field-notes.berlin/kalender/kerstin-steeb-team-its-match-eine-oper-8-aufzugen-0)
+
+[## Sinfoniekonzert: Turangalîla
+
+19:00 Uhr | Philharmonie Berlin
+
+mit Werken von Richard Wagner und Olivier Messiaen](https://www.field-notes.berlin/kalender/sinfoniekonzert-turangalila)
+
+Dienstag, 09.02.27
+
+[## Piano - electronics: in the dialogue | Natalia Górecka,
+
+20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/piano-electronics-dialogue-natalia-gorecka)
+
+Donnerstag, 11.02.27
+
+[## Sakari Oramo und Vilde Frang
+
+20:00 Uhr | Philharmonie
+
+Berliner Philharmoniker](https://www.field-notes.berlin/kalender/sakari-oramo-und-vilde-frang)
+
+Freitag, 12.02.27
+
+[## Good Vibes Only
+
+19:30 Uhr | Deutsche Oper Berlin
+
+Musiktheater von Bára Gísladóttir](https://www.field-notes.berlin/kalender/good-vibes-only-3)
+
+[## Sakari Oramo und Vilde Frang
+
+20:00 Uhr | Philharmonie
+
+Berliner Philharmoniker](https://www.field-notes.berlin/kalender/sakari-oramo-und-vilde-frang-0)
+
+Samstag, 13.02.27
+
+[## Sakari Oramo und Vilde Frang
+
+19:00 Uhr | Philharmonie
+
+Berliner Philharmoniker](https://www.field-notes.berlin/kalender/sakari-oramo-und-vilde-frang-1)
+
+Sonntag, 14.02.27
+
+[## klangzeitort: Zoom+Focus
+
+18:00 Uhr | HfM Hanns Eisler, Studiosaal](https://www.field-notes.berlin/kalender/klangzeitort-zoomfocus-2)
+
+[## Riehm Gedenkkonzert
+
+19:00 Uhr | Konzerthaus Berlin, Werner-Otto-Saal](https://www.field-notes.berlin/kalender/riehm-gedenkkonzert)
+
+Dienstag, 16.02.27
+
+[## Andreas Skouras | Neue Klavieretüden
+
+20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/andreas-skouras-neue-klavieretuden)
+
+Sonntag, 21.02.27
+
+[## klangzeitort: MusikTheaterWerkstatt – Offene Probe
+
+15:00 Uhr | UdK Berlin](https://www.field-notes.berlin/kalender/klangzeitort-musiktheaterwerkstatt-offene-probe)
+
+Dienstag, 23.02.27
+
+[## Maulwerker | Vokale Topographien
+
+20:00 Uhr | Berliner Kabarett Anstalt (BKA-Theater)
+
+Unerhörte Musik](https://www.field-notes.berlin/kalender/maulwerker-vokale-topographien)
+
+Donnerstag, 25.02.27
+
+[## ACUTANCE: Strobl / Graewe / Sanders
+
+20:00 Uhr | exploratorium berlin
+
+Konzertreihe Improvisation International](https://www.field-notes.berlin/kalender/acutance-strobl-graewe-sanders)
