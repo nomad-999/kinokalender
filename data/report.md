@@ -1,16 +1,16 @@
-# Calendar check, 01 Jan 2027 06:17
+# Calendar check, 01 Jan 2027 14:17
 
 | Source | This run | Upcoming | Last confirmed |
 |---|---|---:|---|
-| Kino Arsenal | read, 61 events | 61 | 2027-01-01 06:17 |
-| echtzeitmusik | read, 57 events | 57 | 2027-01-01 06:17 |
-| field notes | read, 94 events | 94 | 2027-01-01 06:17 |
-| fsk Kino | page unchanged, 73 events | 73 | 2027-01-01 06:17 |
-| KM28 | page unchanged, 6 events | 0 | 2027-01-01 06:17 |
-| Kino Krokodil | read, 91 events | 91 | 2027-01-01 06:17 |
-| Lichtblick-Kino | read, 103 events | 103 | 2027-01-01 06:17 |
-| Spore Initiative | read, 11 events | 11 | 2027-01-01 06:17 |
-| Zeughauskino | read, 86 events | 86 | 2027-01-01 06:17 |
+| Kino Arsenal | page unchanged, 61 events | 61 | 2027-01-01 14:17 |
+| echtzeitmusik | page unchanged, 57 events | 57 | 2027-01-01 14:17 |
+| field notes | page unchanged, 94 events | 94 | 2027-01-01 14:17 |
+| fsk Kino | read, 72 events | 72 | 2027-01-01 14:17 |
+| KM28 | page unchanged, 6 events | 0 | 2027-01-01 14:17 |
+| Kino Krokodil | page unchanged, 91 events | 91 | 2027-01-01 14:17 |
+| Lichtblick-Kino | read, 103 events | 103 | 2027-01-01 14:17 |
+| Spore Initiative | page unchanged, 11 events | 11 | 2027-01-01 14:17 |
+| Zeughauskino | page unchanged, 86 events | 86 | 2027-01-01 14:17 |
 
 No problems found.
 

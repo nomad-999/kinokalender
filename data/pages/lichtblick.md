@@ -1012,7 +1012,7 @@ Tickets](https://lichtblick-kino.org/objet-a/)
 ---
 
 **Download Programm-PDF:**
-[Lichtblick-12-2026.pdf](https://lichtblick-kino.org/programm/Downloads/Programm/Lichtblick-12-2026.pdf) (147 kB)
+[Lichtblick-01-2027.pdf](https://lichtblick-kino.org/programm/Downloads/Programm/Lichtblick-01-2027.pdf) (165 kB)
 
 ---
 

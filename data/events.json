@@ -117,7 +117,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a11e1bbd1e9aaa27e83c@kinokalender",
@@ -337,7 +337,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2b0abcba701590f65c75@kinokalender",
@@ -557,7 +557,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "58234c6a6e39152ed796@kinokalender",
@@ -1077,7 +1077,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "830482a082e22d586e8a@kinokalender",
@@ -1217,7 +1217,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2bf1936195d0db6fada5@kinokalender",
@@ -3877,7 +3877,7 @@
   "cancelled": false,
   "url": "https://www.km28.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4d4ebceabfbf0dfe2eb5@kinokalender",
@@ -7600,26 +7600,6 @@
   "seen": "2026-12-31T14:17+01:00"
  },
  {
-  "uid": "96340a0dc3b26c0d3cca@kinokalender",
-  "source": "fsk",
-  "title": "The Fence",
-  "start": "2027-01-01T12:30:00+01:00",
-  "end": "2027-01-01T14:30:00+01:00",
-  "all_day": false,
-  "series": null,
-  "director": null,
-  "country_year": null,
-  "language_version": null,
-  "note": null,
-  "description": null,
-  "venue": null,
-  "address": null,
-  "cancelled": false,
-  "url": "https://fsk-kino.peripherfilm.de/the-fence/",
-  "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
- },
- {
   "uid": "00ce13b0c7bbf1606e3c@kinokalender",
   "source": "fsk",
   "title": "Wild Horse Nine",
@@ -7637,7 +7617,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "fe59c64bdefe858466a0@kinokalender",
@@ -7657,7 +7637,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/broken-english/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "884026f33e41ed3c61b9@kinokalender",
@@ -7677,7 +7657,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ee182e9eb8b1ce3f9e99@kinokalender",
@@ -7697,7 +7677,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4fee4ae977056871548b@kinokalender",
@@ -7717,7 +7697,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6157/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9848",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "03be031f85091fa7b47f@kinokalender",
@@ -7737,7 +7717,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-29",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d2275e5b5c819d7faa0c@kinokalender",
@@ -7757,7 +7737,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/euphoria/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f58b923680f857d5f682@kinokalender",
@@ -7777,7 +7757,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/nixon-china-5",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "82ee428d4b48c6fe01a4@kinokalender",
@@ -7797,7 +7777,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ca02bb6c6ab542661035@kinokalender",
@@ -7817,7 +7797,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6159/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9849",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "03a06f59ab516c61cb0a@kinokalender",
@@ -7837,7 +7817,7 @@
   "cancelled": false,
   "url": "https://alterschwedewedding.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e4e46c7bf0b0b3bfa842@kinokalender",
@@ -7857,7 +7837,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dae37e8f698b3c2335c7@kinokalender",
@@ -7877,7 +7857,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/broken-english/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "893fcb85d38978430680@kinokalender",
@@ -7897,7 +7877,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/i-am-martin-parr/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "773f4900bfb3e913ac03@kinokalender",
@@ -7917,7 +7897,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6161/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9850",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c3a1c697874da9762f4b@kinokalender",
@@ -7937,7 +7917,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/finding-vivian-maier/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "317ea4e8cfbfdc8e409b@kinokalender",
@@ -7957,7 +7937,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d45f3e1669c04b739eb6@kinokalender",
@@ -7977,7 +7957,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "48e307e3015d6bf8c85b@kinokalender",
@@ -7997,7 +7977,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "849f0423f8891ffe8bd8@kinokalender",
@@ -8017,7 +7997,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2157ee2b39bb87860163@kinokalender",
@@ -8037,7 +8017,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6163/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9851",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2043dc46c32191f0aa97@kinokalender",
@@ -8057,7 +8037,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-59",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "359a55c3db18b8f7b9c7@kinokalender",
@@ -8077,7 +8057,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8cea8e431a36207cd841@kinokalender",
@@ -8097,7 +8077,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ac6d680c1a4709f86daf@kinokalender",
@@ -8117,7 +8097,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6165/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9852",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1378ad5a806d8f804884@kinokalender",
@@ -8137,7 +8117,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "db09a2f05014b8733849@kinokalender",
@@ -8157,7 +8137,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1a9d1691acbb4d4cc061@kinokalender",
@@ -8177,7 +8157,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0f415f26290232aeeb93@kinokalender",
@@ -8197,7 +8177,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "083abc38eb46f36a8306@kinokalender",
@@ -8206,7 +8186,7 @@
   "start": "2027-01-02T22:15:00+01:00",
   "end": "2027-01-03T00:15:00+01:00",
   "all_day": false,
-  "series": null,
+  "series": "Filmklassiker im Lichtblick-Kino",
   "director": "Mathieu Kassovitz",
   "country_year": null,
   "language_version": "OmeU",
@@ -8217,7 +8197,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-haine-wa/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "af403dfedc6c6fa7f02b@kinokalender",
@@ -8230,14 +8210,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OV",
-  "note": null,
+  "note": "Vorstellung am 02.01., 24:00 Uhr",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/casablanca/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "04626e55040f1490402c@kinokalender",
@@ -8257,7 +8237,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/broken-english/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d4f83aa8940e9ee19824@kinokalender",
@@ -8277,7 +8257,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2ae4ac327ac96b46a63d@kinokalender",
@@ -8297,7 +8277,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/i-am-martin-parr/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9d0d325cc780ec214f5c@kinokalender",
@@ -8317,7 +8297,7 @@
   "cancelled": false,
   "url": "http://www.ohrenhoch.org/de/ohrenhochkids.html",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4c984ad43b33012572f0@kinokalender",
@@ -8337,7 +8317,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "924a9d9c579f254658d1@kinokalender",
@@ -8357,7 +8337,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6167/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9853",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "54cc9d06bd7ac79c65d0@kinokalender",
@@ -8377,7 +8357,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "92f6117a2a0ba45b8384@kinokalender",
@@ -8397,7 +8377,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/finding-vivian-maier/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7d10940c790b2b49780a@kinokalender",
@@ -8417,7 +8397,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5cd634ac695f8d779b94@kinokalender",
@@ -8437,7 +8417,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8e8fb3d7fbc1fc998473@kinokalender",
@@ -8457,7 +8437,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "04d87800b9d321b02227@kinokalender",
@@ -8477,7 +8457,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "11e6b6714f2154bce8e7@kinokalender",
@@ -8497,7 +8477,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6169/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9854",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5fe11c540093777e7dc4@kinokalender",
@@ -8517,7 +8497,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-60",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "022e6d935a1a0f291419@kinokalender",
@@ -8537,7 +8517,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "aef4a5b3a9a195d61c99@kinokalender",
@@ -8557,7 +8537,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/eternity/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "31e5dcf900c7249acb89@kinokalender",
@@ -8577,7 +8557,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/uebergang/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "fd5322496b650933f692@kinokalender",
@@ -8597,7 +8577,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/maddies-secret-6171/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9855",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dde16eccb57066e6c8a8@kinokalender",
@@ -8617,7 +8597,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/mulholland-drive-wa/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c9d5ba515a09975c4853@kinokalender",
@@ -8637,7 +8617,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ebef8ea5464a65ea77c7@kinokalender",
@@ -8657,7 +8637,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "09c3fb2f46112527aa2b@kinokalender",
@@ -8677,7 +8657,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0245c19d9017f9088071@kinokalender",
@@ -8686,7 +8666,7 @@
   "start": "2027-01-03T22:00:00+01:00",
   "end": "2027-01-04T00:00:00+01:00",
   "all_day": false,
-  "series": "Grandfilm Re:visited",
+  "series": "Filmklassiker im Lichtblick-Kino / Grandfilm Re:visited",
   "director": null,
   "country_year": null,
   "language_version": "OmeU",
@@ -8697,7 +8677,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4f72f3ce90f24d8e33b2@kinokalender",
@@ -8717,7 +8697,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-61",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e27e7f3570bdb2f36b7f@kinokalender",
@@ -8737,7 +8717,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/das-eichhoernchen-orava-the-squirrel/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "90281c49b6aed3a2d45d@kinokalender",
@@ -8757,7 +8737,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9a705464f77d84002fd3@kinokalender",
@@ -8777,7 +8757,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5ecb7c0e8a2a79f14422@kinokalender",
@@ -8797,7 +8777,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/vaterland/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "774b7eb9dc57e1c048f4@kinokalender",
@@ -8817,7 +8797,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/uebergang/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "965312d669655fbc84d9@kinokalender",
@@ -8837,7 +8817,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0a89582a58451887e5e8@kinokalender",
@@ -8857,7 +8837,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6173/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9856",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6a6a83d55a1f547d21d7@kinokalender",
@@ -8877,7 +8857,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1a966610184f20ab2d07@kinokalender",
@@ -8897,7 +8877,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ebbd3c7c1e8a1997f2ba@kinokalender",
@@ -8917,7 +8897,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b951dab9afa4c1579546@kinokalender",
@@ -8937,7 +8917,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "72e6e1f12eefa274500c@kinokalender",
@@ -8957,7 +8937,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6f7a772c62509363c897@kinokalender",
@@ -8977,7 +8957,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-62",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "841af7a3d029639b2204@kinokalender",
@@ -8997,7 +8977,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "46bb4cd333530755d5db@kinokalender",
@@ -9017,7 +8997,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/biermann/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5967e794284e26e8c29f@kinokalender",
@@ -9037,7 +9017,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "827643fe6ce5358c568a@kinokalender",
@@ -9057,7 +9037,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cb91813623de5bd7ebc2@kinokalender",
@@ -9077,7 +9057,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2b51c0114db15bba3891@kinokalender",
@@ -9097,7 +9077,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0abf01f0badb4a8a6068@kinokalender",
@@ -9117,7 +9097,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6175/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9857",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a31071acb17248d6c71f@kinokalender",
@@ -9137,7 +9117,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0a9b13ecc1e9722db671@kinokalender",
@@ -9157,7 +9137,7 @@
   "cancelled": false,
   "url": "https://www.beritjung.de/projekte/tru-cargo-service/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3f87347d5e4e772a173a@kinokalender",
@@ -9177,7 +9157,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/meeting",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "19fd409f9cc21a18a17e@kinokalender",
@@ -9197,7 +9177,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3e43efffa3d2411e885f@kinokalender",
@@ -9217,7 +9197,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ea059e7b97689f59dc05@kinokalender",
@@ -9237,7 +9217,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "08a72cca9521b93d1215@kinokalender",
@@ -9257,7 +9237,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "070f5e10db22d5ca2a4a@kinokalender",
@@ -9277,7 +9257,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-63",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5c4346434b822426fc89@kinokalender",
@@ -9297,7 +9277,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d72ac33ad6615ea007cd@kinokalender",
@@ -9317,7 +9297,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4cdac87200921f4e46f8@kinokalender",
@@ -9337,7 +9317,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "08b96e13774341ed07b3@kinokalender",
@@ -9357,7 +9337,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8a9aefbcc39f5daac9a9@kinokalender",
@@ -9377,7 +9357,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/lichtwesen",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6385830b4ae1bf94b889@kinokalender",
@@ -9397,7 +9377,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9381085ad605e7b914b9@kinokalender",
@@ -9417,7 +9397,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6177/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9858",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "43802c9beedfc5dfaa7c@kinokalender",
@@ -9437,7 +9417,7 @@
   "cancelled": false,
   "url": "https://alterschwedewedding.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "77d21172f0ae8a559034@kinokalender",
@@ -9457,7 +9437,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2dfb48eafaa7ea28bddf@kinokalender",
@@ -9477,7 +9457,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a41d6049ca38c902224b@kinokalender",
@@ -9497,7 +9477,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a7256b41df69e42aa40e@kinokalender",
@@ -9517,7 +9497,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9808afb6a20c98b62803@kinokalender",
@@ -9537,7 +9517,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dc22b0b7998315fb1f9c@kinokalender",
@@ -9557,7 +9537,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cf3aa08d77e72583558f@kinokalender",
@@ -9577,7 +9557,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-64",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cb4cb8d81607364596ef@kinokalender",
@@ -9597,7 +9577,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2b0785a71d8ba09de4cd@kinokalender",
@@ -9617,7 +9597,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d82233f429cd27326b2c@kinokalender",
@@ -9637,7 +9617,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/uebergang/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "34f0d29cfab87de4066a@kinokalender",
@@ -9657,7 +9637,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e9ffc3544afad2cc46d8@kinokalender",
@@ -9677,7 +9657,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6179/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9859",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e0acaba619ea6f2038a9@kinokalender",
@@ -9697,7 +9677,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4aaf4b8c6be482f0193a@kinokalender",
@@ -9717,7 +9697,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "27894602a41c7f7bcd4b@kinokalender",
@@ -9737,7 +9717,7 @@
   "cancelled": false,
   "url": "https://exploratorium-berlin.de/en/events/stage/concert-lauren-newton-joelle-leandre/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b0e1a00172d544e0d4e4@kinokalender",
@@ -9757,7 +9737,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/lauren-newton-joelle-leandre-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d78192ac71c083d4bac1@kinokalender",
@@ -9777,7 +9757,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "93fb0071c9e7f050b7df@kinokalender",
@@ -9797,7 +9777,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b1a1b183587c1f908b2d@kinokalender",
@@ -9817,7 +9797,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4bfc0ca5907d8a68dec4@kinokalender",
@@ -9837,7 +9817,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6181/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9860",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c836acbc4a4047c244c2@kinokalender",
@@ -9857,7 +9837,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/wiener-blues-the-loneliest-man-in-town/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "10a8259234578fb09d48@kinokalender",
@@ -9877,7 +9857,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-65",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "565da05e6a09a0477edf@kinokalender",
@@ -9897,7 +9877,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c9220d116fa1646d6e1e@kinokalender",
@@ -9917,7 +9897,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "edebf500f7567d6e52d8@kinokalender",
@@ -9937,7 +9917,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/die-blutgraefin/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ba4802ce82d0c1dbed5c@kinokalender",
@@ -9957,7 +9937,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6183/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "85e686c3ec335df9502e@kinokalender",
@@ -9977,7 +9957,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/dorado-one-way-15052/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a82cdcf963450e90cb88@kinokalender",
@@ -9997,7 +9977,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "baca0001cfb35525aa6d@kinokalender",
@@ -10017,7 +9997,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6185/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9861",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "04589d0a793115a3beac@kinokalender",
@@ -10037,7 +10017,7 @@
   "cancelled": false,
   "url": "https://thomasmacmillan.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bb9c710acff31ba79574@kinokalender",
@@ -10057,7 +10037,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c3439adc4f616f13d67b@kinokalender",
@@ -10077,7 +10057,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "784ef06a2815e505d0b9@kinokalender",
@@ -10097,7 +10077,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9fc96ab9818a7cfe7047@kinokalender",
@@ -10117,7 +10097,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3c72e049aa85628f06bd@kinokalender",
@@ -10137,7 +10117,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c4c9a95fdab31d65046f@kinokalender",
@@ -10157,7 +10137,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0b4e38347da1bb34846c@kinokalender",
@@ -10177,7 +10157,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/der-himmel-ueber-berlin-wa/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8b37e4ac99fe2fc3593c@kinokalender",
@@ -10197,7 +10177,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "90678b78a16663d63f67@kinokalender",
@@ -10217,7 +10197,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "56cfb7d6c14dfc18938f@kinokalender",
@@ -10237,7 +10217,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6187/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9862",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f756bde9f55df75339cb@kinokalender",
@@ -10257,7 +10237,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8d386deb6e2247721438@kinokalender",
@@ -10277,7 +10257,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-66",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "530c90cdd4bc05229e1e@kinokalender",
@@ -10297,7 +10277,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "22834ee6ff3371ae3721@kinokalender",
@@ -10317,7 +10297,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "18de2fc1f2510f33e4df@kinokalender",
@@ -10337,7 +10317,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e228e87b577425b2e5e2@kinokalender",
@@ -10357,7 +10337,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "611945bb078373587adb@kinokalender",
@@ -10377,7 +10357,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6197/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9863",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6ab598ef3c6ee2137c84@kinokalender",
@@ -10397,7 +10377,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14917/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "fc7fb5f726c14cecac9c@kinokalender",
@@ -10417,7 +10397,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6191/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9864",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5810075e1e46448b6543@kinokalender",
@@ -10437,7 +10417,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "724b644b5219f14ed8ca@kinokalender",
@@ -10457,7 +10437,7 @@
   "cancelled": false,
   "url": "https://hnnnelore.com/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "82dd3b33d99fb7156049@kinokalender",
@@ -10477,7 +10457,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e15fa451ee91c56679f1@kinokalender",
@@ -10497,7 +10477,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f7e1c60614199c0ffa4c@kinokalender",
@@ -10517,7 +10497,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "673e06d0e4f667158424@kinokalender",
@@ -10537,7 +10517,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "211131762d6bd7389e65@kinokalender",
@@ -10557,7 +10537,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1b7673602ad3137831bf@kinokalender",
@@ -10577,7 +10557,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/letters-from-the-silenced-country-listy-vorfilm-when-the-sea-was-calm-%e1%83%a0%e1%83%9d%e1%83%aa%e1%83%90-%e1%83%96%e1%83%a6%e1%83%95%e1%83%90-%e1%83%98%e1%83%a7%e1%83%9d-%e1%83%9b%e1%83%a8/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "29ab65164e427ea2bb6f@kinokalender",
@@ -10597,7 +10577,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "74dbb64246c946ee349f@kinokalender",
@@ -10610,14 +10590,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OV",
-  "note": null,
+  "note": "Vorstellung am 09.01., 24:00 Uhr",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/casablanca/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4a70b1d7a25281be7fe0@kinokalender",
@@ -10637,7 +10617,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d1835a66bf9b4ad3e786@kinokalender",
@@ -10657,7 +10637,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "348514168aabe5ec95f3@kinokalender",
@@ -10677,7 +10657,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "52aa65f8d2cc0d387d6d@kinokalender",
@@ -10697,7 +10677,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6193/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9865",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ea15d6bd3f516bb0fd69@kinokalender",
@@ -10717,7 +10697,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/uebergang/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "71a99aa1305ac6ce53d4@kinokalender",
@@ -10737,7 +10717,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0040b81c8a7d5527613e@kinokalender",
@@ -10757,7 +10737,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b6db261b509c4cef567c@kinokalender",
@@ -10777,7 +10757,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "de9889b20c7824b5cacf@kinokalender",
@@ -10797,7 +10777,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/nixon-china-2",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "457cc1cc8eac4c0d8a82@kinokalender",
@@ -10817,7 +10797,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/der-vorfuehr-effekt-14923/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f2dc838529d329f18d5c@kinokalender",
@@ -10837,7 +10817,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6189/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9866",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c90c460569b5c4313ab9@kinokalender",
@@ -10857,7 +10837,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-67",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e8154e27be131457788f@kinokalender",
@@ -10877,7 +10857,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/we-are-all-strangers/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e70d2b472669437c247b@kinokalender",
@@ -10897,7 +10877,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "679323a52e4c2e8f2d03@kinokalender",
@@ -10917,7 +10897,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/eternity/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9eab8b51c62d506d8f71@kinokalender",
@@ -10937,7 +10917,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "71e1f4d810c5db8bde73@kinokalender",
@@ -10957,7 +10937,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/motforestilling-14929/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "06b19435fe8aedbafa88@kinokalender",
@@ -10977,7 +10957,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2cc4794b8ae9194c01f3@kinokalender",
@@ -10997,7 +10977,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7f7d335e1807f9b6e172@kinokalender",
@@ -11017,7 +10997,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6195/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9867",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cb957d232282f8a738cd@kinokalender",
@@ -11037,7 +11017,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/trio-muller-parkins-koole",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "80df4bda2d38f837249e@kinokalender",
@@ -11057,7 +11037,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1e201c47b86c9eb47aea@kinokalender",
@@ -11077,7 +11057,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5c0343aced1d7483d38b@kinokalender",
@@ -11097,7 +11077,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "69715af568719c84cfc9@kinokalender",
@@ -11117,7 +11097,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "48ea3055aa33ed8406a3@kinokalender",
@@ -11137,7 +11117,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2cae400e9a37eb2b27b8@kinokalender",
@@ -11157,7 +11137,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-68",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5225c6c53eb591b749c8@kinokalender",
@@ -11177,7 +11157,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9af55bff63870cc31a17@kinokalender",
@@ -11197,7 +11177,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3597debbf62aa7008369@kinokalender",
@@ -11217,7 +11197,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/uebergang/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6c3efea82d89bb9aa6b9@kinokalender",
@@ -11237,7 +11217,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/vaterland/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b0624409d5032cdd204f@kinokalender",
@@ -11257,7 +11237,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6199/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9868",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "13dc99ed713884572349@kinokalender",
@@ -11277,7 +11257,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/dorado-one-way-15057/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "17e062f0d9ed0284b466@kinokalender",
@@ -11297,7 +11277,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4583d78ffb63e70cec00@kinokalender",
@@ -11317,7 +11297,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cfe4f8549649166aeb82@kinokalender",
@@ -11337,7 +11317,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "199a8145f3d7f2193212@kinokalender",
@@ -11357,7 +11337,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d6bfa81cd4a635c1d553@kinokalender",
@@ -11377,7 +11357,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "11973bac0525b9fbc067@kinokalender",
@@ -11397,7 +11377,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "918e2987155240892636@kinokalender",
@@ -11417,7 +11397,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-69",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "441ef07b537cc80dba3a@kinokalender",
@@ -11437,7 +11417,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "aa70302874113518250a@kinokalender",
@@ -11457,7 +11437,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "34a44410615a2a66de1d@kinokalender",
@@ -11477,7 +11457,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c8eaf680e40a25fdd843@kinokalender",
@@ -11497,7 +11477,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/governing-farmland-democratically-lessons-from-malis-land-commissions",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f5d45a87d12b453e85a5@kinokalender",
@@ -11517,7 +11497,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f416874f85df4f953141@kinokalender",
@@ -11537,7 +11517,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14964/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3fbfa086ec04ec7c99f8@kinokalender",
@@ -11557,7 +11537,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6201/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9869",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f173fcbd3a89e2a66927@kinokalender",
@@ -11577,7 +11557,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/lisa-batiashvili-robin-ticciati-und-das-chamber-orchestra-europe",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "38ddf070d0e64f46f108@kinokalender",
@@ -11597,7 +11577,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/sampling-aktuelle-werke-fur-percussion-und-live-elektronik",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bf4764fc21c007b3a06e@kinokalender",
@@ -11617,7 +11597,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0e670a30c54ed255a2f7@kinokalender",
@@ -11637,7 +11617,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f9edf004932a1336f4f2@kinokalender",
@@ -11657,7 +11637,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/wild-horse-nine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "21367f6c84fe924ee90e@kinokalender",
@@ -11677,7 +11657,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5ea784c2cbd5e88f5607@kinokalender",
@@ -11697,7 +11677,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b373f9d9282dec446bf8@kinokalender",
@@ -11717,7 +11697,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/spatzenkino-winterzauber/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "71030b0893bb99477015@kinokalender",
@@ -11737,7 +11717,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/le-citta-di-pianura-eine-letzte-runde/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5090fb516c68f1bb5edd@kinokalender",
@@ -11757,7 +11737,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-70",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5c8c5bf09082e0ae28a2@kinokalender",
@@ -11777,7 +11757,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ce19cae79225231749fa@kinokalender",
@@ -11797,7 +11777,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-altar-boys/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "db03d83cb72e4b5e8ff0@kinokalender",
@@ -11817,7 +11797,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/die-blutgraefin/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "78090c86f5f448046a64@kinokalender",
@@ -11837,7 +11817,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/vaterland/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "14e5ac5d09f18092f9c8@kinokalender",
@@ -11857,7 +11837,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "14e029895555d72bdabd@kinokalender",
@@ -11877,7 +11857,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/nixon-china-3",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "96869f2f9d5c728c56c0@kinokalender",
@@ -11897,7 +11877,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6203/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9870",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c1c140fd58782e965d62@kinokalender",
@@ -11917,7 +11897,7 @@
   "cancelled": false,
   "url": "https://richten25.de",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "95845a42d4975044c7e5@kinokalender",
@@ -11937,7 +11917,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/kapmodern-liturgie-aus-kristall",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "927c1da949bcba251346@kinokalender",
@@ -11957,7 +11937,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/fjord/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a8281f3d6912c0604b5b@kinokalender",
@@ -11977,7 +11957,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/berlinized/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4247800a6cf1c5f8b902@kinokalender",
@@ -11997,7 +11977,7 @@
   "cancelled": false,
   "url": "https://panda-platforma.berlin/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "88f44f072c9ddd3285e6@kinokalender",
@@ -12017,7 +11997,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e375cf6996309d0b3dce@kinokalender",
@@ -12037,7 +12017,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/die-enttauschung-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bd37a0705600b55f23a3@kinokalender",
@@ -12057,7 +12037,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/die-venus-von-paris/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "94a9bf7b49f726e96697@kinokalender",
@@ -12077,7 +12057,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7268d0e24e030f7ca155@kinokalender",
@@ -12097,7 +12077,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "08103803bd27c3736dcc@kinokalender",
@@ -12117,7 +12097,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-71",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dcc550ad04f1c2a2743a@kinokalender",
@@ -12137,7 +12117,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dc0d19714113e93d2544@kinokalender",
@@ -12157,7 +12137,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/special/26-12-grandfilm-lebewohl-meine-konkubine/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dd285d2070e22cdd96ec@kinokalender",
@@ -12177,7 +12157,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/palestine-study-forum",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "eab370a74c11ab7b0b38@kinokalender",
@@ -12197,7 +12177,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6205/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9871",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6bc4c82dd6ca35b60e2c@kinokalender",
@@ -12217,7 +12197,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/3-tischlereikonzert-improvisation",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2bdb64c79543193d7161@kinokalender",
@@ -12237,7 +12217,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f7fbc77ede7b8329cd35@kinokalender",
@@ -12257,7 +12237,7 @@
   "cancelled": false,
   "url": "https://www.artcore.com/release/147828/lab-h-tapes",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8089e0c135d79ef4adb1@kinokalender",
@@ -12277,7 +12257,7 @@
   "cancelled": false,
   "url": "https://exploratorium-berlin.de/en/events/stage/traumazone-quentin-tolimieri/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4cc0952e655845b0cf67@kinokalender",
@@ -12297,7 +12277,7 @@
   "cancelled": false,
   "url": "https://richten25.de",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2e62725e5eb1d508d719@kinokalender",
@@ -12317,7 +12297,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "153cf958982711aa9b82@kinokalender",
@@ -12337,7 +12317,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/traumazone-quentin-tolimieri",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b7821afe578a661e2e31@kinokalender",
@@ -12357,7 +12337,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7782956358708500c4ea@kinokalender",
@@ -12377,7 +12357,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "88da1732f7adbc6d66d8@kinokalender",
@@ -12397,7 +12377,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "75ecfd7c8eab2f831ba9@kinokalender",
@@ -12417,7 +12397,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/beschin-lug-nostalgia-6207/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9872",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "21f35a508a250ca2f501@kinokalender",
@@ -12437,7 +12417,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-72",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1cd1d742e1d6cf1a6060@kinokalender",
@@ -12457,7 +12437,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/our-seeds-are-our-roots-imagining-agroecological-futures",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8f4fe4468c1625d42234@kinokalender",
@@ -12477,7 +12457,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/real-world-conservation-through-the-lens-of-malaysian-sea-turtles",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6e2038bae62319746fae@kinokalender",
@@ -12497,7 +12477,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "813702d38549d9bcd6fc@kinokalender",
@@ -12517,7 +12497,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "253f85e7f8e25f867d31@kinokalender",
@@ -12537,7 +12517,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/relevations-of-divine-love-6209/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9873",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c67bcafed2a44da5b223@kinokalender",
@@ -12557,7 +12537,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/lake-memory",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4e16a764bc6df1740f12@kinokalender",
@@ -12577,7 +12557,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/camila-14952/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "88dfccccad91bd9e8c22@kinokalender",
@@ -12597,7 +12577,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7286bc78c59d662c7737@kinokalender",
@@ -12617,7 +12597,7 @@
   "cancelled": false,
   "url": "https://richten25.de",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e5b0763e1f359366490c@kinokalender",
@@ -12637,7 +12617,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "fa5b880c624e2004b04b@kinokalender",
@@ -12657,7 +12637,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "89b8bc978c1c1b529789@kinokalender",
@@ -12677,7 +12657,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a8d4e98cef59913e0340@kinokalender",
@@ -12697,7 +12677,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6211/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9874",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7f94eb9877fbc15b0c77@kinokalender",
@@ -12717,7 +12697,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/mr-vast-live-british-shorts-2027",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6174125b1c70354addcd@kinokalender",
@@ -12737,7 +12717,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6213/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9875",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "01253bb651ca78e7daa8@kinokalender",
@@ -12757,7 +12737,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bb51c36a402c8cbd9f74@kinokalender",
@@ -12777,7 +12757,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e540298253ea76697f8f@kinokalender",
@@ -12797,7 +12777,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/seeds-of-dignity",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c64474f03571a6c24176@kinokalender",
@@ -12817,7 +12797,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/womens-collectives-and-the-creation-of-stories",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "50b5e2b7e1ebc4ba1141@kinokalender",
@@ -12837,7 +12817,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/vaterland/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3676f0a0b6a10e6a04d6@kinokalender",
@@ -12857,7 +12837,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6215/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9876",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3276354a1f1a46fe7e0e@kinokalender",
@@ -12877,7 +12857,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ef2c649f9925c583460b@kinokalender",
@@ -12897,7 +12877,7 @@
   "cancelled": false,
   "url": "https://liebig12.net/about/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "658de6934199cfc16de1@kinokalender",
@@ -12917,7 +12897,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-73",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "923dcbb06e3963d65ea2@kinokalender",
@@ -12937,7 +12917,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/momentos-14954/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "30099537f932b70c096c@kinokalender",
@@ -12957,7 +12937,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0c281d55636825c77206@kinokalender",
@@ -12977,7 +12957,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6217/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9877",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "54bc8fe6616f6be863df@kinokalender",
@@ -12997,7 +12977,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/kirill-petrenko-eroffnet-die-biennale-der-berliner-philharmoniker-1",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c2ff1747e1e6253b3b05@kinokalender",
@@ -13017,7 +12997,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dfeed614476ccb6b5d5a@kinokalender",
@@ -13037,7 +13017,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/biermann/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "120bc75a2abb3a15a3c8@kinokalender",
@@ -13057,7 +13037,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dc08554fc6267caf2227@kinokalender",
@@ -13077,7 +13057,7 @@
   "cancelled": false,
   "url": "https://alterschwedewedding.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ae15d0917a89315096a1@kinokalender",
@@ -13097,7 +13077,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/evening-concert-series-encounters-bookspace-16",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "43e35de6c083ba1144f5@kinokalender",
@@ -13117,7 +13097,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/the-lickerish-quartet-14933/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a8c9e5fc41eea996a7fa@kinokalender",
@@ -13137,7 +13117,7 @@
   "cancelled": false,
   "url": "https://panda-platforma.berlin/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cbcc4fa3f69b63eed164@kinokalender",
@@ -13157,7 +13137,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/der-kafka-code-transformers",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c56b57ee1f5f2306be57@kinokalender",
@@ -13177,7 +13157,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "237c97dee84e52db49f5@kinokalender",
@@ -13197,7 +13177,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6219/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9878",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6485f692f80bcd6550d1@kinokalender",
@@ -13217,7 +13197,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a13c5a8a7d6109e070b0@kinokalender",
@@ -13230,14 +13210,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OV",
-  "note": null,
+  "note": "Vorstellung am 16.01., 24:00 Uhr",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/casablanca/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ce5eb3baf8d940cab0c8@kinokalender",
@@ -13257,7 +13237,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6221/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9879",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3fdcd773e6c94ee8df4f@kinokalender",
@@ -13277,7 +13257,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/papayas-grosse-reise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2fc415cab33c550412ea@kinokalender",
@@ -13297,7 +13277,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4388baf37c8cbcd88696@kinokalender",
@@ -13317,7 +13297,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "443c277c8c4fab492952@kinokalender",
@@ -13337,7 +13317,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "238c847759860400350d@kinokalender",
@@ -13357,7 +13337,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/der-platz-15022/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "18aefc1f8a5336347eb7@kinokalender",
@@ -13377,7 +13357,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6223/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9880",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d02f97e2b9a5b4520e4a@kinokalender",
@@ -13397,7 +13377,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "766d7346ceb98a608593@kinokalender",
@@ -13417,7 +13397,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/das-getraeumte-abenteuer/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "df69814aa9ba2c729fb4@kinokalender",
@@ -13437,7 +13417,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-74",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b9efda107f5ecee99761@kinokalender",
@@ -13457,7 +13437,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/sonic-borderlines-listening-series-2026-concert-part-2",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8a24a60b3373bd5f2542@kinokalender",
@@ -13477,7 +13457,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/miss-mary-14956/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "61b17f237c075f67f66c@kinokalender",
@@ -13497,7 +13477,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6225/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "943da2186eae21f1837e@kinokalender",
@@ -13517,7 +13497,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2ff67ab39d52748e51d8@kinokalender",
@@ -13537,7 +13517,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5cee96c4453aa1b83ef1@kinokalender",
@@ -13557,7 +13537,7 @@
   "cancelled": false,
   "url": "https://alterschwedewedding.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b643b447c05d92f086d0@kinokalender",
@@ -13577,7 +13557,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6227/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9882",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d9025e80a7dbc8ca1127@kinokalender",
@@ -13597,7 +13577,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "28f342b5bbde442bf842@kinokalender",
@@ -13617,7 +13597,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6aa3556f1470ecb24d16@kinokalender",
@@ -13626,7 +13606,7 @@
   "start": "2027-01-17T21:30:00+01:00",
   "end": "2027-01-17T23:30:00+01:00",
   "all_day": false,
-  "series": null,
+  "series": "Filmklassiker im Lichtblick-Kino",
   "director": "Mathieu Kassovitz",
   "country_year": null,
   "language_version": "OmeU",
@@ -13637,7 +13617,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-haine-wa/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b0ded5a1a64d4f1757ac@kinokalender",
@@ -13657,7 +13637,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-75",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5e024308615222c91299@kinokalender",
@@ -13677,7 +13657,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9c8959e0a43385482de0@kinokalender",
@@ -13697,7 +13677,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "52a73c7c4a4ac195de98@kinokalender",
@@ -13717,7 +13697,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6229/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9883",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "109b722f8caf7b80cc7a@kinokalender",
@@ -13737,7 +13717,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0a5172b784b1009f897b@kinokalender",
@@ -13757,7 +13737,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/kako-sam-se-zaljubio-u-eva-ras-14938/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5506b4f4cbe721b1c7a8@kinokalender",
@@ -13770,14 +13750,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OmeU",
-  "note": "Vorfilm: »Witness History – Ilka Hügel«",
+  "note": "+ Vorfilm: »Witness History – Ilka Hügel«",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/special/audre-lorde-the-berlin-years-1984-1992-witness-history/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "abd08738b2a1e2c99b46@kinokalender",
@@ -13797,7 +13777,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "18d397a62653da8ad3c9@kinokalender",
@@ -13817,7 +13797,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/la-bola-negra/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "23ec95d883f72082a951@kinokalender",
@@ -13837,7 +13817,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-76",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "409de2634f5667107502@kinokalender",
@@ -13857,7 +13837,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "30cff1f36b3b90dfd838@kinokalender",
@@ -13877,7 +13857,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "05addb1d2bac3d78135a@kinokalender",
@@ -13897,7 +13877,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "41ffb231229c4c655939@kinokalender",
@@ -13917,7 +13897,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14966/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "393b629130cb5955675f@kinokalender",
@@ -13937,7 +13917,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6231/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9884",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b62ea504346fb7431752@kinokalender",
@@ -13957,7 +13937,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/duo-klexs-absurditat",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e67fa440bcab49be7dfb@kinokalender",
@@ -13977,7 +13957,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/mam-test-kitchen-6",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "128344f026ec933091fa@kinokalender",
@@ -13997,7 +13977,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/gestern-mitte-morgen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "58fefb716ac5c26ae451@kinokalender",
@@ -14017,7 +13997,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "afe46c329a3cfc4ba763@kinokalender",
@@ -14037,7 +14017,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8637ea487aa04e9d31f0@kinokalender",
@@ -14057,7 +14037,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-77",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "35270f107466c2d8426a@kinokalender",
@@ -14077,7 +14057,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cafc749eac8cac7d01cb@kinokalender",
@@ -14097,7 +14077,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-5",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6677d31d6e0a1e0eeb90@kinokalender",
@@ -14117,7 +14097,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d7d64ee70f99d01eb4f5@kinokalender",
@@ -14137,7 +14117,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6233/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9885",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7c95ec947139c228cdc8@kinokalender",
@@ -14157,7 +14137,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a8ab480af8ed9377153e@kinokalender",
@@ -14177,7 +14157,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/the-fence/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "192fe3a8433c0eab4a75@kinokalender",
@@ -14197,7 +14177,7 @@
   "cancelled": false,
   "url": "https://www.experimentik.com/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9ded66e0a47e5acc82f5@kinokalender",
@@ -14217,7 +14197,7 @@
   "cancelled": false,
   "url": "https://panda-platforma.berlin/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "75dc9e94b7bb61f6f8b1@kinokalender",
@@ -14237,7 +14217,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/experimentik-100",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "425e3599384b5cc78509@kinokalender",
@@ -14257,7 +14237,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a848a89cb5f7a3f7c448@kinokalender",
@@ -14277,7 +14257,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/carrie-des-satans-juengste-tochter/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "304330d99ed9ab69048c@kinokalender",
@@ -14297,7 +14277,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-78",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cfce1b49234734854994@kinokalender",
@@ -14317,7 +14297,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-6",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "729e14fa44015a9f008a@kinokalender",
@@ -14337,7 +14317,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a7efa492187d1b5c1396@kinokalender",
@@ -14357,7 +14337,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2858a70766d8f579a5ab@kinokalender",
@@ -14377,7 +14357,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-7",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e2cb81ae9727017717f2@kinokalender",
@@ -14397,7 +14377,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-1",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0be3d94aae24c4747529@kinokalender",
@@ -14417,7 +14397,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/der-mond-mein-vater-%e1%83%9b%e1%83%97%e1%83%95%e1%83%90%e1%83%a0%e1%83%94-%e1%83%9b%e1%83%90%e1%83%9b%e1%83%90%e1%83%90-%e1%83%a9%e1%83%94%e1%83%9b%e1%83%98/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "63dd2d415bcaf20bd54d@kinokalender",
@@ -14437,7 +14417,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/programm/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "519178f4fd9b8004156f@kinokalender",
@@ -14457,7 +14437,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6235/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9886",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1c50fd51a74dad9a1a3b@kinokalender",
@@ -14477,7 +14457,7 @@
   "cancelled": false,
   "url": "https://liebig12.net/about/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8b3c5b23ccb008f37f67@kinokalender",
@@ -14497,7 +14477,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/melusine",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b3d759c75f8575f6a34c@kinokalender",
@@ -14517,7 +14497,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/breathing-forest",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "943e554055e1226db359@kinokalender",
@@ -14537,7 +14517,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "fa3ba92a9da8d08ced74@kinokalender",
@@ -14557,7 +14537,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6237/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9887",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ccd9d241ca2d9910824d@kinokalender",
@@ -14577,7 +14557,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-8",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f2ded4295b66c159b711@kinokalender",
@@ -14597,7 +14577,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "05d4115bd6a90b7e2212@kinokalender",
@@ -14617,7 +14597,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/spore-hosts-soil-assembly-4",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "498bd70d9c4b68724647@kinokalender",
@@ -14637,7 +14617,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-79",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "de691cb0853c32e59b2c@kinokalender",
@@ -14657,7 +14637,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6239/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2e7bc1cd6a659a273d14@kinokalender",
@@ -14677,7 +14657,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-hanne-lippard-renato-grieco-mariana-carrilho",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ad861e95c27e104c855c@kinokalender",
@@ -14697,7 +14677,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/good-vibes-only",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "69636a3b7695570707bd@kinokalender",
@@ -14717,7 +14697,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/the-cheat-15082/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "700c348bd4306e63bd98@kinokalender",
@@ -14737,7 +14717,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "837cc58c4cbe6ea9bca9@kinokalender",
@@ -14757,7 +14737,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-opening-concert",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f54cd22bd11595de054b@kinokalender",
@@ -14777,7 +14757,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/elektrik",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d395037d40270cbbd81e@kinokalender",
@@ -14797,7 +14777,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-2",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6b86e5bbc3e62bcdf02c@kinokalender",
@@ -14817,7 +14797,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6241/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ac001b3f024ae93c1841@kinokalender",
@@ -14837,7 +14817,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/spore-hosts-soil-assembly-4",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "aa9c5b0e1d391ee1c3b1@kinokalender",
@@ -14857,7 +14837,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/helene-weigel-revolutionaerin-im-rampenlicht/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "634070941cb7922651b0@kinokalender",
@@ -14877,7 +14857,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6243/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cc75386f6b3730438cd5@kinokalender",
@@ -14897,7 +14877,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "83626b29cfb6a09d60b3@kinokalender",
@@ -14917,7 +14897,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1cc64425129055dcdd71@kinokalender",
@@ -14937,7 +14917,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-81",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d54a3ce08b6b2f18efe9@kinokalender",
@@ -14957,7 +14937,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/der-platz-15024/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "27a6f71088048a7975b6@kinokalender",
@@ -14977,7 +14957,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-listening",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c7322cef41cf782fee4f@kinokalender",
@@ -14997,7 +14977,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/plan-f/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "811a22290db04fb6d8ad@kinokalender",
@@ -15017,7 +14997,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5c23ac47d39cff294341@kinokalender",
@@ -15037,7 +15017,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/nixon-china-4",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9e64471fea6e6b4700c4@kinokalender",
@@ -15057,7 +15037,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3296afd4955423c10ff9@kinokalender",
@@ -15077,7 +15057,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "938e1dd5a0fef82e36c7@kinokalender",
@@ -15097,7 +15077,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-colliding",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b0b33a6bd6adbad77ae0@kinokalender",
@@ -15117,7 +15097,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/cantadoras-iii-sainkho-namtchylak-hmot",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d3e8cb40bf9a5f8d8eb3@kinokalender",
@@ -15137,7 +15117,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/elektrik-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "eb2eaa2374312dbd0414@kinokalender",
@@ -15157,7 +15137,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-3",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e661765938261f7953ae@kinokalender",
@@ -15177,7 +15157,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/la-valigia-dei-sogni-14940/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b3e30491b34b15f1129c@kinokalender",
@@ -15197,7 +15177,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c6507095da072825fbc5@kinokalender",
@@ -15217,7 +15197,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "da5799eb9e2cff7d65fb@kinokalender",
@@ -15237,7 +15217,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1667cd9e64bd9079681f@kinokalender",
@@ -15257,7 +15237,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "288e2a2cdbeccbd5a066@kinokalender",
@@ -15270,14 +15250,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OV",
-  "note": null,
+  "note": "Vorstellung am 23.01., 24:00 Uhr",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/casablanca/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dc271c50169ca78e9728@kinokalender",
@@ -15297,7 +15277,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "22e97167dba5c5208be0@kinokalender",
@@ -15317,7 +15297,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/einar-schleef-ich-habe-kein-deutschland-gefunden/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5f060305fe0b63bcd9b8@kinokalender",
@@ -15337,7 +15317,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6245/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cbbe68b6c68d1aebd17e@kinokalender",
@@ -15357,7 +15337,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/schrumpf-elektrik",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "99db5eff71adf17f0866@kinokalender",
@@ -15377,7 +15357,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14976/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a037551934ccc1af250a@kinokalender",
@@ -15397,7 +15377,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "91f9bf1a8724e1cb1022@kinokalender",
@@ -15417,7 +15397,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/biermann/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a9f54491a64d82c53fa9@kinokalender",
@@ -15437,7 +15417,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d0cd8212709773176481@kinokalender",
@@ -15457,7 +15437,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-genoel-von-lilienstern-zafraan-ensemble-thomas-ankersmit",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5e89e49526e208d189ef@kinokalender",
@@ -15477,7 +15457,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-80",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5f358c78fde39ca43050@kinokalender",
@@ -15497,7 +15477,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-spatial-audio-experimentation-lab-finale",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b4003c21e48ab0f9203d@kinokalender",
@@ -15517,7 +15497,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/elektrik-1",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4337b529de664d1013f9@kinokalender",
@@ -15537,7 +15517,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-9",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0bf94b71efd41fe61761@kinokalender",
@@ -15557,7 +15537,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/plan-f/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "053d2e08f78911168946@kinokalender",
@@ -15577,7 +15557,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/ich-bei-tag-und-du-bei-nacht-14942/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e41dddfde0cacad587cf@kinokalender",
@@ -15597,7 +15577,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c905ed21f90a93cae35c@kinokalender",
@@ -15617,7 +15597,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "73c341cc2e0c176b5bf5@kinokalender",
@@ -15637,7 +15617,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/harlem-gospel-singers",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dcbfc5f866c4ff193b3c@kinokalender",
@@ -15657,7 +15637,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ultraschall-berlin-10",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5a9760a097d8fa8cf7cb@kinokalender",
@@ -15677,7 +15657,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6247/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ece6729c7d4ac296748c@kinokalender",
@@ -15697,7 +15677,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-genoel-von-lilienstern-zafraan-ensemble-thomas-ankersmit-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2a11e5b958a334038d9d@kinokalender",
@@ -15717,7 +15697,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "896aca9524645556b92d@kinokalender",
@@ -15737,7 +15717,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6ff341dd60ce7987a014@kinokalender",
@@ -15757,7 +15737,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-82",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "183ed0ec63c443b8b247@kinokalender",
@@ -15777,7 +15757,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "19775b2830b93e14a862@kinokalender",
@@ -15797,7 +15777,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "435f7fef9319b10dca82@kinokalender",
@@ -15817,7 +15797,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6249/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9888",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "85c866eff341ed861bee@kinokalender",
@@ -15837,7 +15817,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a157413592ac0d7195ca@kinokalender",
@@ -15857,7 +15837,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/de-eso-no-se-habla-14958/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d2bd94b64f5219abc190@kinokalender",
@@ -15877,7 +15857,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5e50c4bb9821add15bf0@kinokalender",
@@ -15897,7 +15877,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-kali-malone-burning-song",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5e79786213a283186007@kinokalender",
@@ -15917,7 +15897,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/jawa-last-breaths-aleppo",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7d7071caf41d0f9d7c49@kinokalender",
@@ -15937,7 +15917,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7cdbbe4f5a283f79d822@kinokalender",
@@ -15957,7 +15937,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1c82a4c00e162ecd63a9@kinokalender",
@@ -15977,7 +15957,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "54cf48ec4c2842ddfce2@kinokalender",
@@ -15997,7 +15977,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-83",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c488c6b55e6aea2baabe@kinokalender",
@@ -16017,7 +15997,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "340e0211f41041f0619b@kinokalender",
@@ -16037,7 +16017,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8625193ee30594f01c4d@kinokalender",
@@ -16057,7 +16037,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6251/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9889",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bcaa61318688a93ded3f@kinokalender",
@@ -16077,7 +16057,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5b1bc8821fad90142a14@kinokalender",
@@ -16097,7 +16077,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/stop-over-6-large-ensembles-part-1",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c1ebf6619d9e50fbb142@kinokalender",
@@ -16117,7 +16097,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9fca334aef7cdec61d7e@kinokalender",
@@ -16137,7 +16117,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14968/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e90017de7e2545f6ec70@kinokalender",
@@ -16157,7 +16137,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-kali-malone-burning-song-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ef6bd9259fdd25db3d9b@kinokalender",
@@ -16177,7 +16157,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/static-organism",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "48d37a145afee2d33d92@kinokalender",
@@ -16197,7 +16177,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/stille-und-umkehr",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "29117cdd746da607657f@kinokalender",
@@ -16217,7 +16197,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/special/27-01-26-sw-bt-50-jahre-charta-77/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "378fe59e767cb8592b4d@kinokalender",
@@ -16237,7 +16217,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4bebf9097afcb2c7bb0c@kinokalender",
@@ -16257,7 +16237,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b15f217adbb46c5f31df@kinokalender",
@@ -16277,7 +16257,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2274908b115772628e38@kinokalender",
@@ -16297,7 +16277,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6253/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9890",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d221238fd26cf391f4bf@kinokalender",
@@ -16317,7 +16297,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-84",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b864f15b697b966083a2@kinokalender",
@@ -16337,7 +16317,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7eec1e1f44c9b506c179@kinokalender",
@@ -16357,7 +16337,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f33641ba8e48d444eaab@kinokalender",
@@ -16377,7 +16357,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6255/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9891",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ac90dca8de619c484084@kinokalender",
@@ -16397,7 +16377,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6d04e028131e87795572@kinokalender",
@@ -16417,7 +16397,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-stefan-schultze-distributed-ensemble-time-between-us",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "327897e923b152ed3e04@kinokalender",
@@ -16437,7 +16417,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/stop-over-6-large-ensembles-part-2",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bcd5932c94f42bbc7e6c@kinokalender",
@@ -16457,7 +16437,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/sonic-art-bar-21",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7e7ffc8d18c7c5975bdc@kinokalender",
@@ -16477,7 +16457,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/scenes-from-the-divide",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9acbfdfedca53903ae06@kinokalender",
@@ -16497,7 +16477,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/good-vibes-only-0",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "762dc6db686fb934366d@kinokalender",
@@ -16517,7 +16497,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "34a35b0bf1014a27857d@kinokalender",
@@ -16537,7 +16517,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "89618eaf9f25cda0ca3a@kinokalender",
@@ -16557,7 +16537,7 @@
   "cancelled": false,
   "url": "https://panda-platforma.berlin/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "836a8aa5f525eb76e693@kinokalender",
@@ -16577,7 +16557,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c9a9f9694cfeac3fe048@kinokalender",
@@ -16597,7 +16577,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-85",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "76159364f97278477153@kinokalender",
@@ -16617,7 +16597,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/palestine-study-forum",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "36c337f856259107f5f9@kinokalender",
@@ -16637,7 +16617,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/filmpolska-reloaded-miasto-ktore-wyjechalo-the-town-that-drove-away/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "16f3c07d698bc1e79b8f@kinokalender",
@@ -16657,7 +16637,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/cache/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2ca7f24b785b6afdf8cb@kinokalender",
@@ -16677,7 +16657,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/memories-from-the-eastern-front-potemkinists-shot-reverse-shot-6257/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9892",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "59f3c2552a5fbcffa5ca@kinokalender",
@@ -16697,7 +16677,7 @@
   "cancelled": false,
   "url": "https://spore-initiative.org/en/programming/participate/unnatural-disasters",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "14ad052e9d0a4870a99e@kinokalender",
@@ -16717,7 +16697,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/der-mond-mein-vater-%e1%83%9b%e1%83%97%e1%83%95%e1%83%90%e1%83%a0%e1%83%94-%e1%83%9b%e1%83%90%e1%83%9b%e1%83%90%e1%83%90-%e1%83%a9%e1%83%94%e1%83%9b%e1%83%98/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "01bc7f5910b10110f554@kinokalender",
@@ -16737,7 +16717,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/die-ideen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2230d5ca3f1061871a65@kinokalender",
@@ -16757,7 +16737,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/plastic-semiotic-eight-postcards-from-utopia-6259/",
   "ticket_url": "https://kinotickets.express/arsenal-berlin/booking/9893",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6b2f08bdef9e1c6c27cb@kinokalender",
@@ -16777,7 +16757,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8a7d441bb7aced90f3f9@kinokalender",
@@ -16797,7 +16777,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f103363520a932cd53c0@kinokalender",
@@ -16817,7 +16797,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-open-processing",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7514b4b755d136d6e402@kinokalender",
@@ -16837,7 +16817,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/the-lighting-6269/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a0539dbb389c0981c7a8@kinokalender",
@@ -16857,7 +16837,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/neukolln-oliwa-sonic-portrait-86",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f638780c16aae7603658@kinokalender",
@@ -16877,7 +16857,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/senora-de-nadie-14960/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c48dcc55da77df1a3e0f@kinokalender",
@@ -16897,7 +16877,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9fa2209dad98fc8fa928@kinokalender",
@@ -16917,7 +16897,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "56ced8c13d5b36dc05ea@kinokalender",
@@ -16937,7 +16917,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6261/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "429a3e7aece319d5de72@kinokalender",
@@ -16957,7 +16937,7 @@
   "cancelled": false,
   "url": "https://www.reservix.de/p/reservix/group/558097",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "720ce8fa2a47d3e7efc2@kinokalender",
@@ -16977,7 +16957,7 @@
   "cancelled": false,
   "url": "https://www.drop-berlin.de/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3c0f3a5bc92081d42c20@kinokalender",
@@ -16997,7 +16977,7 @@
   "cancelled": false,
   "url": "https://www.echtzeitmusik.de/index.php?page=calendar",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ac873cee4b2995da4c0e@kinokalender",
@@ -17017,7 +16997,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/alva-noto-christian-fennesz",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "399186ef6691aea38adf@kinokalender",
@@ -17037,7 +17017,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-bara-gisladottir-viddir",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "dfde7fa61c7bc1e70300@kinokalender",
@@ -17057,7 +17037,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/ctm-2027-outlanding-i",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "277a5b0d3a55bb1a9eaa@kinokalender",
@@ -17077,7 +17057,7 @@
   "cancelled": false,
   "url": "https://www.field-notes.berlin/kalender/walk-air-festival-essentials-tag-4",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "bef72bea53934e7de0b6@kinokalender",
@@ -17097,7 +17077,7 @@
   "cancelled": false,
   "url": "https://panda-platforma.berlin/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "349150255b0bde8aeffc@kinokalender",
@@ -17117,7 +17097,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/sherlock-jr-14944/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "27848f83e37024acca26@kinokalender",
@@ -17137,7 +17117,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "afaa3f6eb95181bb83b1@kinokalender",
@@ -17157,7 +17137,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/residents-sharing-session-6271/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f552661ca9254cdca769@kinokalender",
@@ -17177,7 +17157,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/das-neinhorn/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cfb309a19495bd7baed9@kinokalender",
@@ -17197,7 +17177,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/fjord/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f412b56f03598715745c@kinokalender",
@@ -17217,7 +17197,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6263/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d09a30730e51f544efac@kinokalender",
@@ -17237,7 +17217,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e93c428a6cb0f606769d@kinokalender",
@@ -17257,7 +17237,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/alois-gugutzer-filmvorfuehrer-das-zelluloid-laesst-einen-nicht-los-14946/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1d1fb451627ef9955ac1@kinokalender",
@@ -17277,7 +17257,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1873b49a8732f3d730b5@kinokalender",
@@ -17297,7 +17277,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/the-open-film-in-south-korea-1984-1987-6277/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b29fe225d3f07aae2563@kinokalender",
@@ -17317,7 +17297,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/sieben-kreise-der-hoelle-%d1%81%d1%96%d0%bc-%d0%ba%d1%96%d0%bb-%d0%bf%d0%b5%d0%ba%d0%bb%d0%b0/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "af074de4e60121b18bb9@kinokalender",
@@ -17337,7 +17317,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/die-ideen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5087d64a0b4370909bb2@kinokalender",
@@ -17357,7 +17337,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/guten-abend-du-schoene/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b7eda0e8573615fe993c@kinokalender",
@@ -17377,7 +17357,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/yo-la-peor-de-todas-14962/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4c31b63c18881de983b2@kinokalender",
@@ -17397,7 +17377,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6265/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "67e52d2793a6aa4a307e@kinokalender",
@@ -17417,7 +17397,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "91bd3d5a86c3bf9478e4@kinokalender",
@@ -17437,7 +17417,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/warnung-vor-einer-heiligen-nutte/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "546c55364929445a565d@kinokalender",
@@ -17450,14 +17430,14 @@
   "director": null,
   "country_year": null,
   "language_version": "OV",
-  "note": null,
+  "note": "Vorstellung am 30.01., 24:00 Uhr",
   "description": null,
   "venue": null,
   "address": null,
   "cancelled": false,
   "url": "https://lichtblick-kino.org/casablanca/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0ecdbbcd803059aeda23@kinokalender",
@@ -17477,7 +17457,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/marie-luise-angerer-lecture-6273/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "779b4b166af933a95c44@kinokalender",
@@ -17497,7 +17477,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/das-neinhorn/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "272e2c276d901ee949a8@kinokalender",
@@ -17517,7 +17497,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/",
   "ticket_url": "https://booking.cinetixx.de/frontend/?kino=2700718608",
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "baa0899cb6fbea17d02c@kinokalender",
@@ -17537,7 +17517,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/hellzapoppin-14948/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1f2c4f87813569b51090@kinokalender",
@@ -17557,7 +17537,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/rehearsals-for-a-revolution/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "999753f5a0c0475a6129@kinokalender",
@@ -17577,7 +17557,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/threshold-politics-6275/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "632d84d5e20118fc34d0@kinokalender",
@@ -17597,7 +17577,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/forever-filmvorfuehrung-14950/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ec7362c204d14e3b926b@kinokalender",
@@ -17617,7 +17597,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/chronos-fluss-der-zeit/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2904d7ff2fcc5f57ee6e@kinokalender",
@@ -17637,7 +17617,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "56fc5b2a961e0ae4d99d@kinokalender",
@@ -17657,7 +17637,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14936/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "269a37d3ea971669b35a@kinokalender",
@@ -17677,7 +17657,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/die-ideen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7e0818b3233180649267@kinokalender",
@@ -17697,7 +17677,7 @@
   "cancelled": false,
   "url": "https://www.arsenal-berlin.de/en/cinema/film-screening/6267/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1dd8f8b829ffeb3719da@kinokalender",
@@ -17717,7 +17697,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7a8c8357003e49a44dd7@kinokalender",
@@ -17737,7 +17717,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/cache/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d4c3876e0f91d9206325@kinokalender",
@@ -17757,7 +17737,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/iron-boy/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "720f7359de235113397a@kinokalender",
@@ -17777,7 +17757,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/die-ideen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a14e9f5831e030e5c77f@kinokalender",
@@ -17797,7 +17777,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14932/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "33f6c8f592813482ab71@kinokalender",
@@ -17806,7 +17786,7 @@
   "start": "2027-02-01T20:30:00+01:00",
   "end": "2027-02-01T22:30:00+01:00",
   "all_day": false,
-  "series": null,
+  "series": "Berlin – Filme der Stadt",
   "director": null,
   "country_year": null,
   "language_version": null,
@@ -17817,7 +17797,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/jeder-acker-jede-fabrik/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0e3e23a0873885c6de54@kinokalender",
@@ -17837,7 +17817,7 @@
   "cancelled": false,
   "url": "https://lichtblick-kino.org/objet-a/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "41a856fea848721e3989@kinokalender",
@@ -17857,7 +17837,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14970/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "24f008126cdbf77780c7@kinokalender",
@@ -17877,7 +17857,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/blondes-gift-15063/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "71f766f9c7aef66f2885@kinokalender",
@@ -17897,7 +17877,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14928/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c8790985ace3533e80a4@kinokalender",
@@ -17917,7 +17897,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14925/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "352fa723af32343e4ec0@kinokalender",
@@ -17937,7 +17917,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14922/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "123557be99d2dfdcae37@kinokalender",
@@ -17957,7 +17937,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14920/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f82699e7daa20f90df23@kinokalender",
@@ -17977,7 +17957,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/la-noche-esta-marchandose-ya-14916/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e72c5efef38d62e36902@kinokalender",
@@ -17997,7 +17977,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14978/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "73c6d7e65b0ff382992c@kinokalender",
@@ -18017,7 +17997,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14972/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1846c648d07665bcf88e@kinokalender",
@@ -18037,7 +18017,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/spatzenkino-schneevergnuegen/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "07e12a9a4aa44606add9@kinokalender",
@@ -18057,7 +18037,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/larp/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cd8fab010084961d6d64@kinokalender",
@@ -18077,7 +18057,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/dm-die-mauer-ein-videosampler-15026/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "79d8a170826c3d13678a@kinokalender",
@@ -18097,7 +18077,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14980/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ef7ecf30a5aa939ca1b2@kinokalender",
@@ -18117,7 +18097,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/dm-die-mauer-ein-videosampler-15028/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9b9aa8cb35c1621c16ec@kinokalender",
@@ -18137,7 +18117,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14982/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ff27f6f8992b13c213a4@kinokalender",
@@ -18157,7 +18137,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14974/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e6a3fed2ab33afba1c4e@kinokalender",
@@ -18177,7 +18157,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/trick-nach-schule-und-feierabend-15086/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "eddf697d5ab864de3b25@kinokalender",
@@ -18197,7 +18177,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14984/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d42fb146b3c24088c4c2@kinokalender",
@@ -18217,7 +18197,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14986/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d989718f2f40ccb1bb0d@kinokalender",
@@ -18237,7 +18217,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14988/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "df43a4998e9b4d119afb@kinokalender",
@@ -18257,7 +18237,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14990/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "3e375e18a131500df305@kinokalender",
@@ -18277,7 +18257,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14992/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "a1340d257001fd03c58c@kinokalender",
@@ -18297,7 +18277,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14998/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "296d86c1b695b3e090b8@kinokalender",
@@ -18317,7 +18297,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15000/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ae952ac68fcdfb55bca2@kinokalender",
@@ -18337,7 +18317,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15002/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "5c46e545dce5af1e4877@kinokalender",
@@ -18357,7 +18337,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14994/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e75ee4c5a51b4c1f5b65@kinokalender",
@@ -18377,7 +18357,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15004/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "751866f785c841d2729c@kinokalender",
@@ -18397,7 +18377,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-14996/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "cdf5b8464359bf713759@kinokalender",
@@ -18417,7 +18397,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15006/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "e7243f54f83200cb474a@kinokalender",
@@ -18437,7 +18417,7 @@
   "cancelled": false,
   "url": "https://kino-krokodil.de/film/spatzenkino-fruehlingsgefuehle/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "4c27d567efe6016b5362@kinokalender",
@@ -18457,7 +18437,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/anna-zeit-land-15072/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "de8afca7d901b294c559@kinokalender",
@@ -18477,7 +18457,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15030/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f9ca249232e282c65a97@kinokalender",
@@ -18497,7 +18477,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15032/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "2206d0ef0af523b1f7c6@kinokalender",
@@ -18517,7 +18497,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15008/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "630260e953ce333e543f@kinokalender",
@@ -18537,7 +18517,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15010/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "7033422bf3e9260ad2e6@kinokalender",
@@ -18557,7 +18537,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15038/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "f10d41cd801d89f35844@kinokalender",
@@ -18577,7 +18557,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/anna-zeit-land-15075/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "8d6b3f3dd420e774867b@kinokalender",
@@ -18597,7 +18577,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15040/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "029f8ee5c43231f7992d@kinokalender",
@@ -18617,7 +18597,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/permit/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b7ab7f330885aea7d63d@kinokalender",
@@ -18637,7 +18617,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15012/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ecd225e95a059212c562@kinokalender",
@@ -18657,7 +18637,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15044/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ec04b0664efac322269e@kinokalender",
@@ -18677,7 +18657,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15048/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "c9802874362ae00998f3@kinokalender",
@@ -18697,7 +18677,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15014/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "d13d978a1c5e6751ccb7@kinokalender",
@@ -18717,7 +18697,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15050/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "df8c3f7205af97611b09@kinokalender",
@@ -18737,7 +18717,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15053/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1a770b7175e907b76995@kinokalender",
@@ -18757,7 +18737,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15016/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b768d6527fe5c26b1ea5@kinokalender",
@@ -18777,7 +18757,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15056/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "68890374bfa4518b7a40@kinokalender",
@@ -18797,7 +18777,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15018/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "1f03cac9d182b7397efd@kinokalender",
@@ -18817,7 +18797,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15020/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6321a13fa6f23aebb4f0@kinokalender",
@@ -18837,7 +18817,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15033/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "40c132b84afe75e47593@kinokalender",
@@ -18857,7 +18837,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15062/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "87093d1c602919b7976d@kinokalender",
@@ -18877,7 +18857,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15066/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "6d7a23a02595920c8e1f@kinokalender",
@@ -18897,7 +18877,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/erfolglose-kuenstler-15042/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "20b9eddb1a37b95b1a2e@kinokalender",
@@ -18917,7 +18897,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/vaterland-15036/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "b7779d89d4b66f046fdc@kinokalender",
@@ -18937,7 +18917,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15068/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "117c84d49bac61cc1efb@kinokalender",
@@ -18957,7 +18937,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15074/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "ce1bc1035305350f9909@kinokalender",
@@ -18977,7 +18957,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15078/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "36de7e0c846765811d89@kinokalender",
@@ -18997,7 +18977,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15080/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "9fcc50e85c197a9c391b@kinokalender",
@@ -19017,7 +18997,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/ingeborg-bachmann-jemand-der-einmal-ich-war-15060/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "42eb168d83b882b41cb5@kinokalender",
@@ -19037,7 +19017,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/heimsuchung-eine-jahrhundertgeschichte-15070/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "361422f464ab4adfb483@kinokalender",
@@ -19057,7 +19037,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/rose-15046/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "0b537a5830dbd80338cb@kinokalender",
@@ -19077,7 +19057,7 @@
   "cancelled": false,
   "url": "https://www.dhm.de/zeughauskino/vorfuehrung/default-title-15084/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "954a6029fee1d6f9b10c@kinokalender",
@@ -19097,7 +19077,7 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/the-assistant/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  },
  {
   "uid": "eddca2cee81ee44b2d9d@kinokalender",
@@ -19117,6 +19097,6 @@
   "cancelled": false,
   "url": "https://fsk-kino.peripherfilm.de/no-ghosts-on-good-street/",
   "ticket_url": null,
-  "seen": "2027-01-01T06:17+01:00"
+  "seen": "2027-01-01T14:17+01:00"
  }
 ]

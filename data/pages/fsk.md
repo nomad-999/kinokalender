@@ -3,7 +3,6 @@
 
 ### Fr., 1. 1.
 
-* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 12:30
 * [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 13:15
 * [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 14:45
 * [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 15:45
