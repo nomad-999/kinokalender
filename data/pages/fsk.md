@@ -1,15 +1,6 @@
 <!-- https://fsk-kino.peripherfilm.de/die-kommenden-vorstellungen/ -->
 # Die kommenden Vorstellungen
 
-### Fr., 1. 1.
-
-* [Wild Horse Nine](https://fsk-kino.peripherfilm.de/wild-horse-nine/ "Zur Filmseite: Wild Horse Nine") 13:15
-* [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 14:45
-* [Lebewohl, Meine Konkubine](https://fsk-kino.peripherfilm.de/lebewohl-meine-konkubine/ "Zur Filmseite: Lebewohl, Meine Konkubine") 15:45
-* [We Are All Strangers](https://fsk-kino.peripherfilm.de/we-are-all-strangers/ "Zur Filmseite: We Are All Strangers") 16:45
-* [Euphoria](https://fsk-kino.peripherfilm.de/euphoria/ "Zur Filmseite: Euphoria") 19:00
-* [The Fence](https://fsk-kino.peripherfilm.de/the-fence/ "Zur Filmseite: The Fence") 19:45
-
 ### Sa., 2. 1.
 
 * [Broken English](https://fsk-kino.peripherfilm.de/broken-english/ "Zur Filmseite: Broken English") 13:00

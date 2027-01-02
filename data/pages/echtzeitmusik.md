@@ -7,16 +7,6 @@
 | | | | | | | | |
 | | | | | | |
 | | | | | | | |
-| | 01. | 01. | 27 | | | Schwedenstraße 11A, 13357 Berlin Wedding | | |
-| | | | | | --- | --- | | Friday | 20.00 | | | | | | |
-| Alter Schwede | | | | | | VOODOO CHILD (Woodstock Rock) IT/USA Matteo Amadei – guitar / Tamar Iberri – vocal, keyboards Degian – drums https://alterschwedewedding.de/ Donations sliding scale 10-20 Euro | | |
-| | | | | | | | | |
-| | | | | | | | | |
-| | 01. | 01. | 27 | | | Lehderstraße 74-79, (HH links), 13086 Berlin Weißensee | | |
-| | | | | | --- | --- | | Friday | 20.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=61) [*web\_asset*](https://kuehlspot.com) [*place*](https://www.google.com/maps/place/Lehderstra%C3%9Fe+74-79,+13086+Berlin/@52.5507532,13.4340513,17z/data=!3m1!4b1!4m5!3m4!1s0x47a84df005c9da49:0x42db93178c2767c2!8m2!3d52.55075!4d13.43624) |
-| [Kühlspot Social Club](https://www.echtzeitmusik.de/index.php?page=venue&id=61) | | | | | | Neujahrskonzert Set 1: Els Vandeweyer (SOLO) - trash guitar, monochord, percussion Set 2: SORB Edith Steyer – clarinet Rieko Okuda – piano Isabel Rößler – double bass Sofia Borges – percussion | | |
-| | | | | | | | | |
-| | | | | | | | | |
 | | 02. | 01. | 27 | | | Gerichtstraße 25, Laden links, 13347 Berlin Wedding | | |
 | | | | | | --- | --- | | Saturday | 19.30 | | | | | | [*info*](https://www.echtzeitmusik.de/index.php?page=venue&id=75) [*web\_asset*](https://richten25.de) [*place*](https://maps.app.goo.gl/SZSfVAkwHNLcNmzcA) |
 | [RCHTN25](https://www.echtzeitmusik.de/index.php?page=venue&id=75) | | | | | | Libero Mureddu - keys Nicola Hein - guitar Antti Virtaranta - bass Rieko Okuda - piano Roberta WJM Andreucci - CDJ and fx doors at 19:30 | music at 20:00 sharp Sign up for our newsletter: newsletter@richten25.de | | |

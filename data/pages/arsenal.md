@@ -21,9 +21,9 @@ Difficult Creatures –  Radu Jude's cinema
 
 Unknown Pleasures #16 –  American Independent Film Festival
 
-Magical History Tour –  freeze frames, photographs, and photo-films
-
 transmediale RFC 40 – 40 years of transmediale
+
+Magical History Tour –  freeze frames, photographs, and photo-films
 
 CTM Festival 2027 – „Process...ing“
 
@@ -64,38 +64,8 @@ Next month
 
 Reset filters
 
-## Found 61 results
+## Found 59 results
 
-* Fri 01.01. 17:00
-+ Sat 02.01. 17:00
-
-[Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
-
-### [Rear Window](https://www.arsenal-berlin.de/en/cinema/film-screening/6157/)
-
-Alfred Hitchcock USA 1954
-
-DCP Original version 112 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9848)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6157/calendar.ics)
-* Fri 01.01. 20:00
-+ Tue 19.01. 20:00
-
-[Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
-
-### [Chronovisor](https://www.arsenal-berlin.de/en/cinema/film-screening/6159/)
-
-Kevin Walker, Jack Auen USA 2026
-
-Introduced by Nathalie Seidl
-
-DCP Original version 99 min.
-
-Arsenal
-
-[To the tickets](https://kinotickets.express/arsenal-berlin/booking/9849)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6159/calendar.ics)
 * Sat 02.01. 14:30
 + Sun 03.01. 14:30
 
@@ -111,7 +81,6 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9850)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6161/calendar.ics)
 * Sat 02.01. 17:00
-+ Fri 01.01. 17:00
 
 [Magical History Tour –  freeze frames, photographs, and photo-films](https://www.arsenal-berlin.de/en/cinema/film-series/magical-history-tour-von-freeze-frames-fotografien-und-foto-filmen/)
 
@@ -195,6 +164,7 @@ Arsenal
 
 [To the tickets](https://kinotickets.express/arsenal-berlin/booking/9856)[Save to calendar](https://www.arsenal-berlin.de/en/cinema/film-screening/icalendar/6173/calendar.ics)
 * Tue 05.01. 20:00
++ Tue 12.01. 19:30
 
 [Unknown Pleasures #16 –  American Independent Film Festival](https://www.arsenal-berlin.de/en/cinema/film-series/unknown-pleasures-16-american-independent-film-festival/)
 
